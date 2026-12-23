@@ -6302,7 +6302,7 @@
 {"id": 6301, "en": "Rai: Alférez Raidiese, del equipo SRX. Empezamos a\ncubriros.", "en_ref": "Rai: This is Ensign Raidiese of the SRX Team.\nWe will now begin providing cover."}
 {"id": 6302, "en": "Koji: ¡V-Vosotros...! ¿¡Qué hacéis aquí!?", "en_ref": "Koji: Y-You guys... What're you doing here!?"}
 {"id": 6303, "en": "Ryusei: ¡¡Venimos a ayudaros por orden del general Oka,\nde la División de Extremo Oriente!!", "en_ref": "Ryusei: We came to help on orders from\nGeneral Oka at the Far East Branch!!"}
-{"id": 6304, "en_ref": "Prof. Yumi: Thank you, both of you.\nPlease buy us one more minute!"}
+{"id": 6304, "en": "Prof. Yumi: Gracias a los dos. ¡Conseguidnos un minuto\nmás!", "en_ref": "Prof. Yumi: Thank you, both of you.\nPlease buy us one more minute!"}
 {"id": 6305, "en": "Rai: Recibido.", "en_ref": "Rai: Roger that."}
 {"id": 6306, "en": "Koji: ¡Esa Bestia Mecánica voladora es dura! ¡¡Tened\ncuidado!!", "en_ref": "Koji: That flying Mechanical Beast is tough!\nBe careful!!"}
 {"id": 6307, "en": "$n: ...", "en_ref": "$n: ..."}
@@ -6313,56 +6313,56 @@
 {"id": 6312, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6313, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6314, "en": "$n: ...", "en_ref": "$n: ..."}
-{"id": 6315, "en_ref": "$n: (I can feel it... with how I am now.\nMore enemies are coming. And right near the lab, too.)"}
-{"id": 6316, "en_ref": "$n: (I can sense it... with my current self.\nMore enemies will appear. And close to the lab.)"}
-{"id": 6317, "en_ref": "$n: (I can tell... with how I am now.\nMore enemies are going to show up. Right near the lab...)"}
-{"id": 6318, "en_ref": "$n: (I can feel it now... We're gonna get more\ncompany. And they'll be right on top of the lab.)"}
-{"id": 6319, "en_ref": "$n: (I can sense it... with how I am now.\nMore enemies are coming. And right near the lab, too.)"}
-{"id": 6320, "en_ref": "$n: (I can tell... with my current senses.\nMore enemies will appear. And in the lab's vicinity.)"}
-{"id": 6321, "en_ref": "$n: (I can feel it... with how I am now.\nMore enemies are going to appear. Right near the lab...)"}
-{"id": 6322, "en_ref": "$n: (I can just tell now! More enemies are gonna\nshow up! And they'll be right by the lab!)"}
-{"id": 6323, "en_ref": "Prof. Yumi: Hurry with the final checks on the\nJet Scrander!"}
+{"id": 6315, "en": "$n: (Lo noto... tal como estoy ahora. Vienen más\nenemigos. Y justo al lado del laboratorio.)", "en_ref": "$n: (I can feel it... with how I am now.\nMore enemies are coming. And right near the lab, too.)"}
+{"id": 6316, "en": "$n: (Lo percibo... con mi estado actual.\nAparecerán más enemigos. Y cerca del laboratorio.)", "en_ref": "$n: (I can sense it... with my current self.\nMore enemies will appear. And close to the lab.)"}
+{"id": 6317, "en": "$n: (Lo sé... tal como estoy ahora. Van a\naparecer más enemigos. Justo al lado del laboratorio...)", "en_ref": "$n: (I can tell... with how I am now.\nMore enemies are going to show up. Right near the lab...)"}
+{"id": 6318, "en": "$n: (Ahora lo noto... Vamos a tener más\ncompañía. Y se nos plantará encima del laboratorio.)", "en_ref": "$n: (I can feel it now... We're gonna get more\ncompany. And they'll be right on top of the lab.)"}
+{"id": 6319, "en": "$n: (Lo percibo... tal como estoy ahora. Vienen\nmás enemigos. Y justo al lado del laboratorio.)", "en_ref": "$n: (I can sense it... with how I am now.\nMore enemies are coming. And right near the lab, too.)"}
+{"id": 6320, "en": "$n: (Lo sé... con mis sentidos de ahora.\nAparecerán más enemigos. Y en las inmediaciones del\nlaboratorio.)", "en_ref": "$n: (I can tell... with my current senses.\nMore enemies will appear. And in the lab's vicinity.)"}
+{"id": 6321, "en": "$n: (Lo siento... tal como estoy ahora. Van a\naparecer más enemigos. Justo al lado del laboratorio...)", "en_ref": "$n: (I can feel it... with how I am now.\nMore enemies are going to appear. Right near the lab...)"}
+{"id": 6322, "en": "$n: (¡Ahora lo noto clarísimo! ¡Van a salir más\nenemigos! ¡Y al ladito del laboratorio!)", "en_ref": "$n: (I can just tell now! More enemies are gonna\nshow up! And they'll be right by the lab!)"}
+{"id": 6323, "en": "Prof. Yumi: ¡Acabad ya la revisión final del Jet Scrander!", "en_ref": "Prof. Yumi: Hurry with the final checks on the\nJet Scrander!"}
 {"id": 6324, "en": "Dr. Morimori: ¡Catapulta, sin problemas!", "en_ref": "Dr. Morimori: Catapult is all clear!"}
-{"id": 6325, "en_ref": "Dr. Nossori: Photon Power is fully charged!"}
-{"id": 6326, "en_ref": "Dr. Sewashi: Radar tracking system is good to go!"}
+{"id": 6325, "en": "Dr. Nossori: ¡Energía Fotónica cargada al completo!", "en_ref": "Dr. Nossori: Photon Power is fully charged!"}
+{"id": 6326, "en": "Dr. Sewashi: ¡El sistema de seguimiento por radar, listo!", "en_ref": "Dr. Sewashi: Radar tracking system is good to go!"}
 {"id": 6327, "en": "Prof. Yumi: Bien, lanzad el Jet Scrander. ¡¡Abrid la\ncatapulta!!", "en_ref": "Prof. Yumi: All right, launch the Jet Scrander.\nOpen the catapult!!"}
-{"id": 6328, "en_ref": "Ashura: Hmph... I don't know what you're planning,\nbut I'll show you how useless it is!!"}
-{"id": 6329, "en_ref": "Dr. Sewashi: Th-The flying Mechanical Beast is...!!"}
-{"id": 6330, "en_ref": "Ashura: Ooh, Genocider F9, look!!"}
-{"id": 6331, "en_ref": "Ashura: Those crimson wings must be for Mazinger Z!\nDestroy them!!"}
+{"id": 6328, "en": "Ashler: Hum... No sé qué tramáis, ¡¡pero os enseñaré que\nes inútil!!", "en_ref": "Ashura: Hmph... I don't know what you're planning,\nbut I'll show you how useless it is!!"}
+{"id": 6329, "en": "Dr. Sewashi: ¡¡L-La Bestia Mecánica voladora...!!", "en_ref": "Dr. Sewashi: Th-The flying Mechanical Beast is...!!"}
+{"id": 6330, "en": "Ashler: Oooh, Genocider F9, ¡¡mira!!", "en_ref": "Ashura: Ooh, Genocider F9, look!!"}
+{"id": 6331, "en": "Ashler: Esas alas rojas deben de ser para Mazinger Z.\n¡¡Destrúyelas!!", "en_ref": "Ashura: Those crimson wings must be for Mazinger Z!\nDestroy them!!"}
 {"id": 6332, "en": "Koji: ¡Ah! ¿¡El Jet Scrander!?", "en_ref": "Koji: Ah! The Jet Scrander!?"}
 {"id": 6333, "en": "Ashler: Je, je, je...", "en_ref": "Ashura: Heheheh..."}
-{"id": 6334, "en_ref": "Koji: Wh-What the hell...\nAfter coming all this way, to think the Scrander\nwould get destroyed..."}
-{"id": 6335, "en_ref": "Ryusei: No, wait!\nLook, those wings are perfectly fine!"}
+{"id": 6334, "en": "Koji: N-No puede ser... Con lo que nos ha costado, y nos\ndestruyen el Scrander...", "en_ref": "Koji: Wh-What the hell...\nAfter coming all this way, to think the Scrander\nwould get destroyed..."}
+{"id": 6335, "en": "Ryusei: ¡No, espera! ¡Mira, esas alas están intactas!", "en_ref": "Ryusei: No, wait!\nLook, those wings are perfectly fine!"}
 {"id": 6336, "en": "Koji: !!", "en_ref": "Koji: !!"}
-{"id": 6337, "en_ref": "Prof. Yumi: The Jet Scrander is made of Chogokin Z!\nIt won't be destroyed so easily!!"}
-{"id": 6338, "en_ref": "Prof. Yumi: Koji, we're launching the Jet Scrander\nnow. Match your timing with it perfectly!"}
-{"id": 6339, "en_ref": "Koji: Roger!\nLeave it to me!!"}
-{"id": 6340, "en_ref": "Koji: Bring it on, flying Mechanical Beast!!\nAnd you too, Baron Ashura!!"}
-{"id": 6341, "en_ref": "Ashura: O-Ooh... Mazinger Z...\nMazinger Z is flying...!?"}
-{"id": 6342, "en_ref": "Koji: Like I said before...\nI'm gonna make you regret pissing me off!!\nI'll make you wish you were dead!!"}
-{"id": 6343, "en_ref": "Ashura: D-Damn you... Koji Kabuto...\nMazinger Z!!"}
-{"id": 6344, "en_ref": "Koji: Watch me, Boss!\nMe and the flying Mazinger Z will avenge you!!"}
-{"id": 6345, "en_ref": "Ashura: Grr... How can this be...?\nMazinger Z... Mazinger Z is flying!!"}
+{"id": 6337, "en": "Prof. Yumi: ¡El Jet Scrander está hecho de Super aleación\nZ! ¡¡No se destruye tan fácilmente!!", "en_ref": "Prof. Yumi: The Jet Scrander is made of Chogokin Z!\nIt won't be destroyed so easily!!"}
+{"id": 6338, "en": "Prof. Yumi: Koji, lanzamos el Jet Scrander. ¡Sincronízate\nbien con él!", "en_ref": "Prof. Yumi: Koji, we're launching the Jet Scrander\nnow. Match your timing with it perfectly!"}
+{"id": 6339, "en": "Koji: ¡Recibido! ¡¡Déjemelo a mí!!", "en_ref": "Koji: Roger!\nLeave it to me!!"}
+{"id": 6340, "en": "Koji: ¡¡Ven aquí, Bestia Mecánica voladora!! ¡¡Y tú también,\nBarón Ashler!!", "en_ref": "Koji: Bring it on, flying Mechanical Beast!!\nAnd you too, Baron Ashura!!"}
+{"id": 6341, "en": "Ashler: O-Oooh... Mazinger Z... ¿¡Mazinger Z está\nvolando...!?", "en_ref": "Ashura: O-Ooh... Mazinger Z...\nMazinger Z is flying...!?"}
+{"id": 6342, "en": "Koji: Ya te lo he dicho antes... ¡¡Te vas a arrepentir de\nhaberme cabreado!! ¡¡Desearás estar muerto!!", "en_ref": "Koji: Like I said before...\nI'm gonna make you regret pissing me off!!\nI'll make you wish you were dead!!"}
+{"id": 6343, "en": "Ashler: M-Maldito seas... Koji Kabuto... ¡¡Mazinger Z!!", "en_ref": "Ashura: D-Damn you... Koji Kabuto...\nMazinger Z!!"}
+{"id": 6344, "en": "Koji: ¡Mírame, Boss! ¡¡Este Mazinger Z volador y yo te\nvengaremos!!", "en_ref": "Koji: Watch me, Boss!\nMe and the flying Mazinger Z will avenge you!!"}
+{"id": 6345, "en": "Ashler: Grr... ¿Cómo es posible...? Mazinger Z... ¡¡Mazinger\nZ está volando!!", "en_ref": "Ashura: Grr... How can this be...?\nMazinger Z... Mazinger Z is flying!!"}
 {"id": 6346, "en": "Sayaka: ¡Por Boss! ¡¡Allá voy!!", "en_ref": "Sayaka: This is for Boss! Here I come!!"}
-{"id": 6347, "en_ref": "Ashura: Wretched girl!\nI'll send you right after him!"}
-{"id": 6348, "en_ref": "$n: You're gonna feel my wrath...\nin your very bones!!"}
-{"id": 6349, "en_ref": "$n: You will experience my wrath...\nfirsthand."}
-{"id": 6350, "en_ref": "$n: I'll make you feel my anger...!"}
-{"id": 6351, "en_ref": "$n: You're gonna feel my rage...\nup close and personal!!"}
+{"id": 6347, "en": "Ashler: ¡Maldita mocosa! ¡Te mandaré a hacerle compañía!", "en_ref": "Ashura: Wretched girl!\nI'll send you right after him!"}
+{"id": 6348, "en": "$n: ¡¡Vas a sentir mi ira... hasta en los huesos!!", "en_ref": "$n: You're gonna feel my wrath...\nin your very bones!!"}
+{"id": 6349, "en": "$n: Vas a conocer mi ira... en tus propias carnes.", "en_ref": "$n: You will experience my wrath...\nfirsthand."}
+{"id": 6350, "en": "$n: ¡Te haré sentir mi rabia...!", "en_ref": "$n: I'll make you feel my anger...!"}
+{"id": 6351, "en": "$n: ¡¡Vas a probar mi cabreo... en primera fila!!", "en_ref": "$n: You're gonna feel my rage...\nup close and personal!!"}
 {"id": 6352, "en": "$n: ¡Vas a sentir mi ira en tus propias carnes!", "en_ref": "$n: You're going to experience\nmy anger firsthand!"}
-{"id": 6353, "en_ref": "$n: You shall know the depths of my wrath."}
-{"id": 6354, "en_ref": "$n: I'll make you feel my anger... firsthand!"}
-{"id": 6355, "en_ref": "$n: You're gonna feel my anger...\nright here, right now!!"}
-{"id": 6356, "en_ref": "Ashura: Wh-What... is this fighting spirit!?"}
-{"id": 6357, "en_ref": "Ryusei: I'll show you that the R-1\nis no ordinary Personal Trooper!!"}
+{"id": 6353, "en": "$n: Conocerás hasta dónde llega mi ira.", "en_ref": "$n: You shall know the depths of my wrath."}
+{"id": 6354, "en": "$n: ¡Te haré sentir mi ira... en tus propias\ncarnes!", "en_ref": "$n: I'll make you feel my anger... firsthand!"}
+{"id": 6355, "en": "$n: ¡¡Vas a sentir mi rabia... aquí y ahora!!", "en_ref": "$n: You're gonna feel my anger...\nright here, right now!!"}
+{"id": 6356, "en": "Ashler: ¿¡Q-Qué... espíritu de lucha es este!?", "en_ref": "Ashura: Wh-What... is this fighting spirit!?"}
+{"id": 6357, "en": "Ryusei: ¡¡Te demostraré que el R-1 no es un Personal\nTrooper cualquiera!!", "en_ref": "Ryusei: I'll show you that the R-1\nis no ordinary Personal Trooper!!"}
 {"id": 6358, "en": "Ashler: ¡Hum! ¡¡No creas que vas a derribar el Ghoul con\nuna máquina tan endeble!!", "en_ref": "Ashura: Hmph! Don't think you can shoot down\nthe Ghoul with such a flimsy machine!!"}
-{"id": 6359, "en_ref": "Rai: This is the perfect opponent to test\nthe R-2's anti-air attack power."}
-{"id": 6360, "en_ref": "Ashura: You think I'm a test subject!?\nYou dare mock me...!?"}
-{"id": 6361, "en_ref": "Koji: Boss... Thanks to you, Mazinger Z can finally fly..."}
-{"id": 6362, "en_ref": "Koji: But... you're..."}
+{"id": 6359, "en": "Rai: Es el rival perfecto para probar el ataque antiaéreo\ndel R-2.", "en_ref": "Rai: This is the perfect opponent to test\nthe R-2's anti-air attack power."}
+{"id": 6360, "en": "Ashler: ¿¡Te crees que soy tu conejillo de Indias!? ¡Te\nburlas de mí...!", "en_ref": "Ashura: You think I'm a test subject!?\nYou dare mock me...!?"}
+{"id": 6361, "en": "Koji: Boss... Gracias a ti, Mazinger Z por fin puede volar...", "en_ref": "Koji: Boss... Thanks to you, Mazinger Z can finally fly..."}
+{"id": 6362, "en": "Koji: Pero... tú...", "en_ref": "Koji: But... you're..."}
 {"id": 6363, "en": "Prof. Yumi: ...", "en_ref": "Prof. Yumi: ..."}
-{"id": 6364, "en_ref": "Sayaka: Ngh... Boss..."}
+{"id": 6364, "en": "Sayaka: Ugh... Boss...", "en_ref": "Sayaka: Ngh... Boss..."}
 {"id": 6365, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6366, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6367, "en": "$n: ...", "en_ref": "$n: ..."}
@@ -6371,268 +6371,268 @@
 {"id": 6370, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6371, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6372, "en": "$n: ...", "en_ref": "$n: ..."}
-{"id": 6373, "en_ref": "Boss: H-e-y!"}
-{"id": 6374, "en_ref": "Koji: ...Boss, I'll never forget you..."}
+{"id": 6373, "en": "Boss: ¡Eeeh!", "en_ref": "Boss: H-e-y!"}
+{"id": 6374, "en": "Koji: ...Boss, nunca te olvidaré...", "en_ref": "Koji: ...Boss, I'll never forget you..."}
 {"id": 6375, "en": "Boss: ¡Eeeeeeh!", "en_ref": "Boss: H-e-e-e-y!"}
-{"id": 6376, "en_ref": "Koji: Even though you're gone...\nI can still hear your voice echoing in my ears..."}
+{"id": 6376, "en": "Koji: Aunque ya no estés... todavía oigo tu voz\nresonando en mis oídos...", "en_ref": "Koji: Even though you're gone...\nI can still hear your voice echoing in my ears..."}
 {"id": 6377, "en": "Koji: ¿¡Hum!?", "en_ref": "Koji: Hm!?"}
 {"id": 6378, "en": "Boss: ¡Kabuto! ¡¡Parece que el acople ha salido bien!!", "en_ref": "Boss: Kabuto! Looks like the docking was a success, see!!"}
 {"id": 6379, "en": "Koji: ¿¡B-Boss!?", "en_ref": "Koji: B-Boss!?"}
 {"id": 6380, "en": "Sayaka: ¿¡E-Estás bien!?", "en_ref": "Sayaka: Y-You're safe!?"}
-{"id": 6381, "en_ref": "Boss: You bet your boots I am!\nYours truly ain't gonna die that easily, see!!"}
-{"id": 6382, "en_ref": "Koji: B-But... I thought you Self-Destructed!?"}
-{"id": 6383, "en_ref": "Boss: Why would yours truly have to die for you, see!\nI ejected right before the explosion, ya hear!"}
-{"id": 6384, "en_ref": "Boss: I call it...\nthe Borot Dynamite!\nIt's my ultimate trump card, see!!"}
-{"id": 6385, "en_ref": "Koji: ...So it was just a regular Self-Destruct, then."}
+{"id": 6381, "en": "Boss: ¡Pues claro que sí! ¡¡Un servidor no se muere tan\nfácilmente!!", "en_ref": "Boss: You bet your boots I am!\nYours truly ain't gonna die that easily, see!!"}
+{"id": 6382, "en": "Koji: P-Pero... ¿¡tú no te habías autodestruido!?", "en_ref": "Koji: B-But... I thought you Self-Destructed!?"}
+{"id": 6383, "en": "Boss: ¿¡Y por qué iba a morir un servidor por ti!? ¡Salté\njusto antes de la explosión, hombre!", "en_ref": "Boss: Why would yours truly have to die for you, see!\nI ejected right before the explosion, ya hear!"}
+{"id": 6384, "en": "Boss: A esto lo llamo... ¡la Dinamita Borot! ¡¡Es mi carta\nsecreta definitiva!!", "en_ref": "Boss: I call it...\nthe Borot Dynamite!\nIt's my ultimate trump card, see!!"}
+{"id": 6385, "en": "Koji: ...O sea, autodestruirse y ya está.", "en_ref": "Koji: ...So it was just a regular Self-Destruct, then."}
 {"id": 6386, "en": "Sayaka: P-Pero ¿y el Borot...?", "en_ref": "Sayaka: B-But what about the Borot...?"}
-{"id": 6387, "en_ref": "Boss: The Borot was made of scrap anyway,\nso it'll be a cinch to fix up!"}
-{"id": 6388, "en_ref": "Koji: Y-You bastard...\nY-You scared the hell out of me...!!"}
-{"id": 6389, "en_ref": "Boss: Huh?\nI never said a word about dying, see."}
+{"id": 6387, "en": "Boss: ¡Total, el Borot está hecho de chatarra, así que se\narregla en un periquete!", "en_ref": "Boss: The Borot was made of scrap anyway,\nso it'll be a cinch to fix up!"}
+{"id": 6388, "en": "Koji: S-Serás... ¡¡M-Menudo susto nos has dado...!!", "en_ref": "Koji: Y-You bastard...\nY-You scared the hell out of me...!!"}
+{"id": 6389, "en": "Boss: ¿Eh? Un servidor no dijo en ningún momento que\nfuera a morirse.", "en_ref": "Boss: Huh?\nI never said a word about dying, see."}
 {"id": 6390, "en": "Koji: ¡¡No es eso!!", "en_ref": "Koji: That's not the point!!"}
-{"id": 6391, "en_ref": "$n: Still... I'm just glad Boss is safe..."}
-{"id": 6392, "en_ref": "$n: Regardless... it is a relief\nthat Boss is unharmed."}
-{"id": 6393, "en_ref": "$n: Still... I'm really glad Boss made it out okay..."}
-{"id": 6394, "en_ref": "$n: Man... I'm just glad Boss is in one piece!"}
-{"id": 6395, "en_ref": "$n: Well... I'm just relieved that Boss is safe..."}
-{"id": 6396, "en_ref": "$n: Regardless... I am glad\nBoss is safe and sound."}
-{"id": 6397, "en_ref": "$n: Still... I'm so glad Boss is safe..."}
-{"id": 6398, "en_ref": "$n: Still... I'm super glad Boss made it out okay!"}
+{"id": 6391, "en": "$n: Aun así... Me alegro de que Boss esté a\nsalvo...", "en_ref": "$n: Still... I'm just glad Boss is safe..."}
+{"id": 6392, "en": "$n: De todos modos... es un alivio que Boss esté\nileso.", "en_ref": "$n: Regardless... it is a relief\nthat Boss is unharmed."}
+{"id": 6393, "en": "$n: Aun así... me alegro mucho de que Boss esté\nbien...", "en_ref": "$n: Still... I'm really glad Boss made it out okay..."}
+{"id": 6394, "en": "$n: Jo... ¡Menos mal que Boss está de una pieza!", "en_ref": "$n: Man... I'm just glad Boss is in one piece!"}
+{"id": 6395, "en": "$n: En fin... Qué alivio que Boss esté a salvo...", "en_ref": "$n: Well... I'm just relieved that Boss is safe..."}
+{"id": 6396, "en": "$n: De todos modos... me alegro de que Boss\nesté sano y salvo.", "en_ref": "$n: Regardless... I am glad\nBoss is safe and sound."}
+{"id": 6397, "en": "$n: Aun así... cuánto me alegro de que Boss\nesté bien...", "en_ref": "$n: Still... I'm so glad Boss is safe..."}
+{"id": 6398, "en": "$n: Aun así... ¡qué bien que Boss haya salido de\nesta!", "en_ref": "$n: Still... I'm super glad Boss made it out okay!"}
 {"id": 6399, "en": "Sayaka: Sí... De verdad, me alegro.", "en_ref": "Sayaka: Yeah... I'm really glad."}
-{"id": 6400, "en_ref": "$n: (I never want to go through what\nhappened with $N ever again...)"}
-{"id": 6401, "en_ref": "$n: (I have no desire to repeat the\nexperience I had back with $N...)"}
-{"id": 6402, "en_ref": "$n: (I-I don't ever want to go through\nwhat happened with $N again...)"}
-{"id": 6403, "en_ref": "$n: (I've had way more than enough of\nstressing out like I did with $N...)"}
-{"id": 6404, "en_ref": "$n: (I never want to experience what\nhappened back with $N ever again...)"}
-{"id": 6405, "en_ref": "$n: (I have no desire to repeat the\nordeal we went through with $N...)"}
-{"id": 6406, "en_ref": "$n: (I never want to feel the way\nI did back with $N again...)"}
-{"id": 6407, "en_ref": "$n: (I seriously never wanna go through\nwhat happened with $N again...)"}
+{"id": 6400, "en": "$n: (No quiero volver a pasar jamás por lo que\npasó con $N...)", "en_ref": "$n: (I never want to go through what\nhappened with $N ever again...)"}
+{"id": 6401, "en": "$n: (No deseo repetir la experiencia que viví\ncon $N...)", "en_ref": "$n: (I have no desire to repeat the\nexperience I had back with $N...)"}
+{"id": 6402, "en": "$n: (N-No quiero volver a pasar nunca por lo de\n$N...)", "en_ref": "$n: (I-I don't ever want to go through\nwhat happened with $N again...)"}
+{"id": 6403, "en": "$n: (Con lo mal que lo pasé con lo de $N\nya he tenido más que de sobra...)", "en_ref": "$n: (I've had way more than enough of\nstressing out like I did with $N...)"}
+{"id": 6404, "en": "$n: (No quiero volver a vivir jamás lo que pasó\ncon $N...)", "en_ref": "$n: (I never want to experience what\nhappened back with $N ever again...)"}
+{"id": 6405, "en": "$n: (No deseo repetir el mal trago que pasamos\ncon $N...)", "en_ref": "$n: (I have no desire to repeat the\nordeal we went through with $N...)"}
+{"id": 6406, "en": "$n: (No quiero volver a sentirme nunca como me\nsentí con lo de $N...)", "en_ref": "$n: (I never want to feel the way\nI did back with $N again...)"}
+{"id": 6407, "en": "$n: (De verdad, no quiero volver a pasar nunca\npor lo de $N...)", "en_ref": "$n: (I seriously never wanna go through\nwhat happened with $N again...)"}
 {"id": 6408, "en": "1. Derrota a todos los enemigos.", "en_ref": "1. Defeat all enemies."}
 {"id": 6409, "en": "1. Derriban a todos los aliados.", "en_ref": "1. All allies are destroyed."}
-{"id": 6410, "en_ref": "1. Defeat Ghoul."}
-{"id": 6411, "en_ref": "1. An enemy unit enters the New Saotome\nResearch Institute.\n2. All allies are destroyed."}
+{"id": 6410, "en": "1. Derriba al Ghoul.", "en_ref": "1. Defeat Ghoul."}
+{"id": 6411, "en": "1. Un enemigo entra en el Nuevo Laboratorio Saotome.\n2. Derriban a todos los aliados.", "en_ref": "1. An enemy unit enters the New Saotome\nResearch Institute.\n2. All allies are destroyed."}
 {"id": 6412, "en": "1. Derrota a todos los enemigos.", "en_ref": "1. Defeat all enemies."}
-{"id": 6413, "en_ref": "1. An enemy unit enters the New Saotome\nResearch Institute.\n2. All allies are destroyed."}
-{"id": 6414, "en_ref": "Gorgon: Heh, Brocken... It seems your solo infiltration\nand capture of the Getter was a complete success."}
-{"id": 6415, "en_ref": "Brocken: Fwahahahaha! I have indeed taken the new\nGetter Robo for myself!!"}
-{"id": 6416, "en_ref": "Benkei: That bastard! When did he get in!?"}
-{"id": 6417, "en_ref": "Mary: Oh, no! Could it be!?"}
-{"id": 6418, "en_ref": "Saotome: Are you telling me they were hiding inside\nthe equipment that was delivered earlier!?"}
-{"id": 6419, "en_ref": "Brocken: With this, the first phase of the operation\nis a success. Next..."}
-{"id": 6420, "en_ref": "Saotome: That Dragon... It's the experimental unit!"}
-{"id": 6421, "en_ref": "Ryoma: If it's the experimental unit,\nwe can take it down easily."}
-{"id": 6422, "en_ref": "Saotome: No, while its combination mechanism was\nomitted, its armaments are identical to the original."}
+{"id": 6413, "en": "1. Un enemigo entra en el Nuevo Laboratorio Saotome.\n2. Derriban a todos los aliados.", "en_ref": "1. An enemy unit enters the New Saotome\nResearch Institute.\n2. All allies are destroyed."}
+{"id": 6414, "en": "Gorgon: Je, Broken... Parece que tu infiltración en\nsolitario y el robo del Getter han sido todo un éxito.", "en_ref": "Gorgon: Heh, Brocken... It seems your solo infiltration\nand capture of the Getter was a complete success."}
+{"id": 6415, "en": "Broken: ¡Fuajajajaja! ¡¡El nuevo Robot Getter ya es mío!!", "en_ref": "Brocken: Fwahahahaha! I have indeed taken the new\nGetter Robo for myself!!"}
+{"id": 6416, "en": "Benkei: ¡Ese canalla! ¿¡Cuándo se ha colado!?", "en_ref": "Benkei: That bastard! When did he get in!?"}
+{"id": 6417, "en": "Mary: ¡Ay, no! ¿¡No será que...!?", "en_ref": "Mary: Oh, no! Could it be!?"}
+{"id": 6418, "en": "Saotome: ¿¡Iban escondidos en el equipo que nos\ntrajeron antes!?", "en_ref": "Saotome: Are you telling me they were hiding inside\nthe equipment that was delivered earlier!?"}
+{"id": 6419, "en": "Broken: Con esto, la primera fase de la operación es un\néxito. Ahora...", "en_ref": "Brocken: With this, the first phase of the operation\nis a success. Next..."}
+{"id": 6420, "en": "Saotome: Ese Dragon... ¡Es la unidad experimental!", "en_ref": "Saotome: That Dragon... It's the experimental unit!"}
+{"id": 6421, "en": "Ryoma: Si es la unidad experimental, la derrotaremos\nfácilmente.", "en_ref": "Ryoma: If it's the experimental unit,\nwe can take it down easily."}
+{"id": 6422, "en": "Saotome: No. Le quitamos el mecanismo de combinación,\npero su armamento es idéntico al del original.", "en_ref": "Saotome: No, while its combination mechanism was\nomitted, its armaments are identical to the original."}
 {"id": 6423, "en": "Ryoma: !", "en_ref": "Ryoma: !"}
-{"id": 6424, "en_ref": "Saotome: Furthermore, its durability... that is, its\narmor, was reinforced for testing purposes.\nIt might not be so easy to defeat..."}
-{"id": 6425, "en_ref": "Ryoma: But when it comes to handling a Getter,\nwe're far better at it than Count Brocken."}
-{"id": 6426, "en_ref": "Ryoma: Even if it hasn't had its final adjustments...\nwe should be more than a match for it! Doctor,\nwe'll launch in Getter Dragon!!"}
-{"id": 6427, "en_ref": "Saotome: I suppose we have no choice.\nI'm counting on you."}
-{"id": 6428, "en_ref": "Staff: Dr. Saotome, Getter Dragon cannot launch!"}
-{"id": 6429, "en_ref": "Saotome: What!? What is the meaning of this!?"}
-{"id": 6430, "en_ref": "Staff: The original Dragon is currently separated\ninto its Get Machines for final adjustments!"}
-{"id": 6431, "en_ref": "Saotome: I know that! But why can't they launch!?"}
-{"id": 6432, "en_ref": "Staff: W-Well... The explosion just now heavily\ndamaged the launch catapult for the Get Machines!"}
-{"id": 6433, "en_ref": "Jack: WHAT!? Then Texas Mack can't launch\nright away either!!"}
-{"id": 6434, "en_ref": "Ryoma: Then we'll just have to pry the launch bay\nopen with Getter-1! Let's go, Hayato, Musashi!!"}
-{"id": 6435, "en_ref": "Hayato: Wait, Ryo! Musashi isn't here!!"}
-{"id": 6436, "en_ref": "Ryoma: What did you say!? Where is he!?"}
-{"id": 6437, "en_ref": "Musashi: I'm right here!"}
-{"id": 6438, "en_ref": "Michiru: M-Musashi!?"}
-{"id": 6439, "en_ref": "Brocken: Getter-1?"}
-{"id": 6440, "en_ref": "Hayato: Is he piloting Getter-1 all by himself!?"}
-{"id": 6441, "en_ref": "Saotome: Musashi! What are you planning to do!?"}
-{"id": 6442, "en_ref": "Musashi: I'll buy us some time. Get Getter Dragon\nready to launch while I do!"}
-{"id": 6443, "en_ref": "Saotome: No, it's too dangerous! Come back!!"}
-{"id": 6444, "en_ref": "Ryoma: He's right, Musashi!! Even in Getter-1,\ngoing out there alone is suicide!"}
+{"id": 6424, "en": "Saotome: Además, reforzamos su resistencia... es decir,\nsu blindaje, para las pruebas. Quizá no sea tan fácil de\nderribar...", "en_ref": "Saotome: Furthermore, its durability... that is, its\narmor, was reinforced for testing purposes.\nIt might not be so easy to defeat..."}
+{"id": 6425, "en": "Ryoma: Pero, manejando un Getter, somos muchísimo\nmejores que el Conde Broken.", "en_ref": "Ryoma: But when it comes to handling a Getter,\nwe're far better at it than Count Brocken."}
+{"id": 6426, "en": "Ryoma: Aunque falten los últimos ajustes... ¡podemos con\nél de sobra! Doctor, ¡¡salimos con Getter Dragon!!", "en_ref": "Ryoma: Even if it hasn't had its final adjustments...\nwe should be more than a match for it! Doctor,\nwe'll launch in Getter Dragon!!"}
+{"id": 6427, "en": "Saotome: No queda más remedio. Cuento con vosotros.", "en_ref": "Saotome: I suppose we have no choice.\nI'm counting on you."}
+{"id": 6428, "en": "Empleado: ¡Doctor Saotome, Getter Dragon no puede salir!", "en_ref": "Staff: Dr. Saotome, Getter Dragon cannot launch!"}
+{"id": 6429, "en": "Saotome: ¿¡Qué!? ¿¡Qué quieres decir!?", "en_ref": "Saotome: What!? What is the meaning of this!?"}
+{"id": 6430, "en": "Empleado: ¡El Dragon original está separado en sus Get\nMachines para los últimos ajustes!", "en_ref": "Staff: The original Dragon is currently separated\ninto its Get Machines for final adjustments!"}
+{"id": 6431, "en": "Saotome: ¡Eso ya lo sé! ¿¡Por qué no pueden salir!?", "en_ref": "Saotome: I know that! But why can't they launch!?"}
+{"id": 6432, "en": "Empleado: E-Es que... ¡La explosión de antes ha dañado\nmucho la catapulta de las Get Machines!", "en_ref": "Staff: W-Well... The explosion just now heavily\ndamaged the launch catapult for the Get Machines!"}
+{"id": 6433, "en": "Jack: ¿¡WHAT!? ¡¡Entonces Texas Mack tampoco puede\nsalir ahora mismo!!", "en_ref": "Jack: WHAT!? Then Texas Mack can't launch\nright away either!!"}
+{"id": 6434, "en": "Ryoma: ¡Pues abriremos la compuerta a la fuerza con\nGetter-1! ¡¡Vamos, Hayato, Musashi!!", "en_ref": "Ryoma: Then we'll just have to pry the launch bay\nopen with Getter-1! Let's go, Hayato, Musashi!!"}
+{"id": 6435, "en": "Hayato: ¡Espera, Ryo! ¡¡Musashi no está!!", "en_ref": "Hayato: Wait, Ryo! Musashi isn't here!!"}
+{"id": 6436, "en": "Ryoma: ¿¡Cómo dices!? ¿¡Dónde está!?", "en_ref": "Ryoma: What did you say!? Where is he!?"}
+{"id": 6437, "en": "Musashi: ¡Estoy aquí!", "en_ref": "Musashi: I'm right here!"}
+{"id": 6438, "en": "Michiru: ¡M-Musashi!", "en_ref": "Michiru: M-Musashi!?"}
+{"id": 6439, "en": "Broken: ¿Getter-1?", "en_ref": "Brocken: Getter-1?"}
+{"id": 6440, "en": "Hayato: ¿¡Ha subido él solo a Getter-1!?", "en_ref": "Hayato: Is he piloting Getter-1 all by himself!?"}
+{"id": 6441, "en": "Saotome: ¡Musashi! ¿¡Qué piensas hacer!?", "en_ref": "Saotome: Musashi! What are you planning to do!?"}
+{"id": 6442, "en": "Musashi: Yo ganaré tiempo. ¡Mientras, preparad la salida\nde Getter Dragon!", "en_ref": "Musashi: I'll buy us some time. Get Getter Dragon\nready to launch while I do!"}
+{"id": 6443, "en": "Saotome: ¡No, es demasiado peligroso! ¡¡Vuelve!!", "en_ref": "Saotome: No, it's too dangerous! Come back!!"}
+{"id": 6444, "en": "Ryoma: ¡Tiene razón, Musashi! ¡Aunque sea con Getter-1,\nsalir solo es un suicidio!", "en_ref": "Ryoma: He's right, Musashi!! Even in Getter-1,\ngoing out there alone is suicide!"}
 {"id": 6445, "en": "Michiru: !!", "en_ref": "Michiru: !!"}
-{"id": 6446, "en_ref": "Saotome: D-Don't tell me... Musashi!?"}
-{"id": 6447, "en_ref": "Musashi: Don't worry, Doctor! I don't plan on dying!"}
-{"id": 6448, "en_ref": "Musashi: 'Cause I've still got a ton of things\nI need to do!"}
-{"id": 6449, "en_ref": "Musashi: I've gotta teach Benkei the Daisetsuzan\nOroshi, too... I'll eject when the time comes!!"}
-{"id": 6450, "en_ref": "Benkei: M-Musashi!"}
-{"id": 6451, "en_ref": "Hayato: Th-That idiot... Don't tell me!"}
-{"id": 6452, "en_ref": "Ryoma: Benkei, Hayato, let's go!\nWe need to launch Getter Dragon immediately!!"}
-{"id": 6453, "en_ref": "Benkei: R-Right!!"}
-{"id": 6454, "en_ref": "Jack: Me and Mary will help out too!!"}
-{"id": 6455, "en_ref": "Michiru: Musashi, you mean it, right!?\nYou're really going to eject!?"}
+{"id": 6446, "en": "Saotome: N-No me digas que... ¿¡Musashi!?", "en_ref": "Saotome: D-Don't tell me... Musashi!?"}
+{"id": 6447, "en": "Musashi: ¡Tranquilo, doctor! ¡No pienso morirme!", "en_ref": "Musashi: Don't worry, Doctor! I don't plan on dying!"}
+{"id": 6448, "en": "Musashi: ¡Aún me quedan montones de cosas por hacer!", "en_ref": "Musashi: 'Cause I've still got a ton of things\nI need to do!"}
+{"id": 6449, "en": "Musashi: También tengo que enseñarle a Benkei el\nDaisetsuzan Oroshi... ¡¡Saltaré cuando llegue el momento!!", "en_ref": "Musashi: I've gotta teach Benkei the Daisetsuzan\nOroshi, too... I'll eject when the time comes!!"}
+{"id": 6450, "en": "Benkei: ¡V-Veterano Musashi!", "en_ref": "Benkei: M-Musashi!"}
+{"id": 6451, "en": "Hayato: E-Ese idiota... ¡No irá a...!", "en_ref": "Hayato: Th-That idiot... Don't tell me!"}
+{"id": 6452, "en": "Ryoma: ¡Benkei, Hayato, vamos! ¡¡Hay que sacar a Getter\nDragon cuanto antes!!", "en_ref": "Ryoma: Benkei, Hayato, let's go!\nWe need to launch Getter Dragon immediately!!"}
+{"id": 6453, "en": "Benkei: ¡¡S-Sí!!", "en_ref": "Benkei: R-Right!!"}
+{"id": 6454, "en": "Jack: ¡¡Mary y yo también ayudaremos!!", "en_ref": "Jack: Me and Mary will help out too!!"}
+{"id": 6455, "en": "Michiru: Musashi, es verdad, ¿¡no!? ¿¡Seguro que vas a\nsaltar!?", "en_ref": "Michiru: Musashi, you mean it, right!?\nYou're really going to eject!?"}
 {"id": 6456, "en": "Musashi: ...", "en_ref": "Musashi: ..."}
-{"id": 6457, "en_ref": "Musashi: (I'm sorry, Michiru.\nI really love you.)"}
-{"id": 6458, "en_ref": "Musashi: (That's why I don't want to put you in danger...)"}
-{"id": 6459, "en_ref": "Musashi: (Besides... I can't let the guys who accepted\nsomeone like me as a comrade die here.)"}
-{"id": 6460, "en_ref": "Michiru: Musashi, answer me!!"}
+{"id": 6457, "en": "Musashi: (Perdóname, Michiru. Te quiero de verdad.)", "en_ref": "Musashi: (I'm sorry, Michiru.\nI really love you.)"}
+{"id": 6458, "en": "Musashi: (Por eso no quiero ponerte en peligro...)", "en_ref": "Musashi: (That's why I don't want to put you in danger...)"}
+{"id": 6459, "en": "Musashi: (Además... no puedo dejar que mueran aquí los\nque me aceptaron como compañero.)", "en_ref": "Musashi: (Besides... I can't let the guys who accepted\nsomeone like me as a comrade die here.)"}
+{"id": 6460, "en": "Michiru: ¡¡Musashi, contéstame!!", "en_ref": "Michiru: Musashi, answer me!!"}
 {"id": 6461, "en": "Musashi: ...", "en_ref": "Musashi: ..."}
-{"id": 6462, "en_ref": "Musashi: Heheh... Getter Robo... No, my brothers.\nWe've been together a long time..."}
-{"id": 6463, "en_ref": "Musashi: Let's go out in one last blaze of glory\ntogether!!"}
-{"id": 6464, "en_ref": "Brocken: Hmph, I have no time to play with you.\nI must bring this Getter back..."}
-{"id": 6465, "en_ref": "Brocken: Archduke Gorgon.\nAs planned, I leave the disposal of Getter Robo\nand the New Saotome Research Institute to you!"}
-{"id": 6466, "en_ref": "Gorgon: Very well.\nI shall cooperate with you this once."}
-{"id": 6467, "en_ref": "Musashi: Ngh...!!"}
-{"id": 6468, "en_ref": "Michiru: Ah... Musashi!!"}
-{"id": 6469, "en_ref": "Musashi: H-Heh heh...\nLooks like the time has come..."}
-{"id": 6470, "en_ref": "Saotome: Musashi, eject!!"}
-{"id": 6471, "en_ref": "Musashi: D-Doctor... It looks like the ejection\nsystem's busted."}
-{"id": 6472, "en_ref": "Saotome: Wh-What did you say!?"}
-{"id": 6473, "en_ref": "Musashi: I'm going to charge right in..."}
-{"id": 6474, "en_ref": "Ryoma: Wait, Musashi!\nDon't do anything rash!!"}
-{"id": 6475, "en_ref": "Michiru: Musashi!!"}
-{"id": 6476, "en_ref": "Musashi: Heh... Getter-1...\nI'm counting on you for one last job..."}
-{"id": 6477, "en_ref": "Musashi: You don't wanna see your brothers\nused by bad guys either, right...?"}
-{"id": 6478, "en_ref": "Brocken: Wh-What!?\nDon't tell me you're going to Self-Destruct!?"}
-{"id": 6479, "en_ref": "Michiru: Musashi!!\nStooooop!!"}
-{"id": 6480, "en_ref": "Musashi: Ryo, Hayato, Benkei...\nI'm leaving the rest to you..."}
-{"id": 6481, "en_ref": "Ryoma: Musashiiii!!"}
-{"id": 6482, "en_ref": "Ryoma: Musashiiiiiiiii!!"}
-{"id": 6483, "en_ref": "Michiru: N-No... Tell me this is a lie..."}
-{"id": 6484, "en_ref": "Hayato: Y-You idiot...!\nTrying to play the hero all by yourself!!"}
-{"id": 6485, "en_ref": "Brocken: What a madman...\nTo launch a suicide attack!!"}
-{"id": 6486, "en_ref": "Ryoma: H-How can this be happening...?\nMusashi... I can't believe you're dead..."}
-{"id": 6487, "en_ref": "Benkei: M-Musashi..."}
-{"id": 6488, "en_ref": "Ryoma: Damn it! Uwaaaah!!\nMusashiiiiiiiii!!!"}
-{"id": 6489, "en_ref": "Saotome: M-Musashi... You fool..."}
-{"id": 6490, "en_ref": "Staff: Dr. Saotome, the Get Machines\nare ready to launch!!"}
+{"id": 6462, "en": "Musashi: Je, je... Robot Getter... No, hermanos míos.\nLlevamos mucho tiempo juntos...", "en_ref": "Musashi: Heheh... Getter Robo... No, my brothers.\nWe've been together a long time..."}
+{"id": 6463, "en": "Musashi: ¡¡Vamos a despedirnos juntos a lo grande!!", "en_ref": "Musashi: Let's go out in one last blaze of glory\ntogether!!"}
+{"id": 6464, "en": "Broken: Hum, no tengo tiempo de jugar contigo. Debo\nllevarme este Getter...", "en_ref": "Brocken: Hmph, I have no time to play with you.\nI must bring this Getter back..."}
+{"id": 6465, "en": "Broken: Archiduque Gorgon. Según lo previsto, ¡le dejo a\nusted acabar con el Robot Getter y el Nuevo Laboratorio\nSaotome!", "en_ref": "Brocken: Archduke Gorgon.\nAs planned, I leave the disposal of Getter Robo\nand the New Saotome Research Institute to you!"}
+{"id": 6466, "en": "Gorgon: De acuerdo. Por esta vez, colaboraré contigo.", "en_ref": "Gorgon: Very well.\nI shall cooperate with you this once."}
+{"id": 6467, "en": "Musashi: ¡¡Ugh...!!", "en_ref": "Musashi: Ngh...!!"}
+{"id": 6468, "en": "Michiru: Ah... ¡¡Musashi!!", "en_ref": "Michiru: Ah... Musashi!!"}
+{"id": 6469, "en": "Musashi: J-Je, je... Parece que ha llegado la hora...", "en_ref": "Musashi: H-Heh heh...\nLooks like the time has come..."}
+{"id": 6470, "en": "Saotome: ¡¡Musashi, salta!!", "en_ref": "Saotome: Musashi, eject!!"}
+{"id": 6471, "en": "Musashi: D-Doctor... Parece que el sistema de eyección\nestá roto.", "en_ref": "Musashi: D-Doctor... It looks like the ejection\nsystem's busted."}
+{"id": 6472, "en": "Saotome: ¿¡Q-Qué dices!?", "en_ref": "Saotome: Wh-What did you say!?"}
+{"id": 6473, "en": "Musashi: Voy a embestirlos así...", "en_ref": "Musashi: I'm going to charge right in..."}
+{"id": 6474, "en": "Ryoma: ¡Espera, Musashi! ¡¡No hagas locuras!!", "en_ref": "Ryoma: Wait, Musashi!\nDon't do anything rash!!"}
+{"id": 6475, "en": "Michiru: ¡¡Musashi!!", "en_ref": "Michiru: Musashi!!"}
+{"id": 6476, "en": "Musashi: Je... Getter-1... Te pido un último esfuerzo...", "en_ref": "Musashi: Heh... Getter-1...\nI'm counting on you for one last job..."}
+{"id": 6477, "en": "Musashi: Tú tampoco quieres ver a tus hermanos en\nmanos de los malos, ¿verdad...?", "en_ref": "Musashi: You don't wanna see your brothers\nused by bad guys either, right...?"}
+{"id": 6478, "en": "Broken: ¿¡Q-Qué!? ¿¡No irás a autodestruirte!?", "en_ref": "Brocken: Wh-What!?\nDon't tell me you're going to Self-Destruct!?"}
+{"id": 6479, "en": "Michiru: ¡¡Musashi!! ¡¡Nooooo!!", "en_ref": "Michiru: Musashi!!\nStooooop!!"}
+{"id": 6480, "en": "Musashi: Ryo, Hayato, Benkei... El resto es cosa\nvuestra...", "en_ref": "Musashi: Ryo, Hayato, Benkei...\nI'm leaving the rest to you..."}
+{"id": 6481, "en": "Ryoma: ¡¡Musashiii!!", "en_ref": "Ryoma: Musashiiii!!"}
+{"id": 6482, "en": "Ryoma: ¡¡Musashiiiiiiii!!", "en_ref": "Ryoma: Musashiiiiiiiii!!"}
+{"id": 6483, "en": "Michiru: N-No... Decidme que es mentira...", "en_ref": "Michiru: N-No... Tell me this is a lie..."}
+{"id": 6484, "en": "Hayato: ¡I-Idiota...! ¡¡Haciéndote el héroe tú solo!!", "en_ref": "Hayato: Y-You idiot...!\nTrying to play the hero all by yourself!!"}
+{"id": 6485, "en": "Broken: Qué demente... ¡¡Lanzar un ataque suicida!!", "en_ref": "Brocken: What a madman...\nTo launch a suicide attack!!"}
+{"id": 6486, "en": "Ryoma: N-No puede ser... Musashi... Que hayas muerto...", "en_ref": "Ryoma: H-How can this be happening...?\nMusashi... I can't believe you're dead..."}
+{"id": 6487, "en": "Benkei: V-Veterano Musashi...", "en_ref": "Benkei: M-Musashi..."}
+{"id": 6488, "en": "Ryoma: ¡Maldita sea! ¡¡Uaaaah!! ¡¡¡Musashiiiiiiii!!!", "en_ref": "Ryoma: Damn it! Uwaaaah!!\nMusashiiiiiiiii!!!"}
+{"id": 6489, "en": "Saotome: M-Musashi... Insensato...", "en_ref": "Saotome: M-Musashi... You fool..."}
+{"id": 6490, "en": "Empleado: ¡¡Doctor Saotome, las Get Machines están listas\npara salir!!", "en_ref": "Staff: Dr. Saotome, the Get Machines\nare ready to launch!!"}
 {"id": 6491, "en": "Ryoma: !!", "en_ref": "Ryoma: !!"}
-{"id": 6492, "en_ref": "Ryoma: Dr. Saotome!\nGetter Team, launching!!"}
-{"id": 6493, "en_ref": "Saotome: N-No, it's too dangerous!\nThe new Get Machines haven't been tuned,\nlet alone tested for combination!"}
-{"id": 6494, "en_ref": "Ryoma: Are you telling us to let\nMusashi's death be in vain!?"}
-{"id": 6495, "en_ref": "Benkei: He's right, Doctor!\nPlease let us fight to avenge Musashi!!"}
-{"id": 6496, "en_ref": "Saotome: B-But...\nIf I lose you boys here too..."}
-{"id": 6497, "en_ref": "Hayato: Doctor, we've entrusted our lives to Getter in\nevery battle. We've always been prepared to die."}
+{"id": 6492, "en": "Ryoma: ¡Doctor Saotome! ¡¡Sale el Equipo Getter!!", "en_ref": "Ryoma: Dr. Saotome!\nGetter Team, launching!!"}
+{"id": 6493, "en": "Saotome: ¡N-No, es muy peligroso! ¡Las nuevas Get\nMachines están sin ajustar, y ni siquiera habéis probado\na combinaros!", "en_ref": "Saotome: N-No, it's too dangerous!\nThe new Get Machines haven't been tuned,\nlet alone tested for combination!"}
+{"id": 6494, "en": "Ryoma: ¿¡Nos pide que dejemos que la muerte de Musashi\nsea en vano!?", "en_ref": "Ryoma: Are you telling us to let\nMusashi's death be in vain!?"}
+{"id": 6495, "en": "Benkei: ¡Eso, doctor! ¡¡Déjenos vengar al veterano\nMusashi!!", "en_ref": "Benkei: He's right, Doctor!\nPlease let us fight to avenge Musashi!!"}
+{"id": 6496, "en": "Saotome: P-Pero... si os pierdo a vosotros también...", "en_ref": "Saotome: B-But...\nIf I lose you boys here too..."}
+{"id": 6497, "en": "Hayato: Doctor, siempre hemos luchado poniendo nuestra\nvida en manos del Getter. Llevamos mucho tiempo\npreparados para morir.", "en_ref": "Hayato: Doctor, we've entrusted our lives to Getter in\nevery battle. We've always been prepared to die."}
 {"id": 6498, "en": "Saotome: ...", "en_ref": "Saotome: ..."}
-{"id": 6499, "en_ref": "Ryoma: Let's go, you two!!"}
-{"id": 6500, "en_ref": "Saotome: Wait!"}
+{"id": 6499, "en": "Ryoma: ¡¡Vamos, chicos!!", "en_ref": "Ryoma: Let's go, you two!!"}
+{"id": 6500, "en": "Saotome: ¡Esperad!", "en_ref": "Saotome: Wait!"}
 {"id": 6501, "en": "Ryoma: !", "en_ref": "Ryoma: !"}
-{"id": 6502, "en_ref": "Hayato: It's no use trying to stop us, Doctor."}
-{"id": 6503, "en_ref": "Saotome: I know.\nBut don't you dare die out there."}
-{"id": 6504, "en_ref": "Ryoma: Right! Launching!!"}
-{"id": 6505, "en_ref": "Ryoma: Listen up, you two!\nWe're doing combat and combination\ntesting at the same time!"}
+{"id": 6502, "en": "Hayato: Es inútil que intente detenernos, doctor.", "en_ref": "Hayato: It's no use trying to stop us, Doctor."}
+{"id": 6503, "en": "Saotome: Ya lo sé. Pero ni se os ocurra morir.", "en_ref": "Saotome: I know.\nBut don't you dare die out there."}
+{"id": 6504, "en": "Ryoma: ¡Sí! ¡¡Salimos!!", "en_ref": "Ryoma: Right! Launching!!"}
+{"id": 6505, "en": "Ryoma: ¡Escuchad los dos! ¡Haremos a la vez las pruebas\nde combate y las de combinación!", "en_ref": "Ryoma: Listen up, you two!\nWe're doing combat and combination\ntesting at the same time!"}
 {"id": 6506, "en": "Benkei: ¡S-Sí!", "en_ref": "Benkei: R-Right!"}
-{"id": 6507, "en_ref": "Hayato: Leave it to me!"}
-{"id": 6508, "en_ref": "Brocken: So you've come out, Getter Team...\nJust as planned."}
-{"id": 6509, "en_ref": "Ryoma: Shut up!! We're going to show you...\nOur anger, and the true power of Getter Robo!!"}
-{"id": 6510, "en_ref": "Brocken: Spout your nonsense! Fire the guided\nlong-range missiles! Destroy the Get\nMachines along with the institute!"}
+{"id": 6507, "en": "Hayato: ¡Déjamelo a mí!", "en_ref": "Hayato: Leave it to me!"}
+{"id": 6508, "en": "Broken: Habéis salido, Equipo Getter... Justo como lo\nplaneé.", "en_ref": "Brocken: So you've come out, Getter Team...\nJust as planned."}
+{"id": 6509, "en": "Ryoma: ¡¡Cállate!! ¡¡Vais a ver... nuestra ira y el verdadero\npoder del Robot Getter!!", "en_ref": "Ryoma: Shut up!! We're going to show you...\nOur anger, and the true power of Getter Robo!!"}
+{"id": 6510, "en": "Broken: ¡Sigue diciendo tonterías! ¡Disparad los misiles\nguiados de largo alcance! ¡Destruid las Get Machines\njunto con el laboratorio!", "en_ref": "Brocken: Spout your nonsense! Fire the guided\nlong-range missiles! Destroy the Get\nMachines along with the institute!"}
 {"id": 6511, "en": "Saotome: ¿¡Qué ocurre!?", "en_ref": "Saotome: What is it!?"}
-{"id": 6512, "en_ref": "Staff: D-Dr. Saotome!!\nMultiple objects resembling super-large\nmissiles are heading for the institute!!"}
-{"id": 6513, "en_ref": "Saotome: Wh-What!?\nRyo, get out of there immediately!!"}
-{"id": 6514, "en_ref": "Ryoma: No!\nIf we run away now, we won't be able to face Musashi!!"}
-{"id": 6515, "en_ref": "Ryoma: We'll draw the missiles away!"}
-{"id": 6516, "en_ref": "Saotome: Don't be a fool!\nIt'll all be for nothing if you die!"}
-{"id": 6517, "en_ref": "Staff: I-It's no use! Missiles approaching!!"}
-{"id": 6518, "en_ref": "Saotome: Ryo!!"}
-{"id": 6519, "en_ref": "Staff: New Get Machines confirmed!\nThey appear undamaged!!"}
-{"id": 6520, "en_ref": "Saotome: Are the three of them safe!?"}
-{"id": 6521, "en_ref": "Benkei: Phew...\nWe somehow pulled it off."}
-{"id": 6522, "en_ref": "Ryoma: Amazing... It has five, no, ten times\nthe power of the previous Getter!"}
-{"id": 6523, "en_ref": "Hayato: Well, it is the only Getter designed\nfor combat from the very beginning."}
-{"id": 6524, "en_ref": "Brocken: Curse you...\nShooting down every last missile...\nClever trick...!!"}
-{"id": 6525, "en_ref": "Brocken: But that, too, was part of my calculations!"}
-{"id": 6526, "en_ref": "Hayato: So the main force shows up.\nThey're surprisingly well-prepared for a change."}
-{"id": 6527, "en_ref": "Benkei: Ugh, we're surrounded!!"}
-{"id": 6528, "en_ref": "Ryoma: No matter how many Mechasauruses there are...\nI swear we'll avenge Musashi!!"}
-{"id": 6529, "en_ref": "Brocken: Gorgon, I shall retreat for now.\nI leave buying time to you!"}
-{"id": 6530, "en_ref": "Hayato: Tch! He got away!!"}
-{"id": 6531, "en_ref": "Gorgon: (I despise being used by him...\nbut it cannot be helped if I am to see the\npower of that excavated weapon.)"}
-{"id": 6532, "en_ref": "Gorgon: Now, my Mechasauruses!\nDestroy the Saotome Research Institute!!"}
-{"id": 6533, "en_ref": "Mary: We finally managed to launch!"}
-{"id": 6534, "en_ref": "Jack: Me and Mary will help out too!!"}
-{"id": 6535, "en_ref": "Ryoma: Thanks, Jack!"}
-{"id": 6536, "en_ref": "Benkei: B-But... even with Texas Mack's help,\ntaking on this many enemies is..."}
-{"id": 6537, "en_ref": "Ryoma: Benkei!\nMusashi never whined, even at times like this!!"}
-{"id": 6538, "en_ref": "Benkei: S-Sorry.\nI can't afford to be whining!"}
-{"id": 6539, "en_ref": "Hayato: Ryo!\nIt's just like before!\nBado is right nearby!"}
-{"id": 6540, "en_ref": "Hayato: If we don't split up and take them down,\nthe lab is gonna be destroyed!!"}
-{"id": 6541, "en_ref": "Ryoma: Understood!\nJack, I'm counting on you to take one too!"}
-{"id": 6542, "en_ref": "Jack: OK, leave it to me!"}
-{"id": 6543, "en_ref": "Saotome: N-No! The base is...!!"}
-{"id": 6544, "en_ref": "Koji: Just as I thought, the enemy came here too!\nIt's exactly like $n said!"}
-{"id": 6545, "en_ref": "Ryoma: Koji!\nAnd $n!!"}
-{"id": 6546, "en_ref": "$n: I felt the enemy's presence over here."}
-{"id": 6547, "en_ref": "$n: I sensed the enemy's presence here."}
-{"id": 6548, "en_ref": "$n: I felt the enemy's presence over here..."}
-{"id": 6549, "en_ref": "$n: I caught wind of the enemy over here!"}
-{"id": 6550, "en_ref": "$n: I felt the enemy's presence here."}
-{"id": 6551, "en_ref": "$n: I sensed the enemy's presence in this area."}
-{"id": 6552, "en_ref": "$n: I-I felt the enemy's presence here..."}
-{"id": 6553, "en_ref": "$n: I felt the enemy over here!"}
-{"id": 6554, "en_ref": "Koji: Musashi!\nMazinger Z can fly now too!"}
+{"id": 6512, "en": "Empleado: ¡¡D-Doctor Saotome!! ¡¡Varios objetos, parecen\nmisiles gigantes, vienen hacia el laboratorio!!", "en_ref": "Staff: D-Dr. Saotome!!\nMultiple objects resembling super-large\nmissiles are heading for the institute!!"}
+{"id": 6513, "en": "Saotome: ¿¡Q-Qué!? Ryo, ¡¡salid de ahí ahora mismo!!", "en_ref": "Saotome: Wh-What!?\nRyo, get out of there immediately!!"}
+{"id": 6514, "en": "Ryoma: ¡No! ¡¡Si huimos ahora, no podremos mirar a la cara\na Musashi!!", "en_ref": "Ryoma: No!\nIf we run away now, we won't be able to face Musashi!!"}
+{"id": 6515, "en": "Ryoma: ¡Atraeremos los misiles!", "en_ref": "Ryoma: We'll draw the missiles away!"}
+{"id": 6516, "en": "Saotome: ¡No seáis insensatos! ¡Si morís, no servirá de\nnada!", "en_ref": "Saotome: Don't be a fool!\nIt'll all be for nothing if you die!"}
+{"id": 6517, "en": "Empleado: ¡E-Es inútil! ¡¡Los misiles se acercan!!", "en_ref": "Staff: I-It's no use! Missiles approaching!!"}
+{"id": 6518, "en": "Saotome: ¡¡Ryo!!", "en_ref": "Saotome: Ryo!!"}
+{"id": 6519, "en": "Empleado: ¡Confirmadas las nuevas Get Machines!\n¡¡Parecen intactas!!", "en_ref": "Staff: New Get Machines confirmed!\nThey appear undamaged!!"}
+{"id": 6520, "en": "Saotome: ¿¡Están bien los tres!?", "en_ref": "Saotome: Are the three of them safe!?"}
+{"id": 6521, "en": "Benkei: Uf... Por poco, pero lo hemos conseguido.", "en_ref": "Benkei: Phew...\nWe somehow pulled it off."}
+{"id": 6522, "en": "Ryoma: Increíble... ¡Tiene cinco veces, no, diez veces la\npotencia del Getter anterior!", "en_ref": "Ryoma: Amazing... It has five, no, ten times\nthe power of the previous Getter!"}
+{"id": 6523, "en": "Hayato: Bueno, es el único Getter pensado para el\ncombate desde el principio.", "en_ref": "Hayato: Well, it is the only Getter designed\nfor combat from the very beginning."}
+{"id": 6524, "en": "Broken: Malditos... Derribar hasta el último misil... ¡¡Qué\nhábiles...!!", "en_ref": "Brocken: Curse you...\nShooting down every last missile...\nClever trick...!!"}
+{"id": 6525, "en": "Broken: ¡Pero eso también entraba en mis cálculos!", "en_ref": "Brocken: But that, too, was part of my calculations!"}
+{"id": 6526, "en": "Hayato: Aquí llega el grueso de las tropas. Para variar,\nvienen bien preparados.", "en_ref": "Hayato: So the main force shows up.\nThey're surprisingly well-prepared for a change."}
+{"id": 6527, "en": "Benkei: ¡¡Ugh, estamos rodeados!!", "en_ref": "Benkei: Ugh, we're surrounded!!"}
+{"id": 6528, "en": "Ryoma: Me da igual cuántos Mecasaurios haya...\n¡¡Vengaremos a Musashi, lo juro!!", "en_ref": "Ryoma: No matter how many Mechasauruses there are...\nI swear we'll avenge Musashi!!"}
+{"id": 6529, "en": "Broken: Gorgon, me retiro por ahora. ¡Encárguese de\nganar tiempo!", "en_ref": "Brocken: Gorgon, I shall retreat for now.\nI leave buying time to you!"}
+{"id": 6530, "en": "Hayato: ¡Tch! ¡¡Se nos ha escapado!!", "en_ref": "Hayato: Tch! He got away!!"}
+{"id": 6531, "en": "Gorgon: (No soporto que me utilice... pero, para ver el\npoder de esa arma desenterrada, no me queda más\nremedio.)", "en_ref": "Gorgon: (I despise being used by him...\nbut it cannot be helped if I am to see the\npower of that excavated weapon.)"}
+{"id": 6532, "en": "Gorgon: ¡Adelante, Mecasaurios! ¡¡Destruid el Laboratorio\nSaotome!!", "en_ref": "Gorgon: Now, my Mechasauruses!\nDestroy the Saotome Research Institute!!"}
+{"id": 6533, "en": "Mary: ¡Por fin hemos podido salir!", "en_ref": "Mary: We finally managed to launch!"}
+{"id": 6534, "en": "Jack: ¡¡Mary y yo también ayudaremos!!", "en_ref": "Jack: Me and Mary will help out too!!"}
+{"id": 6535, "en": "Ryoma: ¡Gracias, Jack!", "en_ref": "Ryoma: Thanks, Jack!"}
+{"id": 6536, "en": "Benkei: P-Pero... aun con la ayuda de Texas Mack, contra\ntantos enemigos...", "en_ref": "Benkei: B-But... even with Texas Mack's help,\ntaking on this many enemies is..."}
+{"id": 6537, "en": "Ryoma: ¡Benkei! ¡¡Musashi no se quejaba nunca, ni en\nmomentos así!!", "en_ref": "Ryoma: Benkei!\nMusashi never whined, even at times like this!!"}
+{"id": 6538, "en": "Benkei: P-Perdón. ¡No es momento de quejarse!", "en_ref": "Benkei: S-Sorry.\nI can't afford to be whining!"}
+{"id": 6539, "en": "Hayato: ¡Ryo! ¡Es como la otra vez! ¡Tenemos a los Bado\nahí al lado!", "en_ref": "Hayato: Ryo!\nIt's just like before!\nBado is right nearby!"}
+{"id": 6540, "en": "Hayato: ¡¡Si no nos repartimos para derribarlos,\ndestruirán el laboratorio!!", "en_ref": "Hayato: If we don't split up and take them down,\nthe lab is gonna be destroyed!!"}
+{"id": 6541, "en": "Ryoma: ¡Entendido! ¡Jack, ocúpate tú también de uno!", "en_ref": "Ryoma: Understood!\nJack, I'm counting on you to take one too!"}
+{"id": 6542, "en": "Jack: ¡OK, déjamelo a mí!", "en_ref": "Jack: OK, leave it to me!"}
+{"id": 6543, "en": "Saotome: ¡N-No! ¡¡La base...!!", "en_ref": "Saotome: N-No! The base is...!!"}
+{"id": 6544, "en": "Koji: ¡Lo que pensaba, el enemigo también ha venido aquí!\n¡Justo como dijo $n!", "en_ref": "Koji: Just as I thought, the enemy came here too!\nIt's exactly like $n said!"}
+{"id": 6545, "en": "Ryoma: ¡Koji! ¡¡Y $n!!", "en_ref": "Ryoma: Koji!\nAnd $n!!"}
+{"id": 6546, "en": "$n: He notado que el enemigo venía hacia aquí.", "en_ref": "$n: I felt the enemy's presence over here."}
+{"id": 6547, "en": "$n: He percibido aquí la presencia del enemigo.", "en_ref": "$n: I sensed the enemy's presence here."}
+{"id": 6548, "en": "$n: He notado la presencia del enemigo por\naquí...", "en_ref": "$n: I felt the enemy's presence over here..."}
+{"id": 6549, "en": "$n: ¡Me olía que el enemigo andaba por aquí!", "en_ref": "$n: I caught wind of the enemy over here!"}
+{"id": 6550, "en": "$n: He notado aquí la presencia del enemigo.", "en_ref": "$n: I felt the enemy's presence here."}
+{"id": 6551, "en": "$n: He percibido la presencia del enemigo en\nesta zona.", "en_ref": "$n: I sensed the enemy's presence in this area."}
+{"id": 6552, "en": "$n: H-He notado aquí la presencia del enemigo...", "en_ref": "$n: I-I felt the enemy's presence here..."}
+{"id": 6553, "en": "$n: ¡He notado al enemigo por aquí!", "en_ref": "$n: I felt the enemy over here!"}
+{"id": 6554, "en": "Koji: ¡Musashi! ¡Mazinger Z también puede volar ya!", "en_ref": "Koji: Musashi!\nMazinger Z can fly now too!"}
 {"id": 6555, "en": "Benkei: ...", "en_ref": "Benkei: ..."}
-{"id": 6556, "en_ref": "Koji: Wait, you're not Musashi?"}
-{"id": 6557, "en_ref": "Ryoma: ...Musashi is gone."}
-{"id": 6558, "en_ref": "Koji: What do you mean!?"}
-{"id": 6559, "en_ref": "Hayato: ...We'll talk later. For now,\nour priority is defeating the enemy!"}
-{"id": 6560, "en_ref": "Koji: R-Right..."}
-{"id": 6561, "en_ref": "Koji: (Don't tell me... Musashi...)"}
-{"id": 6562, "en_ref": "$n: (Just as I thought... Like I felt back then...\ndid something happen to Musashi!?)"}
-{"id": 6563, "en_ref": "$n: (As I suspected...\nJust as I sensed back then...\nDid something happen to Musashi?)"}
-{"id": 6564, "en_ref": "$n: (I-I knew it... Just like I felt back then...\ndid something happen to Musashi!?)"}
-{"id": 6565, "en_ref": "$n: (I knew it... Just like I felt back then...\ndid somethin' happen to Musashi!?)"}
-{"id": 6566, "en_ref": "$n: (Just as I thought... Like I felt back then...\ndid something happen to Musashi!?)"}
-{"id": 6567, "en_ref": "$n: (Just as I thought...\nMuch like I sensed back then...\nHas something happened to Musashi!?)"}
-{"id": 6568, "en_ref": "$n: (I-I knew it... Just like I felt back then...\ndid something happen to Musashi!?)"}
-{"id": 6569, "en_ref": "$n: (I knew it... Just like I felt back then...\ndid something happen to Musashi!?)"}
-{"id": 6570, "en_ref": "Koji: With the Jet Scrander on my side...\nyou guys ain't a threat to me anymore!!"}
-{"id": 6571, "en_ref": "Gorgon: Don't get cocky just because you can fly!"}
-{"id": 6572, "en_ref": "Sayaka: I'll show you the power of Diana A,\ndeveloped specifically for combat!"}
-{"id": 6573, "en_ref": "Gorgon: Hmph... But the outcome is obvious!"}
-{"id": 6574, "en_ref": "Boss: Even without a power-up, the Borot can fight\njust fine, see!"}
-{"id": 6575, "en_ref": "Gorgon: Because of this thing, Ashura's plan failed...\nI can't let my guard down...!"}
-{"id": 6576, "en_ref": "Ryoma: Feel my wrath...\nThe wrath of Getter!!"}
-{"id": 6577, "en_ref": "Gorgon: Wh-What!? Getter Dragon's power is\nrising above its specs!? Wh-What is this!?"}
-{"id": 6578, "en_ref": "Hayato: I've never hated you bastards as much\nas I do today...!!"}
-{"id": 6579, "en_ref": "Gorgon: N-Ngh... What is this power!?\nIs this Getter's true strength!?"}
-{"id": 6580, "en_ref": "Benkei: I'll avenge Musashi...\nI'll be the one to do it!!"}
-{"id": 6581, "en_ref": "Gorgon: Power that exceeds our data!?\nBut I'll make you suffer the same fate!!"}
-{"id": 6582, "en_ref": "Jack: With my maximum power, I'll take you down\nand avenge Musashi!!"}
-{"id": 6583, "en_ref": "Gorgon: I'll return those words right back at you!"}
-{"id": 6584, "en_ref": "Ryusei: So this is Archduke Gorgon!\nI couldn't ask for a better opponent!!"}
-{"id": 6585, "en_ref": "Gorgon: Silence!\nI'll turn the tables on you!!"}
-{"id": 6586, "en_ref": "$n: Could it be... you guys are the ones\nwho got Musashi!?"}
-{"id": 6587, "en_ref": "$n: Could it be... you were the ones\nwho killed Musashi!?"}
-{"id": 6588, "en_ref": "$n: D-Did you guys...\ndid you do that to Musashi!?"}
-{"id": 6589, "en_ref": "$n: Wait, don't tell me...\nYou guys took out Musashi!?"}
-{"id": 6590, "en_ref": "$n: Could it be... you're the ones\nwho killed Musashi!?"}
-{"id": 6591, "en_ref": "$n: Are you the ones...\nwho killed Musashi!?"}
-{"id": 6592, "en_ref": "$n: C-Could it be... you're the ones\nwho did that to Musashi!?"}
-{"id": 6593, "en_ref": "$n: Wait, are you the guys who got Musashi!?"}
-{"id": 6594, "en_ref": "Gorgon: Hehehe...\nAnd what if I said yes?"}
-{"id": 6595, "en_ref": "Gorgon: Hmph, that's enough stalling.\nI'll watch the rest from up high."}
-{"id": 6596, "en_ref": "Ryoma: He's back!?"}
-{"id": 6597, "en_ref": "Brocken: Hehehe...\nThe real battle starts now."}
-{"id": 6598, "en_ref": "Brocken: Now, I shall show you all hell..."}
-{"id": 6599, "en_ref": "Koji: What're you talkin' about!?\nThat's my line!!"}
-{"id": 6600, "en_ref": "Brocken: Koji Kabuto... Don't get cocky just \n'cause Mazinger Z can fly."}
+{"id": 6556, "en": "Koji: Oye, ¿no eres Musashi?", "en_ref": "Koji: Wait, you're not Musashi?"}
+{"id": 6557, "en": "Ryoma: ...Musashi ya no está.", "en_ref": "Ryoma: ...Musashi is gone."}
+{"id": 6558, "en": "Koji: ¿¡Cómo que no está!?", "en_ref": "Koji: What do you mean!?"}
+{"id": 6559, "en": "Hayato: ...Luego hablamos. ¡Lo primero es derrotar al\nenemigo!", "en_ref": "Hayato: ...We'll talk later. For now,\nour priority is defeating the enemy!"}
+{"id": 6560, "en": "Koji: V-Vale...", "en_ref": "Koji: R-Right..."}
+{"id": 6561, "en": "Koji: (No me digas que... Musashi...)", "en_ref": "Koji: (Don't tell me... Musashi...)"}
+{"id": 6562, "en": "$n: (Lo que pensaba... Como lo que noté\nentonces... ¿¡Le ha pasado algo a Musashi!?)", "en_ref": "$n: (Just as I thought... Like I felt back then...\ndid something happen to Musashi!?)"}
+{"id": 6563, "en": "$n: (Lo que sospechaba... Tal como percibí\nentonces... ¿Le ha ocurrido algo a Musashi?)", "en_ref": "$n: (As I suspected...\nJust as I sensed back then...\nDid something happen to Musashi?)"}
+{"id": 6564, "en": "$n: (L-Lo sabía... Como lo que sentí entonces...\n¿¡Le ha pasado algo a Musashi!?)", "en_ref": "$n: (I-I knew it... Just like I felt back then...\ndid something happen to Musashi!?)"}
+{"id": 6565, "en": "$n: (Lo sabía... Igualito que lo que noté\nentonces... ¿¡Le ha pasado algo a Musashi!?)", "en_ref": "$n: (I knew it... Just like I felt back then...\ndid somethin' happen to Musashi!?)"}
+{"id": 6566, "en": "$n: (Lo que pensaba... Como lo que noté\nentonces... ¿¡Le ha pasado algo a Musashi!?)", "en_ref": "$n: (Just as I thought... Like I felt back then...\ndid something happen to Musashi!?)"}
+{"id": 6567, "en": "$n: (Tal como pensaba... Igual que lo que percibí\nentonces... ¿¡Le ha ocurrido algo a Musashi!?)", "en_ref": "$n: (Just as I thought...\nMuch like I sensed back then...\nHas something happened to Musashi!?)"}
+{"id": 6568, "en": "$n: (L-Lo sabía... Como lo que sentí entonces...\n¿¡Le ha pasado algo a Musashi!?)", "en_ref": "$n: (I-I knew it... Just like I felt back then...\ndid something happen to Musashi!?)"}
+{"id": 6569, "en": "$n: (Lo sabía... Igual que lo que sentí\nentonces... ¿¡Le ha pasado algo a Musashi!?)", "en_ref": "$n: (I knew it... Just like I felt back then...\ndid something happen to Musashi!?)"}
+{"id": 6570, "en": "Koji: Con el Jet Scrander de mi parte... ¡¡ya no me dais\nningún miedo!!", "en_ref": "Koji: With the Jet Scrander on my side...\nyou guys ain't a threat to me anymore!!"}
+{"id": 6571, "en": "Gorgon: ¡No te crezcas solo porque puedas volar!", "en_ref": "Gorgon: Don't get cocky just because you can fly!"}
+{"id": 6572, "en": "Sayaka: ¡Te enseñaré el poder de Diana A, creada\nespecialmente para el combate!", "en_ref": "Sayaka: I'll show you the power of Diana A,\ndeveloped specifically for combat!"}
+{"id": 6573, "en": "Gorgon: Hum... ¡Pero el resultado está cantado!", "en_ref": "Gorgon: Hmph... But the outcome is obvious!"}
+{"id": 6574, "en": "Boss: ¡Aun sin que lo refuercen, el Borot se las apaña de\nsobra en combate!", "en_ref": "Boss: Even without a power-up, the Borot can fight\njust fine, see!"}
+{"id": 6575, "en": "Gorgon: Por culpa de este fracasó el plan de Ashler... ¡No\npuedo bajar la guardia...!", "en_ref": "Gorgon: Because of this thing, Ashura's plan failed...\nI can't let my guard down...!"}
+{"id": 6576, "en": "Ryoma: Prueba mi ira... ¡¡La ira del Getter!!", "en_ref": "Ryoma: Feel my wrath...\nThe wrath of Getter!!"}
+{"id": 6577, "en": "Gorgon: ¿¡Q-Qué!? ¿¡La potencia de Getter Dragon supera\nsus especificaciones!? ¿¡Q-Qué es esto!?", "en_ref": "Gorgon: Wh-What!? Getter Dragon's power is\nrising above its specs!? Wh-What is this!?"}
+{"id": 6578, "en": "Hayato: ¡¡Nunca os había odiado tanto como hoy...!!", "en_ref": "Hayato: I've never hated you bastards as much\nas I do today...!!"}
+{"id": 6579, "en": "Gorgon: U-Ugh... ¿¡Qué poder es este!? ¿¡Es la verdadera\nfuerza del Getter!?", "en_ref": "Gorgon: N-Ngh... What is this power!?\nIs this Getter's true strength!?"}
+{"id": 6580, "en": "Benkei: Vengaré al veterano Musashi... ¡¡Lo haré yo!!", "en_ref": "Benkei: I'll avenge Musashi...\nI'll be the one to do it!!"}
+{"id": 6581, "en": "Gorgon: ¿¡Una fuerza superior a la de nuestros datos!?\n¡¡Pero correrás su misma suerte!!", "en_ref": "Gorgon: Power that exceeds our data!?\nBut I'll make you suffer the same fate!!"}
+{"id": 6582, "en": "Jack: ¡Con mi MAXIMUM POWER, te derrotaré y vengaré a\nMusashi!", "en_ref": "Jack: With my maximum power, I'll take you down\nand avenge Musashi!!"}
+{"id": 6583, "en": "Gorgon: ¡Esas mismas palabras te las devuelvo yo a ti!", "en_ref": "Gorgon: I'll return those words right back at you!"}
+{"id": 6584, "en": "Ryusei: ¡Así que este es el archiduque Gorgon! ¡¡No\npodría pedir mejor rival!!", "en_ref": "Ryusei: So this is Archduke Gorgon!\nI couldn't ask for a better opponent!!"}
+{"id": 6585, "en": "Gorgon: ¡Silencio! ¡¡Se van a volver las tornas!!", "en_ref": "Gorgon: Silence!\nI'll turn the tables on you!!"}
+{"id": 6586, "en": "$n: No me digas que... ¿¡fuisteis vosotros los\nque acabasteis con Musashi!?", "en_ref": "$n: Could it be... you guys are the ones\nwho got Musashi!?"}
+{"id": 6587, "en": "$n: ¿No seréis vosotros... quienes matasteis a\nMusashi?", "en_ref": "$n: Could it be... you were the ones\nwho killed Musashi!?"}
+{"id": 6588, "en": "$n: ¿F-Fuisteis vosotros...? ¿¡Vosotros le\nhicisteis eso a Musashi!?", "en_ref": "$n: D-Did you guys...\ndid you do that to Musashi!?"}
+{"id": 6589, "en": "$n: Un momento, no me digas... ¿¡os cargasteis\nvosotros a Musashi!?", "en_ref": "$n: Wait, don't tell me...\nYou guys took out Musashi!?"}
+{"id": 6590, "en": "$n: ¿No seréis vosotros... los que matasteis a\nMusashi?", "en_ref": "$n: Could it be... you're the ones\nwho killed Musashi!?"}
+{"id": 6591, "en": "$n: ¿Fuisteis vosotros... los que matasteis a\nMusashi?", "en_ref": "$n: Are you the ones...\nwho killed Musashi!?"}
+{"id": 6592, "en": "$n: ¿N-No seréis vosotros... los que le hicisteis\neso a Musashi?", "en_ref": "$n: C-Could it be... you're the ones\nwho did that to Musashi!?"}
+{"id": 6593, "en": "$n: Un momento, ¿¡sois vosotros los que\nacabasteis con Musashi!?", "en_ref": "$n: Wait, are you the guys who got Musashi!?"}
+{"id": 6594, "en": "Gorgon: Je, je, je... ¿Y si te digo que sí?", "en_ref": "Gorgon: Hehehe...\nAnd what if I said yes?"}
+{"id": 6595, "en": "Gorgon: Hum, ya he ganado bastante tiempo. Veré el\nresto desde las alturas.", "en_ref": "Gorgon: Hmph, that's enough stalling.\nI'll watch the rest from up high."}
+{"id": 6596, "en": "Ryoma: ¿¡Ha vuelto!?", "en_ref": "Ryoma: He's back!?"}
+{"id": 6597, "en": "Broken: Je, je, je... Ahora empieza lo bueno.", "en_ref": "Brocken: Hehehe...\nThe real battle starts now."}
+{"id": 6598, "en": "Broken: Bien, os voy a enseñar a todos el infierno...", "en_ref": "Brocken: Now, I shall show you all hell..."}
+{"id": 6599, "en": "Koji: ¿¡Qué dices!? ¡¡Eso lo tendría que decir yo!!", "en_ref": "Koji: What're you talkin' about!?\nThat's my line!!"}
+{"id": 6600, "en": "Broken: Koji Kabuto... No te crezcas solo porque Mazinger\nZ pueda volar.", "en_ref": "Brocken: Koji Kabuto... Don't get cocky just \n'cause Mazinger Z can fly."}
 {"id": 6601, "en": "Koji: ¿¡Qué!?", "en_ref": "Koji: What!?"}
-{"id": 6602, "en_ref": "$n: Wh-What is this...!?\nThis intense pressure..."}
-{"id": 6603, "en_ref": "$n: Wh-What is this...?\nSuch immense pressure..."}
-{"id": 6604, "en_ref": "$n: Wh-What is this...?\nTh-This intense pressure..."}
-{"id": 6605, "en_ref": "$n: Wh-Whoa...\nWhat's with this crazy pressure...?"}
-{"id": 6606, "en_ref": "$n: Wh-What is this...?\nThis overwhelming pressure..."}
-{"id": 6607, "en_ref": "$n: Wh-What is this...?\nSuch overwhelming pressure..."}
-{"id": 6608, "en_ref": "$n: Wh-What is this...?\nTh-This overwhelming pressure..."}
-{"id": 6609, "en_ref": "$n: Wh-What...?\nWhat's with this crazy pressure...?"}
-{"id": 6610, "en_ref": "Ryusei: Y-Yeah...\nI'm sensing the presence of something totally insane..."}
-{"id": 6611, "en_ref": "Koji: If you guys are sensing something\nat the exact same time..."}
-{"id": 6612, "en_ref": "Ryoma: Wh-What!? An earthquake!?"}
-{"id": 6613, "en_ref": "Hayato: No, that's not it!\nThe very air is trembling!"}
-{"id": 6614, "en_ref": "Koji: Ngh... Even I'm starting to get\na bad feeling about this!!"}
-{"id": 6615, "en_ref": "$n: Here it comes!"}
-{"id": 6616, "en_ref": "$n: It's coming."}
-{"id": 6617, "en_ref": "$n: H-Here it comes!"}
-{"id": 6618, "en_ref": "$n: Heads up, here it comes!"}
-{"id": 6619, "en_ref": "$n: Brace yourselves, it's coming!"}
-{"id": 6620, "en_ref": "$n: It is coming."}
-{"id": 6621, "en_ref": "$n: H-Here it comes...!"}
-{"id": 6622, "en_ref": "$n: Look out, here it comes!"}
-{"id": 6623, "en_ref": "Brocken: Come forth!\nThe strongest dragon, RyuOhKi!!"}
-{"id": 6624, "en_ref": "Brocken: And the invincible tiger, KoOhKi!!"}
-{"id": 6625, "en_ref": "Koji: Wh-What is that!?"}
-{"id": 6626, "en_ref": "Ryoma: A dragon and a tiger!?"}
-{"id": 6627, "en_ref": "Boss: A Mechanical Beast!?"}
-{"id": 6628, "en_ref": "Sayaka: No, rather than a Mechanical Beast...\nIt looks like a living creature!!"}
-{"id": 6629, "en_ref": "Brocken: Indeed. These are no Mechanical Beasts.\nThey are the ultimate excavated weapons,\nawakened after an eternity!"}
-{"id": 6630, "en_ref": "Hayato: Excavated weapons!?"}
-{"id": 6631, "en_ref": "Brocken: Yes. And they are my trump card!"}
-{"id": 6632, "en_ref": "Brocken: Now, RyuOhKi! And KoOhKi!\nSlaughter them all!!"}
-{"id": 6633, "en_ref": "Ryoma: Damn it! One thing after another!!"}
-{"id": 6634, "en_ref": "Ryusei: Be careful!\nThey're different from any enemy we've faced!"}
+{"id": 6602, "en": "$n: ¿¡Q-Qué es esto...!? Esta presión tan\nintensa...", "en_ref": "$n: Wh-What is this...!?\nThis intense pressure..."}
+{"id": 6603, "en": "$n: ¿Q-Qué es esto...? Qué presión tan inmensa...", "en_ref": "$n: Wh-What is this...?\nSuch immense pressure..."}
+{"id": 6604, "en": "$n: ¿Q-Qué es esto...? E-Esta presión tan\nintensa...", "en_ref": "$n: Wh-What is this...?\nTh-This intense pressure..."}
+{"id": 6605, "en": "$n: H-Hala... ¿De dónde sale esta presión tan\nbestia...?", "en_ref": "$n: Wh-Whoa...\nWhat's with this crazy pressure...?"}
+{"id": 6606, "en": "$n: ¿Q-Qué es esto...? Esta presión\nabrumadora...", "en_ref": "$n: Wh-What is this...?\nThis overwhelming pressure..."}
+{"id": 6607, "en": "$n: ¿Q-Qué es esto...? Qué presión tan\nabrumadora...", "en_ref": "$n: Wh-What is this...?\nSuch overwhelming pressure..."}
+{"id": 6608, "en": "$n: ¿Q-Qué es esto...? E-Esta presión\nabrumadora...", "en_ref": "$n: Wh-What is this...?\nTh-This overwhelming pressure..."}
+{"id": 6609, "en": "$n: ¿Q-Qué...? ¿Y esta presión tan bestia...?", "en_ref": "$n: Wh-What...?\nWhat's with this crazy pressure...?"}
+{"id": 6610, "en": "Ryusei: S-Sí... Noto una presencia absolutamente brutal...", "en_ref": "Ryusei: Y-Yeah...\nI'm sensing the presence of something totally insane..."}
+{"id": 6611, "en": "Koji: Si los dos notáis algo a la vez...", "en_ref": "Koji: If you guys are sensing something\nat the exact same time..."}
+{"id": 6612, "en": "Ryoma: ¿¡Q-Qué!? ¿¡Un terremoto!?", "en_ref": "Ryoma: Wh-What!? An earthquake!?"}
+{"id": 6613, "en": "Hayato: ¡No, no es eso! ¡Lo que tiembla es el aire!", "en_ref": "Hayato: No, that's not it!\nThe very air is trembling!"}
+{"id": 6614, "en": "Koji: Ugh... ¡¡Hasta a mí me empieza a dar mala espina!!", "en_ref": "Koji: Ngh... Even I'm starting to get\na bad feeling about this!!"}
+{"id": 6615, "en": "$n: ¡Ya viene!", "en_ref": "$n: Here it comes!"}
+{"id": 6616, "en": "$n: Ahí viene.", "en_ref": "$n: It's coming."}
+{"id": 6617, "en": "$n: ¡Y-Ya viene!", "en_ref": "$n: H-Here it comes!"}
+{"id": 6618, "en": "$n: ¡Ojo, que viene!", "en_ref": "$n: Heads up, here it comes!"}
+{"id": 6619, "en": "$n: ¡Preparaos, ya viene!", "en_ref": "$n: Brace yourselves, it's coming!"}
+{"id": 6620, "en": "$n: Ya está aquí.", "en_ref": "$n: It is coming."}
+{"id": 6621, "en": "$n: ¡Y-Ya viene...!", "en_ref": "$n: H-Here it comes...!"}
+{"id": 6622, "en": "$n: ¡Cuidado, que ya viene!", "en_ref": "$n: Look out, here it comes!"}
+{"id": 6623, "en": "Broken: ¡Aparece! ¡¡RyuOhKi, el dragón más fuerte!!", "en_ref": "Brocken: Come forth!\nThe strongest dragon, RyuOhKi!!"}
+{"id": 6624, "en": "Broken: ¡¡Y KoOhKi, el tigre invencible!!", "en_ref": "Brocken: And the invincible tiger, KoOhKi!!"}
+{"id": 6625, "en": "Koji: ¿¡Q-Qué es eso!?", "en_ref": "Koji: Wh-What is that!?"}
+{"id": 6626, "en": "Ryoma: ¿¡Un dragón y un tigre!?", "en_ref": "Ryoma: A dragon and a tiger!?"}
+{"id": 6627, "en": "Boss: ¿¡Una Bestia Mecánica!?", "en_ref": "Boss: A Mechanical Beast!?"}
+{"id": 6628, "en": "Sayaka: No, más que una Bestia Mecánica... ¡¡parece un\nser vivo!!", "en_ref": "Sayaka: No, rather than a Mechanical Beast...\nIt looks like a living creature!!"}
+{"id": 6629, "en": "Broken: Exacto. No son Bestias Mecánicas. ¡Son las armas\ndesenterradas definitivas, despertadas de un sueño\neterno!", "en_ref": "Brocken: Indeed. These are no Mechanical Beasts.\nThey are the ultimate excavated weapons,\nawakened after an eternity!"}
+{"id": 6630, "en": "Hayato: ¿¡Armas desenterradas!?", "en_ref": "Hayato: Excavated weapons!?"}
+{"id": 6631, "en": "Broken: Sí. ¡Y son mi carta secreta!", "en_ref": "Brocken: Yes. And they are my trump card!"}
+{"id": 6632, "en": "Broken: ¡Adelante, RyuOhKi! ¡Y KoOhKi! ¡¡Acabad con\ntodos!!", "en_ref": "Brocken: Now, RyuOhKi! And KoOhKi!\nSlaughter them all!!"}
+{"id": 6633, "en": "Ryoma: ¡Maldita sea! ¡¡No paran de salir!!", "en_ref": "Ryoma: Damn it! One thing after another!!"}
+{"id": 6634, "en": "Ryusei: ¡Cuidado! ¡No son como los enemigos de hasta\nahora!", "en_ref": "Ryusei: Be careful!\nThey're different from any enemy we've faced!"}
 {"id": 6635, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6636, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6637, "en": "$n: ...", "en_ref": "$n: ..."}
@@ -6641,166 +6641,166 @@
 {"id": 6640, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6641, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6642, "en": "$n: ...", "en_ref": "$n: ..."}
-{"id": 6643, "en_ref": "$n: (This feeling...)"}
-{"id": 6644, "en_ref": "$n: (This sensation...)"}
-{"id": 6645, "en_ref": "$n: (What is this feeling...?)"}
-{"id": 6646, "en_ref": "$n: (What's with this vibe...?)"}
-{"id": 6647, "en_ref": "$n: (This feeling...)"}
-{"id": 6648, "en_ref": "$n: (This presence...)"}
-{"id": 6649, "en_ref": "$n: (Th-This feeling...)"}
-{"id": 6650, "en_ref": "$n: (What's this feeling...?)"}
-{"id": 6651, "en_ref": "$n: (Is this the same as when I first\npiloted the Grungust Type 2...?)"}
-{"id": 6652, "en_ref": "$n: (Is this the same sensation as my\nfirst time piloting the Grungust Type 2...?)"}
-{"id": 6653, "en_ref": "$n: (Is this... the same as when I\nfirst piloted the Grungust Type 2...?)"}
-{"id": 6654, "en_ref": "$n: (Is this the same vibe as when I\nfirst hopped in the Grungust Type 2...?)"}
-{"id": 6655, "en_ref": "$n: (Is this the same feeling as when\nI first piloted the Grungust Type 2...?)"}
-{"id": 6656, "en_ref": "$n: (Is this the same sensation as when\nI first piloted the Grungust Type 2...?)"}
-{"id": 6657, "en_ref": "$n: (Is this... the same feeling as when\nI first piloted the Grungust Type 2...?)"}
-{"id": 6658, "en_ref": "$n: (Is this the same as when I first\ngot in the Grungust Type 2...?)"}
+{"id": 6643, "en": "$n: (Esta sensación...)", "en_ref": "$n: (This feeling...)"}
+{"id": 6644, "en": "$n: (Esta percepción...)", "en_ref": "$n: (This sensation...)"}
+{"id": 6645, "en": "$n: (¿Qué es esta sensación...?)", "en_ref": "$n: (What is this feeling...?)"}
+{"id": 6646, "en": "$n: (¿Y esta sensación tan rara...?)", "en_ref": "$n: (What's with this vibe...?)"}
+{"id": 6647, "en": "$n: (Esta sensación...)", "en_ref": "$n: (This feeling...)"}
+{"id": 6648, "en": "$n: (Esta presencia...)", "en_ref": "$n: (This presence...)"}
+{"id": 6649, "en": "$n: (E-Esta sensación...)", "en_ref": "$n: (Th-This feeling...)"}
+{"id": 6650, "en": "$n: (¿Qué es lo que siento...?)", "en_ref": "$n: (What's this feeling...?)"}
+{"id": 6651, "en": "$n: (¿Es como la primera vez que piloté el\nGrungust Tipo 2...?)", "en_ref": "$n: (Is this the same as when I first\npiloted the Grungust Type 2...?)"}
+{"id": 6652, "en": "$n: (¿Es la misma sensación que cuando piloté\npor primera vez el Grungust Tipo 2...?)", "en_ref": "$n: (Is this the same sensation as my\nfirst time piloting the Grungust Type 2...?)"}
+{"id": 6653, "en": "$n: (¿Es... como la primera vez que piloté el\nGrungust Tipo 2...?)", "en_ref": "$n: (Is this... the same as when I\nfirst piloted the Grungust Type 2...?)"}
+{"id": 6654, "en": "$n: (¿Es lo mismo que cuando me subí por\nprimera vez al Grungust Tipo 2...?)", "en_ref": "$n: (Is this the same vibe as when I\nfirst hopped in the Grungust Type 2...?)"}
+{"id": 6655, "en": "$n: (¿Es lo mismo que sentí al pilotar por\nprimera vez el Grungust Tipo 2...?)", "en_ref": "$n: (Is this the same feeling as when\nI first piloted the Grungust Type 2...?)"}
+{"id": 6656, "en": "$n: (¿Es la misma percepción que al pilotar por\nprimera vez el Grungust Tipo 2...?)", "en_ref": "$n: (Is this the same sensation as when\nI first piloted the Grungust Type 2...?)"}
+{"id": 6657, "en": "$n: (¿Es... lo mismo que sentí la primera vez que\npiloté el Grungust Tipo 2...?)", "en_ref": "$n: (Is this... the same feeling as when\nI first piloted the Grungust Type 2...?)"}
+{"id": 6658, "en": "$n: (¿Es como cuando me monté por primera vez\nen el Grungust Tipo 2...?)", "en_ref": "$n: (Is this the same as when I first\ngot in the Grungust Type 2...?)"}
 {"id": 6659, "en": "RyuOhKi: ...", "en_ref": "RyuOhKi: ..."}
 {"id": 6660, "en": "KoOhKi: ...", "en_ref": "KoOhKi: ..."}
-{"id": 6661, "en_ref": "$n: (Th-This is...)"}
-{"id": 6662, "en_ref": "$n: (Wh-What is this...?)"}
-{"id": 6663, "en_ref": "$n: (Th-This is...)"}
-{"id": 6664, "en_ref": "$n: (Wh-Whoa, what's this...?)"}
-{"id": 6665, "en_ref": "$n: (Th-This is...)"}
-{"id": 6666, "en_ref": "$n: (Wh-What is this...?)"}
-{"id": 6667, "en_ref": "$n: (Th-This is...)"}
-{"id": 6668, "en_ref": "$n: (Wh-What is this...?)"}
-{"id": 6669, "en_ref": "Koji: What's wrong, $n!? Keep spacing\nout and you'll get shot down!!"}
-{"id": 6670, "en_ref": "$n: ...They're suffering..."}
-{"id": 6671, "en_ref": "$n: ...They are suffering..."}
-{"id": 6672, "en_ref": "$n: ...They're in pain..."}
-{"id": 6673, "en_ref": "$n: ...Those guys are sufferin'..."}
-{"id": 6674, "en_ref": "$n: ...Those children are suffering..."}
-{"id": 6675, "en_ref": "$n: ...They are suffering..."}
-{"id": 6676, "en_ref": "$n: ...Those children are in pain..."}
-{"id": 6677, "en_ref": "$n: ...Those poor things are suffering..."}
-{"id": 6678, "en_ref": "Koji: Wh-What are you talking about!?"}
-{"id": 6679, "en_ref": "Hayato: Suffering...? Are you saying\nthose things have their own egos, $n!?"}
-{"id": 6680, "en_ref": "$n: Yeah, I can tell. They're suffering...!"}
-{"id": 6681, "en_ref": "$n: Yes, I can tell. They are suffering...!"}
-{"id": 6682, "en_ref": "$n: Yeah, I can tell. They're in pain...!"}
-{"id": 6683, "en_ref": "$n: Yeah, I can tell. Those guys are sufferin'...!"}
-{"id": 6684, "en_ref": "$n: Yes, I can tell.\nThose children are suffering...!"}
-{"id": 6685, "en_ref": "$n: Yes, I can tell. They are suffering...!"}
-{"id": 6686, "en_ref": "$n: Yes, I can tell. Those children are in pain...!"}
-{"id": 6687, "en_ref": "$n: Yeah, I can tell!\nThose poor things are suffering...!"}
-{"id": 6688, "en_ref": "Boss: How the heck can you tell somethin' like that, see!?"}
-{"id": 6689, "en_ref": "Ryusei: No, wait. Their Grungust Type 2 is equipped with\nthe T-LINK System, a telekinesis perception amplifier."}
-{"id": 6690, "en_ref": "Ryusei: I don't feel anything, but...\nmaybe $n is forming a telekinesis link\nwith those Dragon Tiger robots..."}
-{"id": 6691, "en_ref": "Koji: No way! You're saying their consciousness is linked\nwith those pseudo-Mechanical Beasts!?"}
-{"id": 6692, "en_ref": "Ryusei: I can hardly believe it myself, but that's exactly\nwhat the T-LINK System can do!"}
+{"id": 6661, "en": "$n: (E-Esto es...)", "en_ref": "$n: (Th-This is...)"}
+{"id": 6662, "en": "$n: (¿Q-Qué es esto...?)", "en_ref": "$n: (Wh-What is this...?)"}
+{"id": 6663, "en": "$n: (E-Esto es...)", "en_ref": "$n: (Th-This is...)"}
+{"id": 6664, "en": "$n: (H-Hala, ¿qué es esto...?)", "en_ref": "$n: (Wh-Whoa, what's this...?)"}
+{"id": 6665, "en": "$n: (E-Esto es...)", "en_ref": "$n: (Th-This is...)"}
+{"id": 6666, "en": "$n: (¿Q-Qué es esto...?)", "en_ref": "$n: (Wh-What is this...?)"}
+{"id": 6667, "en": "$n: (E-Esto es...)", "en_ref": "$n: (Th-This is...)"}
+{"id": 6668, "en": "$n: (¿Q-Qué es esto...?)", "en_ref": "$n: (Wh-What is this...?)"}
+{"id": 6669, "en": "Koji: ¿¡Qué te pasa, $n!? ¡¡Como sigas en las\nnubes, te van a derribar!!", "en_ref": "Koji: What's wrong, $n!? Keep spacing\nout and you'll get shot down!!"}
+{"id": 6670, "en": "$n: ...Están sufriendo...", "en_ref": "$n: ...They're suffering..."}
+{"id": 6671, "en": "$n: ...Sufren...", "en_ref": "$n: ...They are suffering..."}
+{"id": 6672, "en": "$n: ...Les duele...", "en_ref": "$n: ...They're in pain..."}
+{"id": 6673, "en": "$n: ...Esos dos lo están pasando mal...", "en_ref": "$n: ...Those guys are sufferin'..."}
+{"id": 6674, "en": "$n: ...Esos pequeños están sufriendo...", "en_ref": "$n: ...Those children are suffering..."}
+{"id": 6675, "en": "$n: ...Sufren...", "en_ref": "$n: ...They are suffering..."}
+{"id": 6676, "en": "$n: ...Esos pequeños sienten dolor...", "en_ref": "$n: ...Those children are in pain..."}
+{"id": 6677, "en": "$n: ...Pobrecitos, están sufriendo...", "en_ref": "$n: ...Those poor things are suffering..."}
+{"id": 6678, "en": "Koji: ¿¡D-De qué estás hablando!?", "en_ref": "Koji: Wh-What are you talking about!?"}
+{"id": 6679, "en": "Hayato: ¿Sufriendo...? ¿¡Dices que esas cosas tienen\nconciencia propia, $n!?", "en_ref": "Hayato: Suffering...? Are you saying\nthose things have their own egos, $n!?"}
+{"id": 6680, "en": "$n: Sí, lo noto. ¡Están sufriendo...!", "en_ref": "$n: Yeah, I can tell. They're suffering...!"}
+{"id": 6681, "en": "$n: Sí, lo percibo. ¡Sufren...!", "en_ref": "$n: Yes, I can tell. They are suffering...!"}
+{"id": 6682, "en": "$n: Sí, lo noto. ¡Les duele...!", "en_ref": "$n: Yeah, I can tell. They're in pain...!"}
+{"id": 6683, "en": "$n: Sí, lo noto. ¡Esos dos lo están pasando\nmal...!", "en_ref": "$n: Yeah, I can tell. Those guys are sufferin'...!"}
+{"id": 6684, "en": "$n: Sí, lo noto. ¡Esos pequeños están\nsufriendo...!", "en_ref": "$n: Yes, I can tell.\nThose children are suffering...!"}
+{"id": 6685, "en": "$n: Sí, lo percibo. ¡Sufren...!", "en_ref": "$n: Yes, I can tell. They are suffering...!"}
+{"id": 6686, "en": "$n: Sí, lo noto. ¡Esos pequeños sienten dolor...!", "en_ref": "$n: Yes, I can tell. Those children are in pain...!"}
+{"id": 6687, "en": "$n: ¡Sí, lo noto! ¡Pobrecitos, están sufriendo...!", "en_ref": "$n: Yeah, I can tell!\nThose poor things are suffering...!"}
+{"id": 6688, "en": "Boss: ¿¡Y tú cómo vas a saber una cosa así!?", "en_ref": "Boss: How the heck can you tell somethin' like that, see!?"}
+{"id": 6689, "en": "Ryusei: No, espera. Su Grungust Tipo 2 lleva el Sistema\nT-LINK, un amplificador de la percepción telequinética.", "en_ref": "Ryusei: No, wait. Their Grungust Type 2 is equipped with\nthe T-LINK System, a telekinesis perception amplifier."}
+{"id": 6690, "en": "Ryusei: Yo no siento nada, pero... puede que $n\nesté formando un enlace telequinético con esos robots\ndragón y tigre...", "en_ref": "Ryusei: I don't feel anything, but...\nmaybe $n is forming a telekinesis link\nwith those Dragon Tiger robots..."}
+{"id": 6691, "en": "Koji: ¡No fastidies! ¿¡Dices que su conciencia se ha\nenlazado con la de esas seudobestias mecánicas!?", "en_ref": "Koji: No way! You're saying their consciousness is linked\nwith those pseudo-Mechanical Beasts!?"}
+{"id": 6692, "en": "Ryusei: A mí también me cuesta creerlo, ¡pero el Sistema\nT-LINK puede hacer justo eso!", "en_ref": "Ryusei: I can hardly believe it myself, but that's exactly\nwhat the T-LINK System can do!"}
 {"id": 6693, "en": "Koji: ...", "en_ref": "Koji: ..."}
-{"id": 6694, "en_ref": "Ryusei: How about it, $n!?\nCan you sense anything else!?"}
-{"id": 6695, "en_ref": "$n: ...They're being controlled..."}
-{"id": 6696, "en_ref": "$n: ...They are being controlled..."}
-{"id": 6697, "en_ref": "$n: ...They're being controlled..."}
-{"id": 6698, "en_ref": "$n: ...They're bein' controlled..."}
-{"id": 6699, "en_ref": "$n: ...Those children are being controlled..."}
-{"id": 6700, "en_ref": "$n: ...They are being controlled..."}
-{"id": 6701, "en_ref": "$n: ...Those children are being controlled..."}
-{"id": 6702, "en_ref": "$n: ...Those poor things are being controlled..."}
-{"id": 6703, "en_ref": "Koji: Being controlled... By Count Brocken!?"}
-{"id": 6704, "en_ref": "$n: Probably. If we shoot down the\nGhoul... they might stop attacking us."}
-{"id": 6705, "en_ref": "$n: Most likely. If we shoot down the\nGhoul... they may cease their attack."}
-{"id": 6706, "en_ref": "$n: Probably. If we shoot down the\nGhoul... they might stop attacking us."}
-{"id": 6707, "en_ref": "$n: Probably. If we shoot down the\nGhoul... they might just stop attackin' us."}
-{"id": 6708, "en_ref": "$n: Probably. If we shoot down the Ghoul...\nthose children might stop attacking us."}
-{"id": 6709, "en_ref": "$n: Most likely. If we shoot down the\nGhoul... they may cease their attack."}
-{"id": 6710, "en_ref": "$n: Probably. If we shoot down the Ghoul...\nthose children might stop attacking us."}
-{"id": 6711, "en_ref": "$n: Probably! If we shoot down the Ghoul...\nthose poor things might stop attacking us!"}
-{"id": 6712, "en_ref": "Koji: You might be right. Baron Ashura controls\nMechanical Beasts with a staff, after all!"}
-{"id": 6713, "en_ref": "Ryusei: All right, let's shoot down the Ghoul first!"}
-{"id": 6714, "en_ref": "Ryoma: Right. Let's trust $n's instincts!"}
-{"id": 6715, "en_ref": "Koji: I don't care what you brought with you, I'll show\nyou that you're no match for me and Mazinger!!"}
-{"id": 6716, "en_ref": "Brocken: You won't be saying that for long, Koji Kabuto!!"}
-{"id": 6717, "en_ref": "Sayaka: If we shoot down Count Brocken's\nGhoul, those robots will...!"}
-{"id": 6718, "en_ref": "Brocken: Grrr... So you've decided to target me!"}
-{"id": 6719, "en_ref": "Boss: Come down here and fight yours truly!"}
-{"id": 6720, "en_ref": "Brocken: Fools. Do you truly believe you\ncan fight me on equal terms!?"}
-{"id": 6721, "en_ref": "Ryoma: Because of you, Musashi is...!!\nI will absolutely never forgive you!!"}
-{"id": 6722, "en_ref": "Brocken: Urgh... As expected, facing\nthe original Dragon is...!?"}
-{"id": 6723, "en_ref": "Hayato: Prepare yourself.\nI'll send you right after Musashi...!"}
-{"id": 6724, "en_ref": "Brocken: D-Damn it... Even if it is the original Liger!!"}
-{"id": 6725, "en_ref": "Benkei: Watch me, Musashi! I'll avenge you!!"}
-{"id": 6726, "en_ref": "Brocken: Wh-What!? What are these\nreadings from the Getter Rays monitor!?"}
-{"id": 6727, "en_ref": "Jack: You are no match for Texas Mack!"}
-{"id": 6728, "en_ref": "Brocken: Damn you... Stop spouting nonsense!"}
-{"id": 6729, "en_ref": "Ryusei: So this is Count Brocken...\nI'll separate that head from your body permanently!!"}
-{"id": 6730, "en_ref": "Brocken: Silence! That is my line!!"}
-{"id": 6731, "en_ref": "$n: If we just defeat him,\nthose Dragon Tiger robots will...!"}
-{"id": 6732, "en_ref": "$n: If we defeat him,\nthose Dragon Tiger robots will...!"}
-{"id": 6733, "en_ref": "$n: If we shoot down this Ghoul,\nthose Dragon Tiger robots will...!"}
-{"id": 6734, "en_ref": "$n: If we just beat this guy,\nthose Dragon Tiger robots will...!"}
-{"id": 6735, "en_ref": "$n: If we shoot down this Ghoul,\nthose Dragon Tiger robots will...!"}
-{"id": 6736, "en_ref": "$n: If we shoot down this Ghoul,\nthose Dragon Tiger robots will...!"}
-{"id": 6737, "en_ref": "$n: If we shoot down this Ghoul,\nthose Dragon Tiger robots will...!"}
-{"id": 6738, "en_ref": "$n: If we shoot down this Ghoul,\nthose Dragon Tiger robots will...!"}
-{"id": 6739, "en_ref": "Brocken: Urgh, I won't let you!"}
-{"id": 6740, "en_ref": "$n: Why are you suffering like this!?"}
-{"id": 6741, "en_ref": "$n: Why must you suffer like this!?"}
-{"id": 6742, "en_ref": "$n: Why are you in so much pain!?"}
-{"id": 6743, "en_ref": "$n: Why're you sufferin' like this!?"}
-{"id": 6744, "en_ref": "$n: Why are you suffering like this!?"}
-{"id": 6745, "en_ref": "$n: Why must you suffer like this!?"}
-{"id": 6746, "en_ref": "$n: Why are you in so much pain!?"}
-{"id": 6747, "en_ref": "$n: Why are you suffering like this!?"}
+{"id": 6694, "en": "Ryusei: ¿Qué tal, $n? ¿¡Notas algo más!?", "en_ref": "Ryusei: How about it, $n!?\nCan you sense anything else!?"}
+{"id": 6695, "en": "$n: ...Los están controlando...", "en_ref": "$n: ...They're being controlled..."}
+{"id": 6696, "en": "$n: ...Alguien los controla...", "en_ref": "$n: ...They are being controlled..."}
+{"id": 6697, "en": "$n: ...Los están controlando...", "en_ref": "$n: ...They're being controlled..."}
+{"id": 6698, "en": "$n: ...Los están manejando...", "en_ref": "$n: ...They're bein' controlled..."}
+{"id": 6699, "en": "$n: ...A esos pequeños los están controlando...", "en_ref": "$n: ...Those children are being controlled..."}
+{"id": 6700, "en": "$n: ...Alguien los controla...", "en_ref": "$n: ...They are being controlled..."}
+{"id": 6701, "en": "$n: ...A esos pequeños los están controlando...", "en_ref": "$n: ...Those children are being controlled..."}
+{"id": 6702, "en": "$n: ...A esos pobrecitos los están controlando...", "en_ref": "$n: ...Those poor things are being controlled..."}
+{"id": 6703, "en": "Koji: ¿¡Los controla... el Conde Broken!?", "en_ref": "Koji: Being controlled... By Count Brocken!?"}
+{"id": 6704, "en": "$n: Seguramente. Si derribamos el Ghoul... quizá\ndejen de atacarnos.", "en_ref": "$n: Probably. If we shoot down the\nGhoul... they might stop attacking us."}
+{"id": 6705, "en": "$n: Es lo más probable. Si derribamos el Ghoul...\npuede que cese su ataque.", "en_ref": "$n: Most likely. If we shoot down the\nGhoul... they may cease their attack."}
+{"id": 6706, "en": "$n: Seguramente. Si derribamos el Ghoul... quizá\ndejen de atacarnos.", "en_ref": "$n: Probably. If we shoot down the\nGhoul... they might stop attacking us."}
+{"id": 6707, "en": "$n: Seguramente. Si nos cargamos el Ghoul...\nigual dejan de atacarnos.", "en_ref": "$n: Probably. If we shoot down the\nGhoul... they might just stop attackin' us."}
+{"id": 6708, "en": "$n: Seguramente. Si derribamos el Ghoul... quizá\nesos pequeños dejen de atacarnos.", "en_ref": "$n: Probably. If we shoot down the Ghoul...\nthose children might stop attacking us."}
+{"id": 6709, "en": "$n: Es lo más probable. Si derribamos el Ghoul...\npuede que cese su ataque.", "en_ref": "$n: Most likely. If we shoot down the\nGhoul... they may cease their attack."}
+{"id": 6710, "en": "$n: Seguramente. Si derribamos el Ghoul... quizá\nesos pequeños dejen de atacarnos.", "en_ref": "$n: Probably. If we shoot down the Ghoul...\nthose children might stop attacking us."}
+{"id": 6711, "en": "$n: ¡Seguramente! Si derribamos el Ghoul... ¡igual\nesos pobrecitos dejan de atacarnos!", "en_ref": "$n: Probably! If we shoot down the Ghoul...\nthose poor things might stop attacking us!"}
+{"id": 6712, "en": "Koji: Puede que tengas razón. ¡Al fin y al cabo, el Barón\nAshler controla a las Bestias Mecánicas con un bastón!", "en_ref": "Koji: You might be right. Baron Ashura controls\nMechanical Beasts with a staff, after all!"}
+{"id": 6713, "en": "Ryusei: ¡Bien, primero derribemos el Ghoul!", "en_ref": "Ryusei: All right, let's shoot down the Ghoul first!"}
+{"id": 6714, "en": "Ryoma: Sí. ¡Confiemos en la intuición de $n!", "en_ref": "Ryoma: Right. Let's trust $n's instincts!"}
+{"id": 6715, "en": "Koji: Me da igual lo que te hayas traído, ¡¡te demostraré\nque no puedes con Mazinger y conmigo!!", "en_ref": "Koji: I don't care what you brought with you, I'll show\nyou that you're no match for me and Mazinger!!"}
+{"id": 6716, "en": "Broken: ¡¡Ya no podrás decir eso mucho más, Koji Kabuto!!", "en_ref": "Brocken: You won't be saying that for long, Koji Kabuto!!"}
+{"id": 6717, "en": "Sayaka: ¡Si derribamos el Ghoul del Conde Broken, esos\nrobots...!", "en_ref": "Sayaka: If we shoot down Count Brocken's\nGhoul, those robots will...!"}
+{"id": 6718, "en": "Broken: Grrr... ¡Habéis venido a por mí!", "en_ref": "Brocken: Grrr... So you've decided to target me!"}
+{"id": 6719, "en": "Boss: ¡Baja aquí y pelea con un servidor!", "en_ref": "Boss: Come down here and fight yours truly!"}
+{"id": 6720, "en": "Broken: Necio. ¿¡De verdad crees que puedes luchar\nconmigo de igual a igual!?", "en_ref": "Brocken: Fools. Do you truly believe you\ncan fight me on equal terms!?"}
+{"id": 6721, "en": "Ryoma: ¡¡Por tu culpa, Musashi...!! ¡¡Jamás te lo perdonaré!!", "en_ref": "Ryoma: Because of you, Musashi is...!!\nI will absolutely never forgive you!!"}
+{"id": 6722, "en": "Broken: Ugh... Claro, contra el Dragon original...", "en_ref": "Brocken: Urgh... As expected, facing\nthe original Dragon is...!?"}
+{"id": 6723, "en": "Hayato: Prepárate. ¡Te voy a mandar con Musashi...!", "en_ref": "Hayato: Prepare yourself.\nI'll send you right after Musashi...!"}
+{"id": 6724, "en": "Broken: M-Maldición... ¡¡Aunque sea el Liger original!!", "en_ref": "Brocken: D-Damn it... Even if it is the original Liger!!"}
+{"id": 6725, "en": "Benkei: ¡Mírame, veterano Musashi! ¡¡Te vengaré!!", "en_ref": "Benkei: Watch me, Musashi! I'll avenge you!!"}
+{"id": 6726, "en": "Broken: ¿¡Q-Qué!? ¿¡Qué son estas lecturas del monitor\nde rayos Getter!?", "en_ref": "Brocken: Wh-What!? What are these\nreadings from the Getter Rays monitor!?"}
+{"id": 6727, "en": "Jack: ¡No eres rival para Texas Mack!", "en_ref": "Jack: You are no match for Texas Mack!"}
+{"id": 6728, "en": "Broken: Maldito... ¡Déjate de tonterías!", "en_ref": "Brocken: Damn you... Stop spouting nonsense!"}
+{"id": 6729, "en": "Ryusei: Así que este es el Conde Broken... ¡¡Voy a\nsepararte esa cabeza del cuerpo para siempre!!", "en_ref": "Ryusei: So this is Count Brocken...\nI'll separate that head from your body permanently!!"}
+{"id": 6730, "en": "Broken: ¡Silencio! ¡¡Eso lo digo yo!!", "en_ref": "Brocken: Silence! That is my line!!"}
+{"id": 6731, "en": "$n: ¡Si derrotamos a este, esos robots dragón y\ntigre...!", "en_ref": "$n: If we just defeat him,\nthose Dragon Tiger robots will...!"}
+{"id": 6732, "en": "$n: ¡Si lo vencemos, esos robots dragón y\ntigre...!", "en_ref": "$n: If we defeat him,\nthose Dragon Tiger robots will...!"}
+{"id": 6733, "en": "$n: ¡Si derribamos este Ghoul, esos robots\ndragón y tigre...!", "en_ref": "$n: If we shoot down this Ghoul,\nthose Dragon Tiger robots will...!"}
+{"id": 6734, "en": "$n: ¡Si nos cargamos a este, esos robots\ndragón y tigre...!", "en_ref": "$n: If we just beat this guy,\nthose Dragon Tiger robots will...!"}
+{"id": 6735, "en": "$n: ¡Si derribamos este Ghoul, esos robots\ndragón y tigre...!", "en_ref": "$n: If we shoot down this Ghoul,\nthose Dragon Tiger robots will...!"}
+{"id": 6736, "en": "$n: ¡Si derribamos este Ghoul, esos robots\ndragón y tigre...!", "en_ref": "$n: If we shoot down this Ghoul,\nthose Dragon Tiger robots will...!"}
+{"id": 6737, "en": "$n: ¡Si derribamos este Ghoul, esos robots\ndragón y tigre...!", "en_ref": "$n: If we shoot down this Ghoul,\nthose Dragon Tiger robots will...!"}
+{"id": 6738, "en": "$n: ¡Si derribamos este Ghoul, esos robots\ndragón y tigre...!", "en_ref": "$n: If we shoot down this Ghoul,\nthose Dragon Tiger robots will...!"}
+{"id": 6739, "en": "Broken: ¡Ugh, no te dejaré!", "en_ref": "Brocken: Urgh, I won't let you!"}
+{"id": 6740, "en": "$n: ¿¡Por qué sufrís tanto!?", "en_ref": "$n: Why are you suffering like this!?"}
+{"id": 6741, "en": "$n: ¿¡Por qué debéis sufrir así!?", "en_ref": "$n: Why must you suffer like this!?"}
+{"id": 6742, "en": "$n: ¿¡Por qué os duele tanto!?", "en_ref": "$n: Why are you in so much pain!?"}
+{"id": 6743, "en": "$n: ¿¡Por qué lo estáis pasando tan mal!?", "en_ref": "$n: Why're you sufferin' like this!?"}
+{"id": 6744, "en": "$n: ¿¡Por qué sufrís tanto!?", "en_ref": "$n: Why are you suffering like this!?"}
+{"id": 6745, "en": "$n: ¿¡Por qué debéis sufrir así!?", "en_ref": "$n: Why must you suffer like this!?"}
+{"id": 6746, "en": "$n: ¿¡Por qué os duele tanto!?", "en_ref": "$n: Why are you in so much pain!?"}
+{"id": 6747, "en": "$n: ¿¡Por qué sufrís tanto!?", "en_ref": "$n: Why are you suffering like this!?"}
 {"id": 6748, "en": "RyuOhKi: ...", "en_ref": "RyuOhKi: ..."}
-{"id": 6749, "en_ref": "$n: What are you!?\nWhat did you come all this way to do!?"}
-{"id": 6750, "en_ref": "$n: What are you!?\nWhat is your purpose in coming here!?"}
-{"id": 6751, "en_ref": "$n: What are you!?\nWhat did you come all this way to do!?"}
-{"id": 6752, "en_ref": "$n: What are you!?\nWhat'd you come all this way to do!?"}
-{"id": 6753, "en_ref": "$n: What are you!?\nWhat did you come all this way to do!?"}
-{"id": 6754, "en_ref": "$n: What are you!?\nWhat is your purpose in coming here!?"}
-{"id": 6755, "en_ref": "$n: What are you!?\nWhat did you come all this way to do!?"}
-{"id": 6756, "en_ref": "$n: What are you!?\nWhat did you come all this way to do!?"}
+{"id": 6749, "en": "$n: ¿¡Qué sois!? ¿¡A qué habéis venido hasta\naquí!?", "en_ref": "$n: What are you!?\nWhat did you come all this way to do!?"}
+{"id": 6750, "en": "$n: ¿¡Qué sois!? ¿¡Con qué propósito habéis\nvenido!?", "en_ref": "$n: What are you!?\nWhat is your purpose in coming here!?"}
+{"id": 6751, "en": "$n: ¿¡Qué sois!? ¿¡A qué habéis venido hasta\naquí!?", "en_ref": "$n: What are you!?\nWhat did you come all this way to do!?"}
+{"id": 6752, "en": "$n: ¿¡Qué sois!? ¿¡Qué se os ha perdido por\naquí!?", "en_ref": "$n: What are you!?\nWhat'd you come all this way to do!?"}
+{"id": 6753, "en": "$n: ¿¡Qué sois!? ¿¡A qué habéis venido hasta\naquí!?", "en_ref": "$n: What are you!?\nWhat did you come all this way to do!?"}
+{"id": 6754, "en": "$n: ¿¡Qué sois!? ¿¡Con qué propósito habéis\nvenido!?", "en_ref": "$n: What are you!?\nWhat is your purpose in coming here!?"}
+{"id": 6755, "en": "$n: ¿¡Qué sois!? ¿¡A qué habéis venido hasta\naquí!?", "en_ref": "$n: What are you!?\nWhat did you come all this way to do!?"}
+{"id": 6756, "en": "$n: ¿¡Qué sois!? ¿¡A qué habéis venido hasta\naquí!?", "en_ref": "$n: What are you!?\nWhat did you come all this way to do!?"}
 {"id": 6757, "en": "KoOhKi: ...", "en_ref": "KoOhKi: ..."}
-{"id": 6758, "en_ref": "Brocken: D-Damn it!! To think you would target me first...!"}
-{"id": 6759, "en_ref": "Brocken: Did you realize I was controlling those two!?"}
-{"id": 6760, "en_ref": "Brocken: No matter. Merely acquiring combat data on\nGetter Dragon, RyuOhKi, and KoOhKi is a major victory!"}
+{"id": 6758, "en": "Broken: ¡¡M-Maldición!! ¡Mira que venir primero a por mí...!", "en_ref": "Brocken: D-Damn it!! To think you would target me first...!"}
+{"id": 6759, "en": "Broken: ¿¡Os habéis dado cuenta de que yo controlaba a\nesos dos!?", "en_ref": "Brocken: Did you realize I was controlling those two!?"}
+{"id": 6760, "en": "Broken: ¡Da igual! ¡Solo con los datos de combate de\nGetter Dragon, RyuOhKi y KoOhKi ya es una gran victoria!", "en_ref": "Brocken: No matter. Merely acquiring combat data on\nGetter Dragon, RyuOhKi, and KoOhKi is a major victory!"}
 {"id": 6761, "en": "RyuOhKi: ...", "en_ref": "RyuOhKi: ..."}
 {"id": 6762, "en": "KoOhKi: ...", "en_ref": "KoOhKi: ..."}
-{"id": 6763, "en_ref": "Koji: They stopped moving."}
-{"id": 6764, "en_ref": "Ryoma: You're right. Just like $n said."}
-{"id": 6765, "en_ref": "Hayato: What about $n?"}
-{"id": 6766, "en_ref": "Ryusei: Trying to talk to those Dragon Tiger robots..."}
-{"id": 6767, "en_ref": "$n: Answer me. What are you?"}
-{"id": 6768, "en_ref": "$n: Answer me. What exactly are you?"}
-{"id": 6769, "en_ref": "$n: Please, tell me... What are you?"}
-{"id": 6770, "en_ref": "$n: Answer me. What are you?"}
-{"id": 6771, "en_ref": "$n: Answer me. What are you?"}
-{"id": 6772, "en_ref": "$n: Answer me. What exactly are you?"}
-{"id": 6773, "en_ref": "$n: Answer me. What are you?"}
-{"id": 6774, "en_ref": "$n: Answer me! What are you?"}
+{"id": 6763, "en": "Koji: Se han parado.", "en_ref": "Koji: They stopped moving."}
+{"id": 6764, "en": "Ryoma: Es verdad. Tal como dijo $n.", "en_ref": "Ryoma: You're right. Just like $n said."}
+{"id": 6765, "en": "Hayato: ¿Y $n?", "en_ref": "Hayato: What about $n?"}
+{"id": 6766, "en": "Ryusei: Intentando hablar con esos robots dragón y\ntigre...", "en_ref": "Ryusei: Trying to talk to those Dragon Tiger robots..."}
+{"id": 6767, "en": "$n: Contestadme. ¿Qué sois?", "en_ref": "$n: Answer me. What are you?"}
+{"id": 6768, "en": "$n: Contestadme. ¿Qué sois exactamente?", "en_ref": "$n: Answer me. What exactly are you?"}
+{"id": 6769, "en": "$n: Por favor, decidme... ¿Qué sois?", "en_ref": "$n: Please, tell me... What are you?"}
+{"id": 6770, "en": "$n: Contestadme. ¿Qué sois?", "en_ref": "$n: Answer me. What are you?"}
+{"id": 6771, "en": "$n: Contestadme. ¿Qué sois?", "en_ref": "$n: Answer me. What are you?"}
+{"id": 6772, "en": "$n: Contestadme. ¿Qué sois exactamente?", "en_ref": "$n: Answer me. What exactly are you?"}
+{"id": 6773, "en": "$n: Contestadme. ¿Qué sois?", "en_ref": "$n: Answer me. What are you?"}
+{"id": 6774, "en": "$n: ¡Contestadme! ¿Qué sois?", "en_ref": "$n: Answer me! What are you?"}
 {"id": 6775, "en": "RyuOhKi: ...", "en_ref": "RyuOhKi: ..."}
 {"id": 6776, "en": "KoOhKi: ...", "en_ref": "KoOhKi: ..."}
-{"id": 6777, "en_ref": "Sayaka: (Does $n know those Dragon Tiger\nrobots have their own egos...?)"}
+{"id": 6777, "en": "Sayaka: (¿Sabrá $n que esos robots dragón y\ntigre tienen conciencia propia...?)", "en_ref": "Sayaka: (Does $n know those Dragon Tiger\nrobots have their own egos...?)"}
 {"id": 6778, "en": "Ryusei: !?", "en_ref": "Ryusei: !?"}
-{"id": 6779, "en_ref": "Ryusei: (What the...? The T-LINK\nSystem's link gauge is spiking...)"}
-{"id": 6780, "en_ref": "Ryusei: (Is this mine? No... I'm not forming\na telekinesis link right now! That means...)"}
-{"id": 6781, "en_ref": "Koji: What's wrong, $n!?"}
-{"id": 6782, "en_ref": "$n: Ngh... My head..."}
-{"id": 6783, "en_ref": "$n: Ngh... My head..."}
-{"id": 6784, "en_ref": "$n: Ngh... My head..."}
-{"id": 6785, "en_ref": "$n: Ngh... My head..."}
-{"id": 6786, "en_ref": "$n: Ugh... My head..."}
-{"id": 6787, "en_ref": "$n: Ugh... My head..."}
-{"id": 6788, "en_ref": "$n: Ugh... My head..."}
-{"id": 6789, "en_ref": "$n: Ugh... My head..."}
-{"id": 6790, "en_ref": "Ryusei: (Ngh... Th-This is... I can feel $n's\ntelekinesis even without a T-LINK connector!)"}
-{"id": 6791, "en_ref": "Ryusei: Stop, $n! It's dangerous!\nDon't push the telekinesis link any further!!"}
-{"id": 6792, "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with theirs..."}
-{"id": 6793, "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with theirs..."}
-{"id": 6794, "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with theirs..."}
-{"id": 6795, "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with theirs..."}
-{"id": 6796, "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with those children..."}
-{"id": 6797, "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with theirs..."}
-{"id": 6798, "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with those children..."}
-{"id": 6799, "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with those children..."}
-{"id": 6800, "en_ref": "Benkei: They're getting away!!"}
-{"id": 6801, "en_ref": "Koji: So... they were enemies after all?"}
-{"id": 6802, "en_ref": "Ryusei: Hey! What's wrong, $n!!"}
+{"id": 6779, "en": "Ryusei: (¿Pero qué...? El indicador de enlace del Sistema\nT-LINK está disparado...)", "en_ref": "Ryusei: (What the...? The T-LINK\nSystem's link gauge is spiking...)"}
+{"id": 6780, "en": "Ryusei: (¿Será el mío? No... ¡Yo ahora no estoy formando\nningún enlace telequinético! Entonces...)", "en_ref": "Ryusei: (Is this mine? No... I'm not forming\na telekinesis link right now! That means...)"}
+{"id": 6781, "en": "Koji: ¿¡Qué te pasa, $n!?", "en_ref": "Koji: What's wrong, $n!?"}
+{"id": 6782, "en": "$n: Ugh... La cabeza...", "en_ref": "$n: Ngh... My head..."}
+{"id": 6783, "en": "$n: Ugh... La cabeza...", "en_ref": "$n: Ngh... My head..."}
+{"id": 6784, "en": "$n: Ugh... La cabeza...", "en_ref": "$n: Ngh... My head..."}
+{"id": 6785, "en": "$n: Ugh... La cabeza...", "en_ref": "$n: Ngh... My head..."}
+{"id": 6786, "en": "$n: Ay... Mi cabeza...", "en_ref": "$n: Ugh... My head..."}
+{"id": 6787, "en": "$n: Ay... Mi cabeza...", "en_ref": "$n: Ugh... My head..."}
+{"id": 6788, "en": "$n: Ay... Mi cabeza...", "en_ref": "$n: Ugh... My head..."}
+{"id": 6789, "en": "$n: Ay... Mi cabeza...", "en_ref": "$n: Ugh... My head..."}
+{"id": 6790, "en": "Ryusei: (Ugh... E-Esto es... ¡Siento la telequinesis de\n$n hasta sin el conector T-LINK!)", "en_ref": "Ryusei: (Ngh... Th-This is... I can feel $n's\ntelekinesis even without a T-LINK connector!)"}
+{"id": 6791, "en": "Ryusei: ¡Para, $n! ¡Es peligroso! ¡¡No sigas\nforzando el enlace telequinético!!", "en_ref": "Ryusei: Stop, $n! It's dangerous!\nDon't push the telekinesis link any further!!"}
+{"id": 6792, "en": "$n: ...Un poco más... y mi conciencia... se enlazará\ncon la suya...", "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with theirs..."}
+{"id": 6793, "en": "$n: ...Un poco más... y mi conciencia... se enlazará\ncon la suya...", "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with theirs..."}
+{"id": 6794, "en": "$n: ...Un poco más... y mi conciencia... se enlazará\ncon la suya...", "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with theirs..."}
+{"id": 6795, "en": "$n: ...Un poco más... y mi conciencia... se enlazará\ncon la suya...", "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with theirs..."}
+{"id": 6796, "en": "$n: ...Un poco más... y mi conciencia... se enlazará\ncon la de esos pequeños...", "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with those children..."}
+{"id": 6797, "en": "$n: ...Un poco más... y mi conciencia... se enlazará\ncon la suya...", "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with theirs..."}
+{"id": 6798, "en": "$n: ...Un poco más... y mi conciencia... se enlazará\ncon la de esos pequeños...", "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with those children..."}
+{"id": 6799, "en": "$n: ...Un poco más... y mi conciencia... se enlazará\ncon la de esos pequeños...", "en_ref": "$n: ...Just a little more... and my\nconsciousness... will link with those children..."}
+{"id": 6800, "en": "Benkei: ¡¡Se escapan!!", "en_ref": "Benkei: They're getting away!!"}
+{"id": 6801, "en": "Koji: Entonces... ¿eran enemigos, después de todo?", "en_ref": "Koji: So... they were enemies after all?"}
+{"id": 6802, "en": "Ryusei: ¡Eh! ¡¡Qué te pasa, $n!!", "en_ref": "Ryusei: Hey! What's wrong, $n!!"}
 {"id": 6803, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6804, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6805, "en": "$n: ...", "en_ref": "$n: ..."}
@@ -6809,356 +6809,356 @@
 {"id": 6808, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6809, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 6810, "en": "$n: ...", "en_ref": "$n: ..."}
-{"id": 6811, "en_ref": "Ryusei: Pull yourself together, $n!!"}
-{"id": 6812, "en_ref": "Aoba: Target has breached the airspace over Tokyo-2!"}
-{"id": 6813, "en_ref": "Hyuga: Evangelion Unit-01, ready to launch!"}
-{"id": 6814, "en_ref": "Misato: Are you alright, Shinji?"}
-{"id": 6815, "en_ref": "Shinji: Yes. I'll... do what I can."}
+{"id": 6811, "en": "Ryusei: ¡¡Aguanta, $n!!", "en_ref": "Ryusei: Pull yourself together, $n!!"}
+{"id": 6812, "en": "Aoba: ¡El objetivo ha entrado en el espacio aéreo de\nTokio-2!", "en_ref": "Aoba: Target has breached the airspace over Tokyo-2!"}
+{"id": 6813, "en": "Hyuga: ¡Evangelion Unidad 01, lista para salir!", "en_ref": "Hyuga: Evangelion Unit-01, ready to launch!"}
+{"id": 6814, "en": "Misato: ¿Estás bien, Shinji?", "en_ref": "Misato: Are you alright, Shinji?"}
+{"id": 6815, "en": "Shinji: Sí. Haré... lo que pueda.", "en_ref": "Shinji: Yes. I'll... do what I can."}
 {"id": 6816, "en": "Misato: ...", "en_ref": "Misato: ..."}
-{"id": 6817, "en_ref": "Shinji: If Londo Bell isn't going to launch...\nthen I'm the only one who can do this, aren't I?"}
+{"id": 6817, "en": "Shinji: Si Londo Bell no va a salir... solo puedo hacerlo yo,\n¿no?", "en_ref": "Shinji: If Londo Bell isn't going to launch...\nthen I'm the only one who can do this, aren't I?"}
 {"id": 6818, "en": "Misato: ...", "en_ref": "Misato: ..."}
-{"id": 6819, "en_ref": "Misato: ...That's right.\nBut having you pilot the Evangelion\nhalf-heartedly... would just be a liability."}
+{"id": 6819, "en": "Misato: ...Eso es. Pero, si pilotas el Evangelion sin\nconvicción... solo serás un estorbo.", "en_ref": "Misato: ...That's right.\nBut having you pilot the Evangelion\nhalf-heartedly... would just be a liability."}
 {"id": 6820, "en": "Ritsuko: ...", "en_ref": "Ritsuko: ..."}
-{"id": 6821, "en_ref": "Shinji: It's fine... I'm here of my own free will.\nBesides, this is the only thing...\nI can do right now."}
+{"id": 6821, "en": "Shinji: No pasa nada... Estoy aquí porque quiero. Además,\nahora mismo esto es... lo único que puedo hacer.", "en_ref": "Shinji: It's fine... I'm here of my own free will.\nBesides, this is the only thing...\nI can do right now."}
 {"id": 6822, "en": "Misato: Shinji...", "en_ref": "Misato: Shinji..."}
-{"id": 6823, "en_ref": "Misato: ...Understood.\nEvangelion Unit-01, launch!"}
-{"id": 6824, "en_ref": "Aoba: High-energy reaction detected inside the target!"}
+{"id": 6823, "en": "Misato: ...De acuerdo. ¡Sale la Evangelion Unidad 01!", "en_ref": "Misato: ...Understood.\nEvangelion Unit-01, launch!"}
+{"id": 6824, "en": "Aoba: ¡Reacción de alta energía dentro del objetivo!", "en_ref": "Aoba: High-energy reaction detected inside the target!"}
 {"id": 6825, "en": "Misato: ¿¡Qué!?", "en_ref": "Misato: What!?"}
-{"id": 6826, "en_ref": "Aoba: It's accelerating along the perimeter!\nIt's converging!!"}
-{"id": 6827, "en_ref": "Ritsuko: It can't be! It was aiming for Unit-01\nright as it launched...!?"}
-{"id": 6828, "en_ref": "Misato: No! Dodge!!"}
+{"id": 6826, "en": "Aoba: ¡Se acelera por el perímetro! ¡¡Se está\nconcentrando!!", "en_ref": "Aoba: It's accelerating along the perimeter!\nIt's converging!!"}
+{"id": 6827, "en": "Ritsuko: ¡No puede ser! ¿¡Apuntaba a la Unidad 01 justo\nal salir...!?", "en_ref": "Ritsuko: It can't be! It was aiming for Unit-01\nright as it launched...!?"}
+{"id": 6828, "en": "Misato: ¡No! ¡¡Esquívalo!!", "en_ref": "Misato: No! Dodge!!"}
 {"id": 6829, "en": "Shinji: ¿¡Eh!?", "en_ref": "Shinji: Huh!?"}
-{"id": 6830, "en_ref": "Shinji: Aaaaaaaargh!!"}
-{"id": 6831, "en_ref": "Misato: Pull it back, hurry!!"}
-{"id": 6832, "en_ref": "Aoba: Target has gone completely silent!"}
+{"id": 6830, "en": "Shinji: ¡¡Aaaaaaaah!!", "en_ref": "Shinji: Aaaaaaaargh!!"}
+{"id": 6831, "en": "Misato: ¡¡Recogedla, deprisa!!", "en_ref": "Misato: Pull it back, hurry!!"}
+{"id": 6832, "en": "Aoba: ¡El objetivo ha quedado en silencio total!", "en_ref": "Aoba: Target has gone completely silent!"}
 {"id": 6833, "en": "Misato: ¿¡Y Shinji!?", "en_ref": "Misato: What about Shinji!?"}
-{"id": 6834, "en_ref": "Hyuga: He's alive!"}
-{"id": 6835, "en_ref": "Maya: Unit-01 recovered! Moving to Cage 7!"}
-{"id": 6836, "en_ref": "Aoba: Target has begun moving!"}
+{"id": 6834, "en": "Hyuga: ¡Está vivo!", "en_ref": "Hyuga: He's alive!"}
+{"id": 6835, "en": "Maya: ¡Unidad 01 recuperada! ¡La llevamos a la jaula 7!", "en_ref": "Maya: Unit-01 recovered! Moving to Cage 7!"}
+{"id": 6836, "en": "Aoba: ¡El objetivo empieza a moverse!", "en_ref": "Aoba: Target has begun moving!"}
 {"id": 6837, "en": "Misato: !!", "en_ref": "Misato: !!"}
-{"id": 6838, "en_ref": "Aoba: Target has reached the Zero Area!"}
-{"id": 6839, "en_ref": "Misato: Directly above NERV HQ!?\nIs it planning a direct attack!?"}
-{"id": 6840, "en_ref": "1. Destroy all Demon Empire units within 4 turns."}
-{"id": 6841, "en_ref": "1. Eva Unit 01 is attacked by the enemy.\n2. Shinji or Rei is shot down.\n3. Battleship destroyed. / 4. All allies destroyed."}
-{"id": 6842, "en_ref": "Aoba: 5 minutes until the enemy shield reaches HQ!"}
-{"id": 6843, "en_ref": "Hyuga: All preparations for firing the\nPositron Sniper Rifle are complete."}
-{"id": 6844, "en_ref": "Misato: We somehow made it just in time..."}
-{"id": 6845, "en_ref": "Ritsuko: Captain Katsuragi, the real test begins now."}
-{"id": 6846, "en_ref": "Misato: I know."}
+{"id": 6838, "en": "Aoba: ¡El objetivo ha llegado al área cero!", "en_ref": "Aoba: Target has reached the Zero Area!"}
+{"id": 6839, "en": "Misato: ¿¡Encima del cuartel general de NERV!? ¿¡Piensa\natacar directamente!?", "en_ref": "Misato: Directly above NERV HQ!?\nIs it planning a direct attack!?"}
+{"id": 6840, "en": "1. Destruye todas las unidades del Imperio Demoníaco\nen 4 turnos.", "en_ref": "1. Destroy all Demon Empire units within 4 turns."}
+{"id": 6841, "en": "1. Atacan a la EVA Unidad 01.\n2. Derriban a Shinji o a Rei.\n3. Destruyen tu nave. / 4. Derriban a todos los aliados.", "en_ref": "1. Eva Unit 01 is attacked by the enemy.\n2. Shinji or Rei is shot down.\n3. Battleship destroyed. / 4. All allies destroyed."}
+{"id": 6842, "en": "Aoba: ¡Cinco minutos para que el escudo enemigo llegue al\ncuartel general!", "en_ref": "Aoba: 5 minutes until the enemy shield reaches HQ!"}
+{"id": 6843, "en": "Hyuga: Terminados todos los preparativos para disparar\nel fusil de precisión de positrones.", "en_ref": "Hyuga: All preparations for firing the\nPositron Sniper Rifle are complete."}
+{"id": 6844, "en": "Misato: Por los pelos, pero hemos llegado...", "en_ref": "Misato: We somehow made it just in time..."}
+{"id": 6845, "en": "Ritsuko: Capitana Katsuragi, lo difícil empieza ahora.", "en_ref": "Ritsuko: Captain Katsuragi, the real test begins now."}
+{"id": 6846, "en": "Misato: Lo sé.", "en_ref": "Misato: I know."}
 {"id": 6847, "en": "Shinji: ...", "en_ref": "Shinji: ..."}
-{"id": 6848, "en_ref": "Shinji: Ayanami...\nWhy do you pilot an Eva?"}
+{"id": 6848, "en": "Shinji: Ayanami... ¿Por qué pilotas un EVA?", "en_ref": "Shinji: Ayanami...\nWhy do you pilot an Eva?"}
 {"id": 6849, "en": "Rei: ...", "en_ref": "Rei: ..."}
-{"id": 6850, "en_ref": "Rei: ...Because of my bonds."}
-{"id": 6851, "en_ref": "Shinji: Bonds?"}
-{"id": 6852, "en_ref": "Rei: Yes. Bonds."}
-{"id": 6853, "en_ref": "Shinji: With my father...?"}
-{"id": 6854, "en_ref": "Rei: ...With everyone."}
-{"id": 6855, "en_ref": "Shinji: You're strong, Ayanami..."}
-{"id": 6856, "en_ref": "Rei: I have nothing else."}
-{"id": 6857, "en_ref": "Shinji: ...Nothing else...?"}
-{"id": 6858, "en_ref": "Rei: Because it's like I was born to pilot an Eva..."}
-{"id": 6859, "en_ref": "Rei: If I don't pilot an Eva, I have no reason to exist."}
+{"id": 6850, "en": "Rei: ...Por los lazos.", "en_ref": "Rei: ...Because of my bonds."}
+{"id": 6851, "en": "Shinji: ¿Lazos?", "en_ref": "Shinji: Bonds?"}
+{"id": 6852, "en": "Rei: Sí. Lazos.", "en_ref": "Rei: Yes. Bonds."}
+{"id": 6853, "en": "Shinji: ¿Con mi padre...?", "en_ref": "Shinji: With my father...?"}
+{"id": 6854, "en": "Rei: ...Con todos.", "en_ref": "Rei: ...With everyone."}
+{"id": 6855, "en": "Shinji: Qué fuerte eres, Ayanami...", "en_ref": "Shinji: You're strong, Ayanami..."}
+{"id": 6856, "en": "Rei: No tengo nada más.", "en_ref": "Rei: I have nothing else."}
+{"id": 6857, "en": "Shinji: ¿...Nada más...?", "en_ref": "Shinji: ...Nothing else...?"}
+{"id": 6858, "en": "Rei: Es como si hubiera nacido para pilotar un EVA...", "en_ref": "Rei: Because it's like I was born to pilot an Eva..."}
+{"id": 6859, "en": "Rei: Si no piloto un EVA, no tengo razón de existir.", "en_ref": "Rei: If I don't pilot an Eva, I have no reason to exist."}
 {"id": 6860, "en": "Shinji: ...", "en_ref": "Shinji: ..."}
-{"id": 6861, "en_ref": "Rei: It's almost time."}
-{"id": 6862, "en_ref": "Shinji: Y-Yeah."}
-{"id": 6863, "en_ref": "Rei: Well then, goodbye."}
+{"id": 6861, "en": "Rei: Es casi la hora.", "en_ref": "Rei: It's almost time."}
+{"id": 6862, "en": "Shinji: S-Sí.", "en_ref": "Shinji: Y-Yeah."}
+{"id": 6863, "en": "Rei: Bueno, adiós.", "en_ref": "Rei: Well then, goodbye."}
 {"id": 6864, "en": "Shinji: ...", "en_ref": "Shinji: ..."}
-{"id": 6865, "en_ref": "Aoba: Message from the Federation Far East Branch!\nUnidentified flying objects are approaching\nthe area at high speed!"}
+{"id": 6865, "en": "Aoba: ¡Mensaje de la División de Extremo Oriente! ¡Se\nacercan a gran velocidad objetos voladores no\nidentificados!", "en_ref": "Aoba: Message from the Federation Far East Branch!\nUnidentified flying objects are approaching\nthe area at high speed!"}
 {"id": 6866, "en": "Misato: ¿¡Qué has dicho!?", "en_ref": "Misato: What did you say!?"}
-{"id": 6867, "en_ref": "Akira: That's... the Demon Empire!"}
-{"id": 6868, "en_ref": "Rei: Of all times, they had to come now!"}
-{"id": 6869, "en_ref": "Sharkin: I am Prince Sharkin of the Demon Empire!"}
-{"id": 6870, "en_ref": "Sharkin: The time has come to settle things with\nRaideen, Mazinger, and Getter, and paint\nthis world in the colors of the Demon Age!"}
-{"id": 6871, "en_ref": "Akira: Raideen and I will never let you\nget away with that!!"}
-{"id": 6872, "en_ref": "Ryoma: He's right! As long as we're here,\nyour era will never come!!"}
-{"id": 6873, "en_ref": "Sharkin: Hmph... Do you really have the leeway\nto be making such bold claims?"}
-{"id": 6874, "en_ref": "Koji: We've been on standby here just in case\nenemies like you showed up!"}
-{"id": 6875, "en_ref": "Sharkin: Heheheh... I know of an entity\nsimilar to that enemy."}
+{"id": 6867, "en": "Akira: Eso es... ¡el Imperio Demoníaco!", "en_ref": "Akira: That's... the Demon Empire!"}
+{"id": 6868, "en": "Rei: ¡Tenían que venir justo ahora!", "en_ref": "Rei: Of all times, they had to come now!"}
+{"id": 6869, "en": "Sharkin: ¡Soy el príncipe Sharkin, del Imperio Demoníaco!", "en_ref": "Sharkin: I am Prince Sharkin of the Demon Empire!"}
+{"id": 6870, "en": "Sharkin: ¡Ha llegado la hora de zanjar esto con Raideen,\nMazinger y Getter y teñir este mundo con los colores de\nla Era Demoníaca!", "en_ref": "Sharkin: The time has come to settle things with\nRaideen, Mazinger, and Getter, and paint\nthis world in the colors of the Demon Age!"}
+{"id": 6871, "en": "Akira: ¡¡Raideen y yo no te lo permitiremos!!", "en_ref": "Akira: Raideen and I will never let you\nget away with that!!"}
+{"id": 6872, "en": "Ryoma: ¡Eso es! ¡¡Mientras estemos aquí, vuestra era no\nllegará jamás!!", "en_ref": "Ryoma: He's right! As long as we're here,\nyour era will never come!!"}
+{"id": 6873, "en": "Sharkin: Hum... ¿De verdad estáis para fanfarronear\ntanto?", "en_ref": "Sharkin: Hmph... Do you really have the leeway\nto be making such bold claims?"}
+{"id": 6874, "en": "Koji: ¡Estábamos aquí esperando por si aparecían\nenemigos como vosotros!", "en_ref": "Koji: We've been on standby here just in case\nenemies like you showed up!"}
+{"id": 6875, "en": "Sharkin: Je, je, je... Sé de un ser parecido a ese enemigo.", "en_ref": "Sharkin: Heheheh... I know of an entity\nsimilar to that enemy."}
 {"id": 6876, "en": "Akira: ¿¡Q-Qué!?", "en_ref": "Akira: Wh-What!?"}
-{"id": 6877, "en_ref": "Sharkin: It cannot be defeated by half-hearted\nattacks. That is precisely why I have come...\nto deal the finishing blow to you all."}
-{"id": 6878, "en_ref": "Misato: What does he mean!? Do they have\ninformation on the Angels!?"}
-{"id": 6879, "en_ref": "Ritsuko: (I can't imagine there being any other\nstorage medium with data on the Angels...)"}
-{"id": 6880, "en_ref": "Sharkin: Our Demon Empire's memory banks contain\nrecords of bizarre beings resembling that enemy."}
-{"id": 6881, "en_ref": "Sharkin: And it was prophesied that those beings of\nimmense power... would one day appear in this world."}
-{"id": 6882, "en_ref": "Akira: (Could it be... the \"God of Destruction\nfrom the Void\" that Raideen mentioned?)"}
-{"id": 6883, "en_ref": "Ritsuko: (Could they be talking about the STMC...?)"}
-{"id": 6884, "en_ref": "Misato: What's the Angel's status!?"}
-{"id": 6885, "en_ref": "Aoba: Three minutes until the enemy's shield reaches HQ!"}
-{"id": 6886, "en_ref": "Misato: Cmdr. Bright!"}
-{"id": 6887, "en_ref": "Bright: Yes, I know."}
-{"id": 6888, "en_ref": "Misato: Three minutes until Operation Yashima\ncommences. Please defend the Eva and eliminate\nthe enemies until then!"}
-{"id": 6889, "en_ref": "Bright: Roger."}
-{"id": 6890, "en_ref": "Misato: Also, Eva Unit 01 is in firing position,\nso it cannot fight back."}
-{"id": 6891, "en_ref": "Misato: The Eva itself can withstand attacks\nwith its AT Field, but..."}
-{"id": 6892, "en_ref": "Misato: If Eva Unit 01 is attacked and the Positron\nSniper Rifle is destroyed, it'll be a disaster!"}
-{"id": 6893, "en_ref": "Rei: In other words, Eva Unit 01 must not be\nattacked even once, correct?"}
-{"id": 6894, "en_ref": "Bright: That's right.\nAll units, launch!"}
-{"id": 6895, "en_ref": "Bright: Eliminate the Demon Empire's units within three\nminutes. Absolutely do not enter the Angel's range!"}
-{"id": 6896, "en_ref": "Bright: And whatever you do, do not let the enemy\nnear Eva Unit 01!"}
-{"id": 6897, "en_ref": "Akira: They'll be aiming for Raideen. I'll act\nas a decoy and draw them in!"}
-{"id": 6898, "en_ref": "Quattro: All right. Units with long-range weapons,\nmove with Raideen at the center."}
-{"id": 6899, "en_ref": "Quattro: Then, attack once you've drawn the enemy in.\nBe careful not to enter the Angel's range when doing so."}
-{"id": 6900, "en_ref": "Hyuga: Three minutes until Operation Yashima\ncommences!"}
-{"id": 6901, "en_ref": "Misato: This is bad... If the Positron Sniper\nRifle's firing is obstructed..."}
-{"id": 6902, "en_ref": "Ingram: It seems I cannot just stand by and watch."}
-{"id": 6903, "en_ref": "$n: (!! That Personal Trooper...\nAnd this feeling...)"}
-{"id": 6904, "en_ref": "$n: (! That Personal Trooper...\nAnd this sensation...)"}
-{"id": 6905, "en_ref": "$n: (!! Th-That Personal Trooper...\nAnd this feeling...)"}
-{"id": 6906, "en_ref": "$n: (!! That Personal Trooper...\nAnd this vibe...)"}
-{"id": 6907, "en_ref": "$n: (!! That Personal Trooper...\nAnd this sensation...)"}
-{"id": 6908, "en_ref": "$n: (! That Personal Trooper...\nAnd this presence...)"}
-{"id": 6909, "en_ref": "$n: (!! That Personal Trooper...\nAnd this... feeling...)"}
-{"id": 6910, "en_ref": "$n: (!! That Personal Trooper...\nAnd this feeling...!)"}
-{"id": 6911, "en_ref": "Ryusei: Instructor Ingram!"}
-{"id": 6912, "en_ref": "$n: (I knew it...\nIt's Major Ingram...!)"}
-{"id": 6913, "en_ref": "$n: (As I thought...\nIt's Major Ingram...)"}
-{"id": 6914, "en_ref": "$n: (I-I knew it...\nIt's Major Ingram...!)"}
-{"id": 6915, "en_ref": "$n: (Knew it...\nIt's Major Ingram...!)"}
-{"id": 6916, "en_ref": "$n: (I knew it...\nIt's Major Ingram!)"}
-{"id": 6917, "en_ref": "$n: (As expected...\nIt's Major Ingram...)"}
-{"id": 6918, "en_ref": "$n: (I knew it...\nIt's Major Ingram...)"}
-{"id": 6919, "en_ref": "$n: (I knew it!\nIt's Major Ingram!)"}
-{"id": 6920, "en_ref": "Ritsuko: Ingram Prisken... The leading expert in\nEOT research, and a member of the SRX Project..."}
-{"id": 6921, "en_ref": "Misato: A mysterious man our intelligence division\ncouldn't even get detailed data on..."}
-{"id": 6922, "en_ref": "Ingram: (Heh... Photon Power, Getter Rays,\nand a Tronium Engine...)"}
-{"id": 6923, "en_ref": "Ingram: (The Aerogaters would be dancing for joy\nif they saw a situation like this.)"}
-{"id": 6924, "en_ref": "Bright: All units, we're out of time! Shoot down\nthe Demon Empire's machines, no matter what!"}
-{"id": 6925, "en_ref": "Hyuga: Two minutes until Operation Yashima begins!"}
-{"id": 6926, "en_ref": "Misato: This is bad... If the Positron Sniper\nRifle's firing is obstructed..."}
-{"id": 6927, "en_ref": "Ingram: It seems I can't just stand by and watch\nin silence."}
-{"id": 6928, "en_ref": "$n: (!! That Personal Trooper...\nAnd this feeling...)"}
-{"id": 6929, "en_ref": "$n: (! That Personal Trooper...\nAnd this sensation...)"}
-{"id": 6930, "en_ref": "$n: (!! Th-That Personal Trooper...\nAnd this feeling...)"}
-{"id": 6931, "en_ref": "$n: (!! That Personal Trooper...\nAnd this vibe...)"}
-{"id": 6932, "en_ref": "$n: (!! That Personal Trooper...\nAnd this feeling...)"}
-{"id": 6933, "en_ref": "$n: (! That Personal Trooper...\nAnd this presence...)"}
-{"id": 6934, "en_ref": "$n: (!! That Personal Trooper...\nAnd this feeling...)"}
-{"id": 6935, "en_ref": "$n: (!! That Personal Trooper...\nAnd this vibe...)"}
-{"id": 6936, "en_ref": "Ryusei: Instructor Ingram!"}
-{"id": 6937, "en_ref": "$n: (I knew it... It's Major Ingram...!)"}
-{"id": 6938, "en_ref": "$n: (As expected... It's Major Ingram...!)"}
-{"id": 6939, "en_ref": "$n: (I-I knew it... It's Major Ingram...!)"}
-{"id": 6940, "en_ref": "$n: (Knew it... It's Major Ingram...!)"}
-{"id": 6941, "en_ref": "$n: (I knew it... It's Major Ingram...!)"}
-{"id": 6942, "en_ref": "$n: (As I suspected... It's Major Ingram...!)"}
-{"id": 6943, "en_ref": "$n: (I knew it... It's Major Ingram...!)"}
-{"id": 6944, "en_ref": "$n: (I knew it! It's Major Ingram...!)"}
-{"id": 6945, "en_ref": "Ritsuko: Ingram Prisken... The leading expert in\nEOT research, and a member of the SRX Project..."}
-{"id": 6946, "en_ref": "Misato: A mysterious man our intelligence division\ncouldn't even get detailed data on."}
-{"id": 6947, "en_ref": "Ingram: (Heh... Photon Power, Getter Rays,\nand a Tronium Engine...)"}
-{"id": 6948, "en_ref": "Ingram: (The Aerogaters would be dancing for joy\nif they saw a situation like this.)"}
-{"id": 6949, "en_ref": "Bright: All units, we're out of time! Shoot down\nthe Demon Empire's machines, no matter what!"}
-{"id": 6950, "en_ref": "Hyuga: One minute until the operation begins!"}
-{"id": 6951, "en_ref": "Bright: Hurry! We have to shoot down the Demon\nEmpire's machines, no matter what!!"}
-{"id": 6952, "en_ref": "Akira: Sharkin! We won't let you interfere with\nOperation Yashima!"}
-{"id": 6953, "en_ref": "Sharkin: Heheheh... Are you sure about this?\nThose \"Angels\" will be making their move soon...!?"}
-{"id": 6954, "en_ref": "Rei: What was that thing resembling an Angel in\nthe Demon Empire's records!?"}
-{"id": 6955, "en_ref": "Sharkin: I have no obligation to tell you that!"}
-{"id": 6956, "en_ref": "Jinguji: Gotta hand it to you, your timing's spot\non... But I'll show you it was all for nothing!"}
-{"id": 6957, "en_ref": "Sharkin: Do you really have the luxury of dealing\nwith us...!?"}
-{"id": 6958, "en_ref": "Shinji: Oh no! The Positron Rifle!!"}
-{"id": 6959, "en_ref": "Hyuga: The Positron Rifle's energy bypass has\nmalfunctioned due to combat with the enemy!"}
-{"id": 6960, "en_ref": "Misato: Did the operation... fail!?"}
-{"id": 6961, "en_ref": "Aoba: We've successfully repelled\nall enemies except the Angel!"}
-{"id": 6962, "en_ref": "Ryoma: We're counting on you!\nTake our Getter Rays and..."}
-{"id": 6963, "en_ref": "Koji: ...smash that Angel with our Photon Power!"}
-{"id": 6964, "en_ref": "Misato: Right, leave it to us!"}
-{"id": 6965, "en_ref": "Hyuga: Current time, 00:00 hours.\nCommencing operation."}
-{"id": 6966, "en_ref": "Misato: Shinji! We're entrusting Japan's\nsuper energy to you. Good luck."}
-{"id": 6967, "en_ref": "Shinji: Yes!"}
-{"id": 6968, "en_ref": "Misato: Commencing primary connection!"}
-{"id": 6969, "en_ref": "Hyuga: Getter Reactor and Photon Power\nReactor, activating!"}
-{"id": 6970, "en_ref": "Hyuga: All cooling systems to maximum output!"}
-{"id": 6971, "en_ref": "Misato: Secondary connection!"}
-{"id": 6972, "en_ref": "Maya: Tronium Engine and forced converger, activating!"}
-{"id": 6973, "en_ref": "Hyuga: Getter Ray circuits, fully open!\nPhoton Power Reactor, reaching critical!"}
-{"id": 6974, "en_ref": "Maya: Commencing energy fusion."}
-{"id": 6975, "en_ref": "Aoba: Opening energy bypass."}
-{"id": 6976, "en_ref": "Hyuga: Tertiary connection, no problems."}
-{"id": 6977, "en_ref": "Misato: Final safety device, released!"}
-{"id": 6978, "en_ref": "Hyuga: Cock the hammer!"}
-{"id": 6979, "en_ref": "Maya: Earth rotation and gravity error\ncorrection, plus 0.0009."}
-{"id": 6980, "en_ref": "Hyuga: Energy pressure, 0.2 to firing point.\nSeventh and final connection!"}
-{"id": 6981, "en_ref": "Hyuga: All energy to the Positron Rifle!"}
-{"id": 6982, "en_ref": "Hyuga: 8, 7, 6, 5..."}
-{"id": 6983, "en_ref": "Maya: High energy reading from the target!!"}
-{"id": 6984, "en_ref": "Ritsuko: What!?"}
-{"id": 6985, "en_ref": "Hyuga: 3, 2, 1..."}
-{"id": 6986, "en_ref": "Hyuga: Fire!!"}
-{"id": 6987, "en_ref": "Shinji: Uuugh!!"}
-{"id": 6988, "en_ref": "Misato: He missed!?"}
-{"id": 6989, "en_ref": "Quattro: It missed!?"}
-{"id": 6990, "en_ref": "Aoba: Enemy beam has penetrated the GeoFront!!"}
-{"id": 6991, "en_ref": "Misato: Hurry with the second shot!!"}
-{"id": 6992, "en_ref": "Hyuga: Commencing energy recharge!\nCommencing barrel cooling!"}
-{"id": 6993, "en_ref": "Maya: High energy reading from the target again!!"}
-{"id": 6994, "en_ref": "Misato: This is bad!"}
-{"id": 6995, "en_ref": "Shinji: Ayanami!!"}
-{"id": 6996, "en_ref": "Ritsuko: The shield won't hold!"}
-{"id": 6997, "en_ref": "Misato: Is it not ready yet!?"}
-{"id": 6998, "en_ref": "Hyuga: 10 seconds left!!"}
-{"id": 6999, "en_ref": "Shinji: H-Hurry... Hurry!"}
-{"id": 7000, "en_ref": "Shinji: Hurry!!"}
-{"id": 7001, "en_ref": "Hyuga: Firing preparations complete!!"}
-{"id": 7002, "en_ref": "Shinji: Ngh!!"}
-{"id": 7003, "en_ref": "Misato: All right!!"}
-{"id": 7004, "en_ref": "Shinji: Ayanami!!"}
-{"id": 7005, "en_ref": "Shinji: Ayanami!!"}
-{"id": 7006, "en_ref": "Shinji: Are you okay, Ayanami!?"}
-{"id": 7007, "en_ref": "Rei: ...Ikari..."}
-{"id": 7008, "en_ref": "Shinji: ...Thank goodness...\nI'm so glad... you're alive."}
+{"id": 6877, "en": "Sharkin: No se le puede vencer con ataques a medias.\nPor eso he venido... a daros el golpe de gracia.", "en_ref": "Sharkin: It cannot be defeated by half-hearted\nattacks. That is precisely why I have come...\nto deal the finishing blow to you all."}
+{"id": 6878, "en": "Misato: ¿¡Qué quiere decir!? ¿¡Tienen información sobre\nlos Ángeles!?", "en_ref": "Misato: What does he mean!? Do they have\ninformation on the Angels!?"}
+{"id": 6879, "en": "Ritsuko: (No creo que haya ningún otro registro con\ndatos sobre los Ángeles...)", "en_ref": "Ritsuko: (I can't imagine there being any other\nstorage medium with data on the Angels...)"}
+{"id": 6880, "en": "Sharkin: El banco de memoria del Imperio Demoníaco\nguarda registros de unos seres extraños parecidos a\nese enemigo.", "en_ref": "Sharkin: Our Demon Empire's memory banks contain\nrecords of bizarre beings resembling that enemy."}
+{"id": 6881, "en": "Sharkin: Y estaba profetizado que esos seres de\ninmenso poder... aparecerían algún día en este mundo.", "en_ref": "Sharkin: And it was prophesied that those beings of\nimmense power... would one day appear in this world."}
+{"id": 6882, "en": "Akira: (¿Será... el \"Dios de la Destrucción del Vacío\" del\nque habló Raideen?)", "en_ref": "Akira: (Could it be... the \"God of Destruction\nfrom the Void\" that Raideen mentioned?)"}
+{"id": 6883, "en": "Ritsuko: (¿No será la STMC...?)", "en_ref": "Ritsuko: (Could they be talking about the STMC...?)"}
+{"id": 6884, "en": "Misato: ¿¡Cómo va el Ángel!?", "en_ref": "Misato: What's the Angel's status!?"}
+{"id": 6885, "en": "Aoba: ¡Tres minutos para que el escudo enemigo llegue al\ncuartel general!", "en_ref": "Aoba: Three minutes until the enemy's shield reaches HQ!"}
+{"id": 6886, "en": "Misato: ¡Capitán Bright!", "en_ref": "Misato: Cmdr. Bright!"}
+{"id": 6887, "en": "Bright: Sí, lo sé.", "en_ref": "Bright: Yes, I know."}
+{"id": 6888, "en": "Misato: Quedan tres minutos para la Operación Yashima.\n¡Hasta entonces, defiendan al EVA y eliminen al enemigo!", "en_ref": "Misato: Three minutes until Operation Yashima\ncommences. Please defend the Eva and eliminate\nthe enemies until then!"}
+{"id": 6889, "en": "Bright: Recibido.", "en_ref": "Bright: Roger."}
+{"id": 6890, "en": "Misato: Además, la EVA Unidad 01 está en posición de\ntiro y no puede contraatacar.", "en_ref": "Misato: Also, Eva Unit 01 is in firing position,\nso it cannot fight back."}
+{"id": 6891, "en": "Misato: El EVA en sí puede aguantar los ataques con su\nCampo AT, pero...", "en_ref": "Misato: The Eva itself can withstand attacks\nwith its AT Field, but..."}
+{"id": 6892, "en": "Misato: ¡Si atacan a la EVA Unidad 01 y destruyen el\nfusil de precisión de positrones, estamos perdidos!", "en_ref": "Misato: If Eva Unit 01 is attacked and the Positron\nSniper Rifle is destroyed, it'll be a disaster!"}
+{"id": 6893, "en": "Rei: O sea, que no pueden atacar a la EVA Unidad 01 ni\nuna sola vez, ¿verdad?", "en_ref": "Rei: In other words, Eva Unit 01 must not be\nattacked even once, correct?"}
+{"id": 6894, "en": "Bright: Así es. ¡Todas las unidades, a salir!", "en_ref": "Bright: That's right.\nAll units, launch!"}
+{"id": 6895, "en": "Bright: Eliminad al Imperio Demoníaco en tres minutos. ¡No\nentréis bajo ningún concepto en el alcance del Ángel!", "en_ref": "Bright: Eliminate the Demon Empire's units within three\nminutes. Absolutely do not enter the Angel's range!"}
+{"id": 6896, "en": "Bright: ¡Y pase lo que pase, que ningún enemigo se\nacerque a la EVA Unidad 01!", "en_ref": "Bright: And whatever you do, do not let the enemy\nnear Eva Unit 01!"}
+{"id": 6897, "en": "Akira: Irán a por Raideen. ¡Yo haré de señuelo para\natraerlos!", "en_ref": "Akira: They'll be aiming for Raideen. I'll act\nas a decoy and draw them in!"}
+{"id": 6898, "en": "Quattro: Bien. Las máquinas con armas de largo alcance,\nmoveos con Raideen en el centro.", "en_ref": "Quattro: All right. Units with long-range weapons,\nmove with Raideen at the center."}
+{"id": 6899, "en": "Quattro: Atraed al enemigo y atacad entonces. Al\nhacerlo, cuidado con no entrar en el alcance del Ángel.", "en_ref": "Quattro: Then, attack once you've drawn the enemy in.\nBe careful not to enter the Angel's range when doing so."}
+{"id": 6900, "en": "Hyuga: ¡Tres minutos para el inicio de la Operación\nYashima!", "en_ref": "Hyuga: Three minutes until Operation Yashima\ncommences!"}
+{"id": 6901, "en": "Misato: Mala cosa... Si nos impiden disparar el fusil de\nprecisión de positrones...", "en_ref": "Misato: This is bad... If the Positron Sniper\nRifle's firing is obstructed..."}
+{"id": 6902, "en": "Ingram: Parece que no puedo quedarme mirando.", "en_ref": "Ingram: It seems I cannot just stand by and watch."}
+{"id": 6903, "en": "$n: (¡...! Ese Personal Trooper... Y esta\nsensación...)", "en_ref": "$n: (!! That Personal Trooper...\nAnd this feeling...)"}
+{"id": 6904, "en": "$n: (¡...! Ese Personal Trooper... Y esta\npercepción...)", "en_ref": "$n: (! That Personal Trooper...\nAnd this sensation...)"}
+{"id": 6905, "en": "$n: (¡...! E-Ese Personal Trooper... Y esta\nsensación...)", "en_ref": "$n: (!! Th-That Personal Trooper...\nAnd this feeling...)"}
+{"id": 6906, "en": "$n: (¡...! Ese Personal Trooper... Y esta\nsensación tan rara...)", "en_ref": "$n: (!! That Personal Trooper...\nAnd this vibe...)"}
+{"id": 6907, "en": "$n: (¡...! Ese Personal Trooper... Y esto que\nsiento...)", "en_ref": "$n: (!! That Personal Trooper...\nAnd this sensation...)"}
+{"id": 6908, "en": "$n: (¡...! Ese Personal Trooper... Y esta\npresencia...)", "en_ref": "$n: (! That Personal Trooper...\nAnd this presence...)"}
+{"id": 6909, "en": "$n: (¡...! Ese Personal Trooper... Y esta...\nsensación...)", "en_ref": "$n: (!! That Personal Trooper...\nAnd this... feeling...)"}
+{"id": 6910, "en": "$n: (¡...! Ese Personal Trooper... ¡Y esta\nsensación...!)", "en_ref": "$n: (!! That Personal Trooper...\nAnd this feeling...!)"}
+{"id": 6911, "en": "Ryusei: ¡Instructor Ingram!", "en_ref": "Ryusei: Instructor Ingram!"}
+{"id": 6912, "en": "$n: (Lo sabía... ¡Es el comandante Ingram...!)", "en_ref": "$n: (I knew it...\nIt's Major Ingram...!)"}
+{"id": 6913, "en": "$n: (Como pensaba... Es el comandante Ingram...)", "en_ref": "$n: (As I thought...\nIt's Major Ingram...)"}
+{"id": 6914, "en": "$n: (L-Lo sabía... ¡Es el comandante Ingram...!)", "en_ref": "$n: (I-I knew it...\nIt's Major Ingram...!)"}
+{"id": 6915, "en": "$n: (Lo que me olía... ¡Es el comandante\nIngram...!)", "en_ref": "$n: (Knew it...\nIt's Major Ingram...!)"}
+{"id": 6916, "en": "$n: (Lo sabía... ¡Es el comandante Ingram!)", "en_ref": "$n: (I knew it...\nIt's Major Ingram!)"}
+{"id": 6917, "en": "$n: (Tal como suponía... Es el comandante\nIngram...)", "en_ref": "$n: (As expected...\nIt's Major Ingram...)"}
+{"id": 6918, "en": "$n: (Lo sabía... Es el comandante Ingram...)", "en_ref": "$n: (I knew it...\nIt's Major Ingram...)"}
+{"id": 6919, "en": "$n: (¡Lo sabía! ¡Es el comandante Ingram!)", "en_ref": "$n: (I knew it!\nIt's Major Ingram!)"}
+{"id": 6920, "en": "Ritsuko: Ingram Prisken... La máxima autoridad en la EOT\ny miembro del Proyecto SRX...", "en_ref": "Ritsuko: Ingram Prisken... The leading expert in\nEOT research, and a member of the SRX Project..."}
+{"id": 6921, "en": "Misato: Un hombre misterioso del que ni nuestro servicio\nde inteligencia consiguió datos detallados...", "en_ref": "Misato: A mysterious man our intelligence division\ncouldn't even get detailed data on..."}
+{"id": 6922, "en": "Ingram: (Je... Energía Fotónica, rayos Getter y un Motor\nde Tronium...)", "en_ref": "Ingram: (Heh... Photon Power, Getter Rays,\nand a Tronium Engine...)"}
+{"id": 6923, "en": "Ingram: (Los Aerogaters bailarían de alegría si vieran\nesto.)", "en_ref": "Ingram: (The Aerogaters would be dancing for joy\nif they saw a situation like this.)"}
+{"id": 6924, "en": "Bright: ¡A todos, no queda tiempo! ¡Derribad a las\nmáquinas del Imperio Demoníaco como sea!", "en_ref": "Bright: All units, we're out of time! Shoot down\nthe Demon Empire's machines, no matter what!"}
+{"id": 6925, "en": "Hyuga: ¡Dos minutos para el inicio de la Operación\nYashima!", "en_ref": "Hyuga: Two minutes until Operation Yashima begins!"}
+{"id": 6926, "en": "Misato: Mala cosa... Si nos impiden disparar el fusil de\nprecisión de positrones...", "en_ref": "Misato: This is bad... If the Positron Sniper\nRifle's firing is obstructed..."}
+{"id": 6927, "en": "Ingram: Parece que no puedo quedarme mirando en\nsilencio.", "en_ref": "Ingram: It seems I can't just stand by and watch\nin silence."}
+{"id": 6928, "en": "$n: (¡...! Ese Personal Trooper... Y esta\nsensación...)", "en_ref": "$n: (!! That Personal Trooper...\nAnd this feeling...)"}
+{"id": 6929, "en": "$n: (¡...! Ese Personal Trooper... Y esta\npercepción...)", "en_ref": "$n: (! That Personal Trooper...\nAnd this sensation...)"}
+{"id": 6930, "en": "$n: (¡...! E-Ese Personal Trooper... Y esta\nsensación...)", "en_ref": "$n: (!! Th-That Personal Trooper...\nAnd this feeling...)"}
+{"id": 6931, "en": "$n: (¡...! Ese Personal Trooper... Y esta\nsensación tan rara...)", "en_ref": "$n: (!! That Personal Trooper...\nAnd this vibe...)"}
+{"id": 6932, "en": "$n: (¡...! Ese Personal Trooper... Y esta\nsensación...)", "en_ref": "$n: (!! That Personal Trooper...\nAnd this feeling...)"}
+{"id": 6933, "en": "$n: (¡...! Ese Personal Trooper... Y esta\npresencia...)", "en_ref": "$n: (! That Personal Trooper...\nAnd this presence...)"}
+{"id": 6934, "en": "$n: (¡...! Ese Personal Trooper... Y esta\nsensación...)", "en_ref": "$n: (!! That Personal Trooper...\nAnd this feeling...)"}
+{"id": 6935, "en": "$n: (¡...! Ese Personal Trooper... Y esta\nsensación tan rara...)", "en_ref": "$n: (!! That Personal Trooper...\nAnd this vibe...)"}
+{"id": 6936, "en": "Ryusei: ¡Instructor Ingram!", "en_ref": "Ryusei: Instructor Ingram!"}
+{"id": 6937, "en": "$n: (Lo sabía... ¡Es el comandante Ingram...!)", "en_ref": "$n: (I knew it... It's Major Ingram...!)"}
+{"id": 6938, "en": "$n: (Como suponía... ¡Es el comandante Ingram...!)", "en_ref": "$n: (As expected... It's Major Ingram...!)"}
+{"id": 6939, "en": "$n: (L-Lo sabía... ¡Es el comandante Ingram...!)", "en_ref": "$n: (I-I knew it... It's Major Ingram...!)"}
+{"id": 6940, "en": "$n: (Lo que me olía... ¡Es el comandante\nIngram...!)", "en_ref": "$n: (Knew it... It's Major Ingram...!)"}
+{"id": 6941, "en": "$n: (Lo sabía... ¡Es el comandante Ingram...!)", "en_ref": "$n: (I knew it... It's Major Ingram...!)"}
+{"id": 6942, "en": "$n: (Lo que sospechaba... ¡Es el comandante\nIngram...!)", "en_ref": "$n: (As I suspected... It's Major Ingram...!)"}
+{"id": 6943, "en": "$n: (Lo sabía... ¡Es el comandante Ingram...!)", "en_ref": "$n: (I knew it... It's Major Ingram...!)"}
+{"id": 6944, "en": "$n: (¡Lo sabía! ¡Es el comandante Ingram...!)", "en_ref": "$n: (I knew it! It's Major Ingram...!)"}
+{"id": 6945, "en": "Ritsuko: Ingram Prisken... La máxima autoridad en la EOT\ny miembro del Proyecto SRX...", "en_ref": "Ritsuko: Ingram Prisken... The leading expert in\nEOT research, and a member of the SRX Project..."}
+{"id": 6946, "en": "Misato: Un hombre misterioso del que ni nuestro servicio\nde inteligencia consiguió datos detallados.", "en_ref": "Misato: A mysterious man our intelligence division\ncouldn't even get detailed data on."}
+{"id": 6947, "en": "Ingram: (Je... Energía Fotónica, rayos Getter y un Motor\nde Tronium...)", "en_ref": "Ingram: (Heh... Photon Power, Getter Rays,\nand a Tronium Engine...)"}
+{"id": 6948, "en": "Ingram: (Los Aerogaters bailarían de alegría si vieran\nesto.)", "en_ref": "Ingram: (The Aerogaters would be dancing for joy\nif they saw a situation like this.)"}
+{"id": 6949, "en": "Bright: ¡A todos, no queda tiempo! ¡Derribad a las\nmáquinas del Imperio Demoníaco como sea!", "en_ref": "Bright: All units, we're out of time! Shoot down\nthe Demon Empire's machines, no matter what!"}
+{"id": 6950, "en": "Hyuga: ¡Un minuto para el inicio de la operación!", "en_ref": "Hyuga: One minute until the operation begins!"}
+{"id": 6951, "en": "Bright: ¡Deprisa! ¡¡Hay que derribar a las máquinas del\nImperio Demoníaco como sea!!", "en_ref": "Bright: Hurry! We have to shoot down the Demon\nEmpire's machines, no matter what!!"}
+{"id": 6952, "en": "Akira: ¡Sharkin! ¡No dejaremos que estropees la Operación\nYashima!", "en_ref": "Akira: Sharkin! We won't let you interfere with\nOperation Yashima!"}
+{"id": 6953, "en": "Sharkin: Je, je, je... ¿Estás seguro? Esos \"Ángeles\" se\nmoverán dentro de poco...", "en_ref": "Sharkin: Heheheh... Are you sure about this?\nThose \"Angels\" will be making their move soon...!?"}
+{"id": 6954, "en": "Rei: ¿¡Qué era eso parecido a un Ángel de los registros\ndel Imperio Demoníaco!?", "en_ref": "Rei: What was that thing resembling an Angel in\nthe Demon Empire's records!?"}
+{"id": 6955, "en": "Sharkin: ¡No tengo por qué decírtelo!", "en_ref": "Sharkin: I have no obligation to tell you that!"}
+{"id": 6956, "en": "Jinguji: Hay que reconocer que elegís bien el momento...\n¡Pero te demostraré que no os ha servido de nada!", "en_ref": "Jinguji: Gotta hand it to you, your timing's spot\non... But I'll show you it was all for nothing!"}
+{"id": 6957, "en": "Sharkin: ¿De verdad podéis perder el tiempo con\nnosotros...?", "en_ref": "Sharkin: Do you really have the luxury of dealing\nwith us...!?"}
+{"id": 6958, "en": "Shinji: ¡Oh, no! ¡¡El fusil de positrones!!", "en_ref": "Shinji: Oh no! The Positron Rifle!!"}
+{"id": 6959, "en": "Hyuga: ¡El combate con el enemigo ha averiado la\nderivación de energía del fusil de positrones!", "en_ref": "Hyuga: The Positron Rifle's energy bypass has\nmalfunctioned due to combat with the enemy!"}
+{"id": 6960, "en": "Misato: ¿¡La operación... ha fracasado!?", "en_ref": "Misato: Did the operation... fail!?"}
+{"id": 6961, "en": "Aoba: ¡Hemos rechazado a todos los enemigos menos al\nÁngel!", "en_ref": "Aoba: We've successfully repelled\nall enemies except the Angel!"}
+{"id": 6962, "en": "Ryoma: ¡Contamos con vosotros! Con nuestros rayos\nGetter y...", "en_ref": "Ryoma: We're counting on you!\nTake our Getter Rays and..."}
+{"id": 6963, "en": "Koji: ...¡con nuestra Energía Fotónica, aplastad a ese\nÁngel!", "en_ref": "Koji: ...smash that Angel with our Photon Power!"}
+{"id": 6964, "en": "Misato: ¡Sí, dejádnoslo a nosotros!", "en_ref": "Misato: Right, leave it to us!"}
+{"id": 6965, "en": "Hyuga: Son las 00:00 horas. Comienza la operación.", "en_ref": "Hyuga: Current time, 00:00 hours.\nCommencing operation."}
+{"id": 6966, "en": "Misato: ¡Shinji! Ponemos en tus manos toda la energía de\nJapón. Suerte.", "en_ref": "Misato: Shinji! We're entrusting Japan's\nsuper energy to you. Good luck."}
+{"id": 6967, "en": "Shinji: ¡Sí!", "en_ref": "Shinji: Yes!"}
+{"id": 6968, "en": "Misato: ¡Iniciad la primera conexión!", "en_ref": "Misato: Commencing primary connection!"}
+{"id": 6969, "en": "Hyuga: ¡Reactor Getter y reactor de Energía Fotónica, en\nmarcha!", "en_ref": "Hyuga: Getter Reactor and Photon Power\nReactor, activating!"}
+{"id": 6970, "en": "Hyuga: ¡Todos los sistemas de refrigeración, a máxima\npotencia!", "en_ref": "Hyuga: All cooling systems to maximum output!"}
+{"id": 6971, "en": "Misato: ¡Segunda conexión!", "en_ref": "Misato: Secondary connection!"}
+{"id": 6972, "en": "Maya: ¡Motor de Tronium y convergedor forzado, en\nmarcha!", "en_ref": "Maya: Tronium Engine and forced converger, activating!"}
+{"id": 6973, "en": "Hyuga: ¡Circuitos de rayos Getter, abiertos al máximo! ¡El\nreactor de Energía Fotónica llega al punto crítico!", "en_ref": "Hyuga: Getter Ray circuits, fully open!\nPhoton Power Reactor, reaching critical!"}
+{"id": 6974, "en": "Maya: Comienza la fusión de energías.", "en_ref": "Maya: Commencing energy fusion."}
+{"id": 6975, "en": "Aoba: Abriendo la derivación de energía.", "en_ref": "Aoba: Opening energy bypass."}
+{"id": 6976, "en": "Hyuga: Tercera conexión, sin problemas.", "en_ref": "Hyuga: Tertiary connection, no problems."}
+{"id": 6977, "en": "Misato: ¡Quitad el último seguro!", "en_ref": "Misato: Final safety device, released!"}
+{"id": 6978, "en": "Hyuga: ¡Percutor, montado!", "en_ref": "Hyuga: Cock the hammer!"}
+{"id": 6979, "en": "Maya: Corrección del error por rotación terrestre y\ngravedad, más 0,0009.", "en_ref": "Maya: Earth rotation and gravity error\ncorrection, plus 0.0009."}
+{"id": 6980, "en": "Hyuga: Presión de energía, 0,2 para el punto de\ndisparo. ¡Séptima y última conexión!", "en_ref": "Hyuga: Energy pressure, 0.2 to firing point.\nSeventh and final connection!"}
+{"id": 6981, "en": "Hyuga: ¡Toda la energía al fusil de positrones!", "en_ref": "Hyuga: All energy to the Positron Rifle!"}
+{"id": 6982, "en": "Hyuga: 8, 7, 6, 5...", "en_ref": "Hyuga: 8, 7, 6, 5..."}
+{"id": 6983, "en": "Maya: ¡¡Reacción de alta energía en el objetivo!!", "en_ref": "Maya: High energy reading from the target!!"}
+{"id": 6984, "en": "Ritsuko: ¿¡Qué!?", "en_ref": "Ritsuko: What!?"}
+{"id": 6985, "en": "Hyuga: 3, 2, 1...", "en_ref": "Hyuga: 3, 2, 1..."}
+{"id": 6986, "en": "Hyuga: ¡¡Fuego!!", "en_ref": "Hyuga: Fire!!"}
+{"id": 6987, "en": "Shinji: ¡¡Uuugh!!", "en_ref": "Shinji: Uuugh!!"}
+{"id": 6988, "en": "Misato: ¿¡Ha fallado!?", "en_ref": "Misato: He missed!?"}
+{"id": 6989, "en": "Quattro: ¿¡No le ha dado!?", "en_ref": "Quattro: It missed!?"}
+{"id": 6990, "en": "Aoba: ¡¡El rayo enemigo ha penetrado en el GeoFront!!", "en_ref": "Aoba: Enemy beam has penetrated the GeoFront!!"}
+{"id": 6991, "en": "Misato: ¡¡Preparad el segundo disparo, deprisa!!", "en_ref": "Misato: Hurry with the second shot!!"}
+{"id": 6992, "en": "Hyuga: ¡Recargando energía! ¡Refrigerando el cañón!", "en_ref": "Hyuga: Commencing energy recharge!\nCommencing barrel cooling!"}
+{"id": 6993, "en": "Maya: ¡¡Otra reacción de alta energía en el objetivo!!", "en_ref": "Maya: High energy reading from the target again!!"}
+{"id": 6994, "en": "Misato: ¡Mala cosa!", "en_ref": "Misato: This is bad!"}
+{"id": 6995, "en": "Shinji: ¡¡Ayanami!!", "en_ref": "Shinji: Ayanami!!"}
+{"id": 6996, "en": "Ritsuko: ¡El escudo no aguantará!", "en_ref": "Ritsuko: The shield won't hold!"}
+{"id": 6997, "en": "Misato: ¿¡Todavía no está!?", "en_ref": "Misato: Is it not ready yet!?"}
+{"id": 6998, "en": "Hyuga: ¡¡Diez segundos!!", "en_ref": "Hyuga: 10 seconds left!!"}
+{"id": 6999, "en": "Shinji: D-Deprisa... ¡Deprisa!", "en_ref": "Shinji: H-Hurry... Hurry!"}
+{"id": 7000, "en": "Shinji: ¡¡Deprisa!!", "en_ref": "Shinji: Hurry!!"}
+{"id": 7001, "en": "Hyuga: ¡¡Listo para disparar!!", "en_ref": "Hyuga: Firing preparations complete!!"}
+{"id": 7002, "en": "Shinji: ¡¡Ugh!!", "en_ref": "Shinji: Ngh!!"}
+{"id": 7003, "en": "Misato: ¡¡Bien!!", "en_ref": "Misato: All right!!"}
+{"id": 7004, "en": "Shinji: ¡¡Ayanami!!", "en_ref": "Shinji: Ayanami!!"}
+{"id": 7005, "en": "Shinji: ¡¡Ayanami!!", "en_ref": "Shinji: Ayanami!!"}
+{"id": 7006, "en": "Shinji: ¿¡Estás bien, Ayanami!?", "en_ref": "Shinji: Are you okay, Ayanami!?"}
+{"id": 7007, "en": "Rei: ...Ikari...", "en_ref": "Rei: ...Ikari..."}
+{"id": 7008, "en": "Shinji: ...Menos mal... Qué bien que... estés viva.", "en_ref": "Shinji: ...Thank goodness...\nI'm so glad... you're alive."}
 {"id": 7009, "en": "Rei: ...", "en_ref": "Rei: ..."}
-{"id": 7010, "en_ref": "Shinji: ...Don't say that...\nDon't say you have nothing else."}
+{"id": 7010, "en": "Shinji: ...No digas eso... No digas que no tienes nada más.", "en_ref": "Shinji: ...Don't say that...\nDon't say you have nothing else."}
 {"id": 7011, "en": "Rei: ...", "en_ref": "Rei: ..."}
-{"id": 7012, "en_ref": "Shinji: Don't say goodbye when you leave...\nIt's too sad... Ngh... Ugh..."}
+{"id": 7012, "en": "Shinji: No digas adiós al despedirte... Es demasiado\ntriste... Ugh... Uuh...", "en_ref": "Shinji: Don't say goodbye when you leave...\nIt's too sad... Ngh... Ugh..."}
 {"id": 7013, "en": "Rei: ...", "en_ref": "Rei: ..."}
-{"id": 7014, "en_ref": "Rei: Why are you crying...?"}
+{"id": 7014, "en": "Rei: ¿Por qué lloras...?", "en_ref": "Rei: Why are you crying...?"}
 {"id": 7015, "en": "Shinji: ...", "en_ref": "Shinji: ..."}
-{"id": 7016, "en_ref": "Rei: ...I'm sorry.\nI don't know what kind of expression\nI should make at a time like this."}
-{"id": 7017, "en_ref": "Shinji: ...I think you should smile."}
+{"id": 7016, "en": "Rei: ...Lo siento. No sé qué cara poner en un momento así.", "en_ref": "Rei: ...I'm sorry.\nI don't know what kind of expression\nI should make at a time like this."}
+{"id": 7017, "en": "Shinji: ...Creo que deberías sonreír.", "en_ref": "Shinji: ...I think you should smile."}
 {"id": 7018, "en": "Rei: !", "en_ref": "Rei: !"}
 {"id": 7019, "en": "Rei: ...", "en_ref": "Rei: ..."}
-{"id": 7020, "en_ref": "Hyuga: 2 minutes until Operation Yashima begins!"}
-{"id": 7021, "en_ref": "Hyuga: 3 minutes until Operation Yashima begins!"}
-{"id": 7022, "en_ref": "Drake: ...Is that a surface battleship?\nIt is smaller than our Will Wips.\nBut more importantly..."}
-{"id": 7023, "en_ref": "Drake: Are you saying Silky Mau was able to accomplish\nall this with her power alone?"}
+{"id": 7020, "en": "Hyuga: ¡Dos minutos para el inicio de la Operación\nYashima!", "en_ref": "Hyuga: 2 minutes until Operation Yashima begins!"}
+{"id": 7021, "en": "Hyuga: ¡Tres minutos para el inicio de la Operación\nYashima!", "en_ref": "Hyuga: 3 minutes until Operation Yashima begins!"}
+{"id": 7022, "en": "Drake: ...¿Esa es la nave de guerra de la Superficie? Es\nmás pequeña que nuestro Will Wips. Pero lo importante...", "en_ref": "Drake: ...Is that a surface battleship?\nIt is smaller than our Will Wips.\nBut more importantly..."}
+{"id": 7023, "en": "Drake: ¿Dices que Silky Mau ha hecho todo esto solo con\nsu poder?", "en_ref": "Drake: Are you saying Silky Mau was able to accomplish\nall this with her power alone?"}
 {"id": 7024, "en": "Shot: ...", "en_ref": "Shot: ..."}
-{"id": 7025, "en_ref": "Shot: I presume that there are multiple individuals\naboard that ship who possess immense aura power."}
-{"id": 7026, "en_ref": "Drake: And their power resonated with\nSilky Mau's, resulting in this?"}
-{"id": 7027, "en_ref": "Shot: Most likely. Just like myself, there must be many\naboard who were drawn by the power of aura..."}
-{"id": 7028, "en_ref": "Drake: If so, does that mean the Aura Road can be\nopened not by an E Ferario, but by the will of a Common?"}
-{"id": 7029, "en_ref": "Shot: I cannot be certain, but given these results, I\nbelieve it is not impossible."}
-{"id": 7030, "en_ref": "Drake: Interesting. For the sake of our\nultimate goal, proceed with research\non opening the Aura Road by human power."}
-{"id": 7031, "en_ref": "Shot: Understood."}
-{"id": 7032, "en_ref": "Shot: By the way...\nBefore we invade the Kingdom of Rau,\nwe should add that ship to our forces."}
-{"id": 7033, "en_ref": "Shot: It must be carrying surface machines with power\nequal to or greater than that of an Aura Battler."}
-{"id": 7034, "en_ref": "Drake: Yes, this too must be a revelation\nfrom the heavens. Prepare the comms!"}
-{"id": 7035, "en_ref": "Amuro: Those insect-like objects...\nAre they mobile weapons!?"}
-{"id": 7036, "en_ref": "Ryusei: But I've never seen that type of machine before!"}
-{"id": 7037, "en_ref": "Bright: All hands, Level 1 Battle Stations!"}
-{"id": 7038, "en_ref": "Torres: Captain! We're receiving a\ntransmission from the giant ship ahead!"}
-{"id": 7039, "en_ref": "Bright: A transmission!?"}
-{"id": 7040, "en_ref": "Torres: The frequency is one used by\nthe Federation Forces, but..."}
-{"id": 7041, "en_ref": "Bright: A Federation Forces frequency...?\nAll right, put it through."}
-{"id": 7042, "en_ref": "Drake: People of the surface..."}
-{"id": 7043, "en_ref": "Ryusei: (People of the surface!?)"}
-{"id": 7044, "en_ref": "Drake: My name is Drake Luft, king of the\nKingdom of Ah in Byston Well. I wish to\nmeet with your ship's representative."}
-{"id": 7045, "en_ref": "Amuro: Byston Well?\nWhere is that...?"}
-{"id": 7046, "en_ref": "Daisaku: Ginrei... What's going to happen to us?"}
-{"id": 7047, "en_ref": "Ginrei: Listen, Daisaku. The worst thing\nyou can do right now is panic.\nFirst, we need to calmly analyze the data."}
-{"id": 7048, "en_ref": "Daisaku: Y-Yes..."}
-{"id": 7049, "en_ref": "Quattro: What will you do, Captain?"}
-{"id": 7050, "en_ref": "Bright: In this situation, we have no\nchoice but to accept the meeting."}
-{"id": 7051, "en_ref": "Bright: Capt. Quattro and Ginrei, come with me."}
-{"id": 7052, "en_ref": "Ingram: I shall accompany you as well."}
-{"id": 7053, "en_ref": "Bright: You will, Major?"}
-{"id": 7054, "en_ref": "Ingram: I am also an EOT researcher.\nI may be able to shed some light on this situation."}
-{"id": 7055, "en_ref": "Ryusei: If Instructor Ingram's going, then I'm going too!"}
-{"id": 7056, "en_ref": "Ryusei: (I might even get to see those\nbug-type robots up close...)"}
-{"id": 7057, "en_ref": "Ingram: He is an expert marksman.\nI will bring him along as a guard,\nif you have no objections."}
-{"id": 7058, "en_ref": "Bright: Very well.\nAll remaining hands, shift to Level 2\nBattle Stations. Amuro, you have the bridge."}
-{"id": 7059, "en_ref": "Amuro: Understood. Be careful out there."}
-{"id": 7060, "en_ref": "1. Defend the Argama.\n2. Defeat all enemies."}
+{"id": 7025, "en": "Shot: Supongo que a bordo de esa nave hay varias\npersonas con un inmenso poder del aura.", "en_ref": "Shot: I presume that there are multiple individuals\naboard that ship who possess immense aura power."}
+{"id": 7026, "en": "Drake: ¿Y su poder ha resonado con el de Silky Mau y ha\nprovocado esto?", "en_ref": "Drake: And their power resonated with\nSilky Mau's, resulting in this?"}
+{"id": 7027, "en": "Shot: Es lo más probable. Como en mi caso, debe de haber\nmuchos a los que ha atraído el poder del aura...", "en_ref": "Shot: Most likely. Just like myself, there must be many\naboard who were drawn by the power of aura..."}
+{"id": 7028, "en": "Drake: Entonces, ¿se puede abrir el Camino del Aura no\ncon los E Ferario, sino con la voluntad de los Comunes?", "en_ref": "Drake: If so, does that mean the Aura Road can be\nopened not by an E Ferario, but by the will of a Common?"}
+{"id": 7029, "en": "Shot: No puedo asegurarlo, pero, en vista del resultado,\nno me parece imposible.", "en_ref": "Shot: I cannot be certain, but given these results, I\nbelieve it is not impossible."}
+{"id": 7030, "en": "Drake: Interesante. Por nuestro objetivo final, sigue\ninvestigando cómo abrir el Camino del Aura con la fuerza\nhumana.", "en_ref": "Drake: Interesting. For the sake of our\nultimate goal, proceed with research\non opening the Aura Road by human power."}
+{"id": 7031, "en": "Shot: Entendido.", "en_ref": "Shot: Understood."}
+{"id": 7032, "en": "Shot: Por cierto... Antes de invadir el Reino de Rau,\nconvendría sumar esa nave a nuestras fuerzas.", "en_ref": "Shot: By the way...\nBefore we invade the Kingdom of Rau,\nwe should add that ship to our forces."}
+{"id": 7033, "en": "Shot: Seguro que lleva máquinas de la Superficie tan\nfuertes como un Aura Battler, o más.", "en_ref": "Shot: It must be carrying surface machines with power\nequal to or greater than that of an Aura Battler."}
+{"id": 7034, "en": "Drake: Sí, esto también será una señal del cielo. ¡Prepara\nla comunicación!", "en_ref": "Drake: Yes, this too must be a revelation\nfrom the heavens. Prepare the comms!"}
+{"id": 7035, "en": "Amuro: Esas cosas con pinta de insecto... ¿¡Son armas\nmóviles!?", "en_ref": "Amuro: Those insect-like objects...\nAre they mobile weapons!?"}
+{"id": 7036, "en": "Ryusei: ¡Pero yo nunca he visto máquinas de ese tipo!", "en_ref": "Ryusei: But I've never seen that type of machine before!"}
+{"id": 7037, "en": "Bright: ¡Todos en alerta de combate de nivel uno!", "en_ref": "Bright: All hands, Level 1 Battle Stations!"}
+{"id": 7038, "en": "Torres: ¡Capitán! ¡Una comunicación de la nave gigante\nque tenemos delante!", "en_ref": "Torres: Captain! We're receiving a\ntransmission from the giant ship ahead!"}
+{"id": 7039, "en": "Bright: ¿¡Una comunicación!?", "en_ref": "Bright: A transmission!?"}
+{"id": 7040, "en": "Torres: La frecuencia es de las que usa el ejército de la\nFederación, pero...", "en_ref": "Torres: The frequency is one used by\nthe Federation Forces, but..."}
+{"id": 7041, "en": "Bright: ¿Una frecuencia de la Federación...? Bien,\npásamela.", "en_ref": "Bright: A Federation Forces frequency...?\nAll right, put it through."}
+{"id": 7042, "en": "Drake: Gentes de la Superficie...", "en_ref": "Drake: People of the surface..."}
+{"id": 7043, "en": "Ryusei: (¿¡De la Superficie!?)", "en_ref": "Ryusei: (People of the surface!?)"}
+{"id": 7044, "en": "Drake: Me llamo Drake Luft y soy el rey del Reino de Ah,\nen Byston Well. Deseo entrevistarme con el\nrepresentante de vuestra nave.", "en_ref": "Drake: My name is Drake Luft, king of the\nKingdom of Ah in Byston Well. I wish to\nmeet with your ship's representative."}
+{"id": 7045, "en": "Amuro: ¿Byston Well? ¿Dónde está eso...?", "en_ref": "Amuro: Byston Well?\nWhere is that...?"}
+{"id": 7046, "en": "Daisaku: Ginrei... ¿Qué va a ser de nosotros?", "en_ref": "Daisaku: Ginrei... What's going to happen to us?"}
+{"id": 7047, "en": "Ginrei: Escucha, Daisaku. Lo peor ahora es perder los\nnervios. Lo primero es analizar los datos con calma.", "en_ref": "Ginrei: Listen, Daisaku. The worst thing\nyou can do right now is panic.\nFirst, we need to calmly analyze the data."}
+{"id": 7048, "en": "Daisaku: S-Sí...", "en_ref": "Daisaku: Y-Yes..."}
+{"id": 7049, "en": "Quattro: ¿Qué hacemos, capitán?", "en_ref": "Quattro: What will you do, Captain?"}
+{"id": 7050, "en": "Bright: En esta situación, no queda más remedio que\naceptar la entrevista.", "en_ref": "Bright: In this situation, we have no\nchoice but to accept the meeting."}
+{"id": 7051, "en": "Bright: Capitán Quattro, Ginrei, vengan conmigo.", "en_ref": "Bright: Capt. Quattro and Ginrei, come with me."}
+{"id": 7052, "en": "Ingram: Yo también los acompaño.", "en_ref": "Ingram: I shall accompany you as well."}
+{"id": 7053, "en": "Bright: ¿Usted, comandante?", "en_ref": "Bright: You will, Major?"}
+{"id": 7054, "en": "Ingram: También soy investigador de la EOT. Quizá pueda\naclarar algo de lo que está pasando.", "en_ref": "Ingram: I am also an EOT researcher.\nI may be able to shed some light on this situation."}
+{"id": 7055, "en": "Ryusei: ¡Si va el instructor Ingram, voy yo también!", "en_ref": "Ryusei: If Instructor Ingram's going, then I'm going too!"}
+{"id": 7056, "en": "Ryusei: (Igual hasta puedo ver de cerca esos robots con\nforma de bicho...)", "en_ref": "Ryusei: (I might even get to see those\nbug-type robots up close...)"}
+{"id": 7057, "en": "Ingram: Es un tirador excelente. Si no tienen\ninconveniente, lo llevaré como escolta.", "en_ref": "Ingram: He is an expert marksman.\nI will bring him along as a guard,\nif you have no objections."}
+{"id": 7058, "en": "Bright: De acuerdo. Los demás, pasad a alerta de\ncombate de nivel dos. Amuro, te dejo el puente.", "en_ref": "Bright: Very well.\nAll remaining hands, shift to Level 2\nBattle Stations. Amuro, you have the bridge."}
+{"id": 7059, "en": "Amuro: Entendido. Tened cuidado.", "en_ref": "Amuro: Understood. Be careful out there."}
+{"id": 7060, "en": "1. Defiende la Argama.\n2. Derrota a todos los enemigos.", "en_ref": "1. Defend the Argama.\n2. Defeat all enemies."}
 {"id": 7061, "en": "1. Derriban tu nave.\n2. Derriban a todos los aliados.", "en_ref": "1. Your battleship is destroyed.\n2. All allies are destroyed."}
-{"id": 7062, "en_ref": "Sho: Hurry, get on the Dunbine's hand!"}
-{"id": 7063, "en_ref": "Ryusei: Whoa!! What is this robot?\nWhat's its power source? Armor material?\nMax combat speed!?"}
-{"id": 7064, "en_ref": "Ginrei: Honestly, Ryusei!\nThis is no time for that!"}
-{"id": 7065, "en_ref": "Sho: Wh-What?\nAre you interested in the Dunbine?"}
-{"id": 7066, "en_ref": "Ryusei: Heh... Dunbine, huh.\nThat's an awesome name."}
-{"id": 7067, "en_ref": "Chum: ...Weirdo."}
-{"id": 7068, "en_ref": "Marvel: We'll explain later!\nFirst, we need to get away from the Will Wips!"}
-{"id": 7069, "en_ref": "Quattro: My apologies, but... could you somehow\ntake us to the Argama?"}
-{"id": 7070, "en_ref": "Marvel: Understood."}
-{"id": 7071, "en_ref": "Sho: Chum, what happened to Neal!?"}
-{"id": 7072, "en_ref": "Chum: He said he was gonna save Rimul,\nand stayed behind on the Will Wips!"}
-{"id": 7073, "en_ref": "Drake: Curse them...\nAre they Neal Given's cohorts?"}
-{"id": 7074, "en_ref": "Drake: Burn and Todd, take them out.\nThe rest of you, capture the surface dwellers' ship."}
-{"id": 7075, "en_ref": "Burn: Sho Zama...\nI cannot afford to fall any further behind\na surface dweller like you..."}
-{"id": 7076, "en_ref": "Burn: On my honor as a knight of the Kingdom of Ah,\nI will defeat you!"}
-{"id": 7077, "en_ref": "Todd: Hey Burn, that's a special forces battleship\nfrom the surface. If you're too distracted by Sho,\nthey'll take you out!"}
-{"id": 7078, "en_ref": "Burn: Todd Guinness. You would do well to remember\nthat your own position will be in jeopardy if you\ndo not achieve some results soon."}
-{"id": 7079, "en_ref": "Todd: I know that. I don't think I can get by\njust on the merit of being a surface dweller."}
-{"id": 7080, "en_ref": "Amuro: Bright, you're safe!"}
-{"id": 7081, "en_ref": "Bright: Barely.\nMore importantly, they intend to take the Argama\nby force."}
-{"id": 7082, "en_ref": "Bright: Torres, launch the Argama!"}
-{"id": 7083, "en_ref": "Torres: W-Well..."}
+{"id": 7062, "en": "Sho: ¡Deprisa, subid a la mano del Dunbine!", "en_ref": "Sho: Hurry, get on the Dunbine's hand!"}
+{"id": 7063, "en": "Ryusei: ¡¡Uooh!! ¿Qué robot es este? ¿Qué motor lleva?\n¿De qué es la coraza? ¿¡Y la velocidad máxima de\ncombate!?", "en_ref": "Ryusei: Whoa!! What is this robot?\nWhat's its power source? Armor material?\nMax combat speed!?"}
+{"id": 7064, "en": "Ginrei: ¡Por favor, Ryusei! ¡No es momento para eso!", "en_ref": "Ginrei: Honestly, Ryusei!\nThis is no time for that!"}
+{"id": 7065, "en": "Sho: ¿Q-Qué? ¿Te interesa el Dunbine?", "en_ref": "Sho: Wh-What?\nAre you interested in the Dunbine?"}
+{"id": 7066, "en": "Ryusei: Je... Conque Dunbine. Qué nombre más chulo.", "en_ref": "Ryusei: Heh... Dunbine, huh.\nThat's an awesome name."}
+{"id": 7067, "en": "Chum: ...Qué tío más raro.", "en_ref": "Chum: ...Weirdo."}
+{"id": 7068, "en": "Marvel: ¡Luego os lo explicamos! ¡Primero hay que\nalejarse del Will Wips!", "en_ref": "Marvel: We'll explain later!\nFirst, we need to get away from the Will Wips!"}
+{"id": 7069, "en": "Quattro: Perdonad, pero... ¿podríais llevarnos a la\nArgama de alguna manera?", "en_ref": "Quattro: My apologies, but... could you somehow\ntake us to the Argama?"}
+{"id": 7070, "en": "Marvel: Entendido.", "en_ref": "Marvel: Understood."}
+{"id": 7071, "en": "Sho: Chum, ¿¡y Neal!?", "en_ref": "Sho: Chum, what happened to Neal!?"}
+{"id": 7072, "en": "Chum: ¡Ha dicho que iba a rescatar a Rimul y se ha\nquedado en el Will Wips!", "en_ref": "Chum: He said he was gonna save Rimul,\nand stayed behind on the Will Wips!"}
+{"id": 7073, "en": "Drake: Malditos... ¿Son del bando de Neal Givn?", "en_ref": "Drake: Curse them...\nAre they Neal Given's cohorts?"}
+{"id": 7074, "en": "Drake: Burn y Todd, derribadlos. Los demás, capturad la\nnave de los de la Superficie.", "en_ref": "Drake: Burn and Todd, take them out.\nThe rest of you, capture the surface dwellers' ship."}
+{"id": 7075, "en": "Burn: Sho Zama... No puedo permitirme quedar por detrás\nde un hombre de la Superficie como tú...", "en_ref": "Burn: Sho Zama...\nI cannot afford to fall any further behind\na surface dweller like you..."}
+{"id": 7076, "en": "Burn: ¡Por mi honor de caballero del Reino de Ah, te\nderrotaré!", "en_ref": "Burn: On my honor as a knight of the Kingdom of Ah,\nI will defeat you!"}
+{"id": 7077, "en": "Todd: Eh, Burn, esa es una nave de las fuerzas\nespeciales de la Superficie. ¡Como te cebes con Sho,\nacabarán contigo!", "en_ref": "Todd: Hey Burn, that's a special forces battleship\nfrom the surface. If you're too distracted by Sho,\nthey'll take you out!"}
+{"id": 7078, "en": "Burn: Todd Guinness. Harías bien en recordar que, si no\nconsigues resultados pronto, tu puesto peligra.", "en_ref": "Burn: Todd Guinness. You would do well to remember\nthat your own position will be in jeopardy if you\ndo not achieve some results soon."}
+{"id": 7079, "en": "Todd: Ya lo sé. No creo que pueda ir tirando solo por ser\nde la Superficie.", "en_ref": "Todd: I know that. I don't think I can get by\njust on the merit of being a surface dweller."}
+{"id": 7080, "en": "Amuro: ¡Bright, estáis bien!", "en_ref": "Amuro: Bright, you're safe!"}
+{"id": 7081, "en": "Bright: Por los pelos. Pero lo importante es que quieren\nhacerse con la Argama por la fuerza.", "en_ref": "Bright: Barely.\nMore importantly, they intend to take the Argama\nby force."}
+{"id": 7082, "en": "Bright: ¡Torres, que despegue la Argama!", "en_ref": "Bright: Torres, launch the Argama!"}
+{"id": 7083, "en": "Torres: E-Es que...", "en_ref": "Torres: W-Well..."}
 {"id": 7084, "en": "Bright: ¿¡Qué ocurre!?", "en_ref": "Bright: What is it!?"}
-{"id": 7085, "en_ref": "Torres: The impact from when we arrived damaged\nboth the main and sub engines...\nThe Argama can't move!"}
+{"id": 7085, "en": "Torres: El impacto de la llegada dañó los motores\nprincipales y los auxiliares... ¡La Argama no puede\nmoverse!", "en_ref": "Torres: The impact from when we arrived damaged\nboth the main and sub engines...\nThe Argama can't move!"}
 {"id": 7086, "en": "Bright: ¿¡Qué!?", "en_ref": "Bright: What!?"}
-{"id": 7087, "en_ref": "Amuro: Bright, we're launching."}
-{"id": 7088, "en_ref": "Bright: We have no choice. All units, emergency\nlaunch! Defend the Argama!"}
-{"id": 7089, "en_ref": "Neal: Rimul!"}
-{"id": 7090, "en_ref": "Rimul: Neal! Oh, I've missed you..."}
-{"id": 7091, "en_ref": "Luza: That is far enough, Neal Given."}
-{"id": 7092, "en_ref": "Rimul: Mother!"}
-{"id": 7093, "en_ref": "Neal: Luza Luft...\nDrake's wife..."}
-{"id": 7094, "en_ref": "Luza: Rimul, come here."}
-{"id": 7095, "en_ref": "Rimul: No!"}
-{"id": 7096, "en_ref": "Luza: To think that Drake's own daughter would side\nwith the Given family, who dare oppose us..."}
-{"id": 7097, "en_ref": "Rimul: What Father is doing is wrong!\nI'm going with Neal!!"}
-{"id": 7098, "en_ref": "Luza: ...Then I shall shoot Neal, and you along with him."}
-{"id": 7099, "en_ref": "Neal: A parent would kill their own child!?"}
-{"id": 7100, "en_ref": "Luza: Neal Given, if you wish to save Rimul,\nthen leave this place quietly."}
-{"id": 7101, "en_ref": "Neal: Ngh..."}
-{"id": 7102, "en_ref": "Luza: This is not an idle threat!\nHurry up and leave!!"}
-{"id": 7103, "en_ref": "Neal: Ngh... Rimul!\nI promise I'll come back to save you!"}
-{"id": 7104, "en_ref": "Rimul: Neal!"}
-{"id": 7105, "en_ref": "Neal: Luza Luft!\nI will never forget what happened today!!"}
-{"id": 7106, "en_ref": "Neal: Sho, Marvel...\nThe rescue attempt failed..."}
-{"id": 7107, "en_ref": "Keen: Neal..."}
-{"id": 7108, "en_ref": "Sho: Neal, at least you made it back safe!"}
-{"id": 7109, "en_ref": "Sho: More importantly, it looks like the surface\ndwellers' ship can't move. We have to drive off\nDrake's army somehow!"}
-{"id": 7110, "en_ref": "Neal: Understood.\nLet's focus our attacks on the Will Wips!"}
-{"id": 7111, "en_ref": "Keen: Neal, are you sure?"}
-{"id": 7112, "en_ref": "Neal: Rimul will have to wait.\nBesides, they wouldn't risk losing their Aura Ship\njust to keep fighting!"}
-{"id": 7113, "en_ref": "Shot: Lord Drake.\nFurther combat will hinder our invasion of\nthe Kingdom of Rau."}
-{"id": 7114, "en_ref": "Drake: It seems we were destined to be enemies.\nVery well, the Will Wips will withdraw from the\nfront lines. Set course for the Kingdom of Rau!"}
-{"id": 7115, "en_ref": "Shot: Aura Battler squads, fall back and rendezvous\nwith this ship!"}
-{"id": 7116, "en_ref": "Shot: Lord Drake.\nFurther combat will hinder our invasion of\nthe Kingdom of Rau."}
-{"id": 7117, "en_ref": "Drake: It seems we were destined to be enemies.\nThe Will Wips will withdraw from the front lines.\nSet course for the Kingdom of Rau!"}
-{"id": 7118, "en_ref": "Shot: Aura Battler squads, fall back and rendezvous\nwith this ship!"}
-{"id": 7119, "en_ref": "Burn: Sho Zama! Today is the day I take your life!!"}
-{"id": 7120, "en_ref": "Sho: My aura power has leveled up too!!"}
-{"id": 7121, "en_ref": "Burn: If only you had never shown up!"}
-{"id": 7122, "en_ref": "Sho: Don't give me that!"}
-{"id": 7123, "en_ref": "Chum: Go get 'em, Sho!"}
-{"id": 7124, "en_ref": "Sho: Todd! Stop fighting!!\nSurface dwellers interfering in Byston Well's wars\nwill only cause more chaos!"}
-{"id": 7125, "en_ref": "Todd: Then what does that make you!?\nJust shut up and let me kill you!"}
-{"id": 7126, "en_ref": "Sho: Don't you realize that the war in Byston Well\nis about to drag the surface world into it!?"}
-{"id": 7127, "en_ref": "Todd: I'll defeat you guys and end all this\nbefore that happens!"}
-{"id": 7128, "en_ref": "Sho: Drake Luft!\nWasn't it enough to summon us? Now you're dragging\nother surface dwellers into this!?"}
-{"id": 7129, "en_ref": "Drake: Traitor... What nonsense are you spouting?"}
-{"id": 7130, "en_ref": "Marvel: Do you still not realize what Drake's\ntrue goal is!?"}
-{"id": 7131, "en_ref": "Todd: I realize it just fine.\nThat's exactly why I'm siding with him!"}
-{"id": 7132, "en_ref": "Marvel: No matter how many surface dwellers\nyou summon, as long as you refuse to abandon\nyour ambitions...!"}
-{"id": 7133, "en_ref": "Drake: But it is also a fact that many lend me\ntheir strength precisely because they know my goal."}
-{"id": 7134, "en_ref": "$n: Ngh... They're fast!"}
-{"id": 7135, "en_ref": "$n: This one is highly mobile...!"}
-{"id": 7136, "en_ref": "$n: Ngh... Th-That's a fast machine!"}
-{"id": 7137, "en_ref": "$n: Tch... Quick little guy, ain't he!"}
-{"id": 7138, "en_ref": "$n: Ngh... Such a fast machine!"}
-{"id": 7139, "en_ref": "$n: Ngh... Its speed is impressive."}
-{"id": 7140, "en_ref": "$n: Ngh... It's so fast!"}
-{"id": 7141, "en_ref": "$n: Ngh... Wow, that thing's fast!"}
-{"id": 7142, "en_ref": "Burn: Let us see just what these surface machines\nare capable of!"}
-{"id": 7143, "en_ref": "Ryusei: This machine...\nIts power output is fluctuating!?"}
-{"id": 7144, "en_ref": "Burn: Do not think your surface machines are\nany match for an Aura Battler!"}
-{"id": 7145, "en_ref": "Ingram: As expected of Shot Weapon.\nHe develops fine machines..."}
-{"id": 7146, "en_ref": "Burn: This man... Who is he!?"}
-{"id": 7147, "en_ref": "1. All allied units reach the northern edge\n   of the map within 8 turns."}
-{"id": 7148, "en_ref": "1. Any allied unit fails to reach the\n   northern edge of the map within 8 turns.\n2. Any allied unit is destroyed."}
-{"id": 7149, "en_ref": "Amuro: But... this world feels nostalgic somehow..."}
-{"id": 7150, "en_ref": "Sho: That's because Byston Well is\ncalled the homeland of souls."}
-{"id": 7151, "en_ref": "Marvel: It's said that when a person's life\non the surface ends, they are reincarnated here."}
-{"id": 7152, "en_ref": "Marvel: Perhaps the legends of paradise left all over the\nsurface are actually about Byston Well."}
-{"id": 7153, "en_ref": "Amuro: If so, then surface dwellers are\nevil beings who brought war even to paradise."}
-{"id": 7154, "en_ref": "Sho: Are things on the surface really that bad?"}
-{"id": 7155, "en_ref": "Amuro: Yeah. The chaos is even worse\nthan here in Byston Well."}
-{"id": 7156, "en_ref": "Amuro: Zeon has risen again and begun invading Earth."}
-{"id": 7157, "en_ref": "Sho: Zeon!?"}
-{"id": 7158, "en_ref": "Amuro: Yeah. A war on par with the One Year War...\nNo, an even greater war is about to begin..."}
-{"id": 7159, "en_ref": "Amuro: In the end, maybe people can't\nescape war no matter where they are."}
-{"id": 7160, "en_ref": "Ryusei: If we die in that war,\nI wonder if we'll be reborn here..."}
+{"id": 7087, "en": "Amuro: Bright, salimos nosotros.", "en_ref": "Amuro: Bright, we're launching."}
+{"id": 7088, "en": "Bright: No queda más remedio. ¡Todas las unidades, salida\nde emergencia! ¡Defended la Argama!", "en_ref": "Bright: We have no choice. All units, emergency\nlaunch! Defend the Argama!"}
+{"id": 7089, "en": "Neal: ¡Rimul!", "en_ref": "Neal: Rimul!"}
+{"id": 7090, "en": "Rimul: ¡Neal! Oh, cuánto te he echado de menos...", "en_ref": "Rimul: Neal! Oh, I've missed you..."}
+{"id": 7091, "en": "Luza: Hasta ahí, Neal Givn.", "en_ref": "Luza: That is far enough, Neal Given."}
+{"id": 7092, "en": "Rimul: ¡Madre!", "en_ref": "Rimul: Mother!"}
+{"id": 7093, "en": "Neal: Luza Luft... La esposa de Drake...", "en_ref": "Neal: Luza Luft...\nDrake's wife..."}
+{"id": 7094, "en": "Luza: Rimul, ven aquí.", "en_ref": "Luza: Rimul, come here."}
+{"id": 7095, "en": "Rimul: ¡No!", "en_ref": "Rimul: No!"}
+{"id": 7096, "en": "Luza: Que la hija de Drake se ponga del lado de la casa\nGivn, que nos planta cara...", "en_ref": "Luza: To think that Drake's own daughter would side\nwith the Given family, who dare oppose us..."}
+{"id": 7097, "en": "Rimul: ¡Lo que hace padre está mal! ¡¡Yo me voy con Neal!!", "en_ref": "Rimul: What Father is doing is wrong!\nI'm going with Neal!!"}
+{"id": 7098, "en": "Luza: ...En ese caso, dispararé a Neal, y a ti con él.", "en_ref": "Luza: ...Then I shall shoot Neal, and you along with him."}
+{"id": 7099, "en": "Neal: ¿¡Una madre mataría a su propia hija!?", "en_ref": "Neal: A parent would kill their own child!?"}
+{"id": 7100, "en": "Luza: Neal Givn, si quieres salvar a Rimul, vete de aquí\nsin rechistar.", "en_ref": "Luza: Neal Given, if you wish to save Rimul,\nthen leave this place quietly."}
+{"id": 7101, "en": "Neal: Ugh...", "en_ref": "Neal: Ngh..."}
+{"id": 7102, "en": "Luza: ¡No es una simple amenaza! ¡¡Vete ya!!", "en_ref": "Luza: This is not an idle threat!\nHurry up and leave!!"}
+{"id": 7103, "en": "Neal: Ugh... ¡Rimul! ¡Volveré a salvarte, te lo prometo!", "en_ref": "Neal: Ngh... Rimul!\nI promise I'll come back to save you!"}
+{"id": 7104, "en": "Rimul: ¡Neal!", "en_ref": "Rimul: Neal!"}
+{"id": 7105, "en": "Neal: ¡Luza Luft! ¡¡Jamás olvidaré lo de hoy!!", "en_ref": "Neal: Luza Luft!\nI will never forget what happened today!!"}
+{"id": 7106, "en": "Neal: Sho, Marvel... El rescate ha fracasado...", "en_ref": "Neal: Sho, Marvel...\nThe rescue attempt failed..."}
+{"id": 7107, "en": "Keen: Neal...", "en_ref": "Keen: Neal..."}
+{"id": 7108, "en": "Sho: ¡Neal, al menos has vuelto sano y salvo!", "en_ref": "Sho: Neal, at least you made it back safe!"}
+{"id": 7109, "en": "Sho: ¡Pero lo importante es que la nave de la Superficie\nno puede moverse! ¡Tenemos que rechazar al ejército de\nDrake como sea!", "en_ref": "Sho: More importantly, it looks like the surface\ndwellers' ship can't move. We have to drive off\nDrake's army somehow!"}
+{"id": 7110, "en": "Neal: Entendido. ¡Concentrad los ataques en el Will Wips!", "en_ref": "Neal: Understood.\nLet's focus our attacks on the Will Wips!"}
+{"id": 7111, "en": "Keen: Neal, ¿seguro?", "en_ref": "Keen: Neal, are you sure?"}
+{"id": 7112, "en": "Neal: Lo de Rimul tendrá que esperar. ¡Además, no se\narriesgarán a perder su acorazado de aura por seguir\nluchando!", "en_ref": "Neal: Rimul will have to wait.\nBesides, they wouldn't risk losing their Aura Ship\njust to keep fighting!"}
+{"id": 7113, "en": "Shot: Lord Drake. Si seguimos luchando, perjudicaremos\nla invasión del Reino de Rau.", "en_ref": "Shot: Lord Drake.\nFurther combat will hinder our invasion of\nthe Kingdom of Rau."}
+{"id": 7114, "en": "Drake: Parece que estábamos destinados a ser enemigos.\nBien, el Will Wips se retira del frente. ¡Rumbo al Reino de\nRau!", "en_ref": "Drake: It seems we were destined to be enemies.\nVery well, the Will Wips will withdraw from the\nfront lines. Set course for the Kingdom of Rau!"}
+{"id": 7115, "en": "Shot: ¡Aura Battlers, retiraos y volved a esta nave!", "en_ref": "Shot: Aura Battler squads, fall back and rendezvous\nwith this ship!"}
+{"id": 7116, "en": "Shot: Lord Drake. Si seguimos luchando, perjudicaremos\nla invasión del Reino de Rau.", "en_ref": "Shot: Lord Drake.\nFurther combat will hinder our invasion of\nthe Kingdom of Rau."}
+{"id": 7117, "en": "Drake: Parece que estábamos destinados a ser enemigos.\nEl Will Wips se retira del frente. ¡Rumbo al Reino de Rau!", "en_ref": "Drake: It seems we were destined to be enemies.\nThe Will Wips will withdraw from the front lines.\nSet course for the Kingdom of Rau!"}
+{"id": 7118, "en": "Shot: ¡Aura Battlers, retiraos y volved a esta nave!", "en_ref": "Shot: Aura Battler squads, fall back and rendezvous\nwith this ship!"}
+{"id": 7119, "en": "Burn: ¡Sho Zama! ¡¡Hoy es el día en que te quito la vida!!", "en_ref": "Burn: Sho Zama! Today is the day I take your life!!"}
+{"id": 7120, "en": "Sho: ¡¡Mi poder del aura también ha subido de nivel!!", "en_ref": "Sho: My aura power has leveled up too!!"}
+{"id": 7121, "en": "Burn: ¡Si tú no hubieras aparecido!", "en_ref": "Burn: If only you had never shown up!"}
+{"id": 7122, "en": "Sho: ¡No me vengas con esas!", "en_ref": "Sho: Don't give me that!"}
+{"id": 7123, "en": "Chum: ¡Dale, Sho!", "en_ref": "Chum: Go get 'em, Sho!"}
+{"id": 7124, "en": "Sho: ¡Todd! ¡¡Deja de luchar!! ¡Si los de la Superficie nos\nmetemos en las guerras de Byston Well, solo habrá más\ncaos!", "en_ref": "Sho: Todd! Stop fighting!!\nSurface dwellers interfering in Byston Well's wars\nwill only cause more chaos!"}
+{"id": 7125, "en": "Todd: ¿¡Y tú qué eres entonces!? ¡Cállate y deja que te\nmate!", "en_ref": "Todd: Then what does that make you!?\nJust shut up and let me kill you!"}
+{"id": 7126, "en": "Sho: ¿¡No ves que la guerra de Byston Well está a punto\nde arrastrar también a la Superficie!?", "en_ref": "Sho: Don't you realize that the war in Byston Well\nis about to drag the surface world into it!?"}
+{"id": 7127, "en": "Todd: ¡Os derrotaré y acabaré con todo antes de que\neso pase!", "en_ref": "Todd: I'll defeat you guys and end all this\nbefore that happens!"}
+{"id": 7128, "en": "Sho: ¡Drake Luft! ¿No te bastaba con llamarnos a\nnosotros? ¿¡Ahora metes a otra gente de la Superficie\nen esto!?", "en_ref": "Sho: Drake Luft!\nWasn't it enough to summon us? Now you're dragging\nother surface dwellers into this!?"}
+{"id": 7129, "en": "Drake: Traidor... ¿Qué sandeces dices?", "en_ref": "Drake: Traitor... What nonsense are you spouting?"}
+{"id": 7130, "en": "Marvel: ¿¡Todavía no te das cuenta del verdadero\nobjetivo de Drake!?", "en_ref": "Marvel: Do you still not realize what Drake's\ntrue goal is!?"}
+{"id": 7131, "en": "Todd: Me doy cuenta perfectamente. ¡Por eso mismo\nestoy de su lado!", "en_ref": "Todd: I realize it just fine.\nThat's exactly why I'm siding with him!"}
+{"id": 7132, "en": "Marvel: Por mucha gente de la Superficie que llames,\nmientras no renuncies a tu ambición...", "en_ref": "Marvel: No matter how many surface dwellers\nyou summon, as long as you refuse to abandon\nyour ambitions...!"}
+{"id": 7133, "en": "Drake: Pero también es cierto que muchos me prestan su\nfuerza precisamente porque conocen mi objetivo.", "en_ref": "Drake: But it is also a fact that many lend me\ntheir strength precisely because they know my goal."}
+{"id": 7134, "en": "$n: Ugh... ¡Qué rápidos!", "en_ref": "$n: Ngh... They're fast!"}
+{"id": 7135, "en": "$n: ¡Este se mueve mucho...!", "en_ref": "$n: This one is highly mobile...!"}
+{"id": 7136, "en": "$n: Ugh... ¡Q-Qué máquina más rápida!", "en_ref": "$n: Ngh... Th-That's a fast machine!"}
+{"id": 7137, "en": "$n: Tch... ¡Cómo corre el condenado!", "en_ref": "$n: Tch... Quick little guy, ain't he!"}
+{"id": 7138, "en": "$n: Ugh... ¡Qué máquina tan rápida!", "en_ref": "$n: Ngh... Such a fast machine!"}
+{"id": 7139, "en": "$n: Ugh... Su velocidad es notable.", "en_ref": "$n: Ngh... Its speed is impressive."}
+{"id": 7140, "en": "$n: Ugh... ¡Es rapidísimo!", "en_ref": "$n: Ngh... It's so fast!"}
+{"id": 7141, "en": "$n: Ugh... ¡Jo, qué rápido va eso!", "en_ref": "$n: Ngh... Wow, that thing's fast!"}
+{"id": 7142, "en": "Burn: ¡Veamos de qué son capaces estas máquinas de la\nSuperficie!", "en_ref": "Burn: Let us see just what these surface machines\nare capable of!"}
+{"id": 7143, "en": "Ryusei: Esta máquina... ¿¡Le fluctúa la potencia!?", "en_ref": "Ryusei: This machine...\nIts power output is fluctuating!?"}
+{"id": 7144, "en": "Burn: ¡No creas que vuestras máquinas de la Superficie\nson rival para un Aura Battler!", "en_ref": "Burn: Do not think your surface machines are\nany match for an Aura Battler!"}
+{"id": 7145, "en": "Ingram: Muy propio de Shot Weapon. Desarrolla buenas\nmáquinas...", "en_ref": "Ingram: As expected of Shot Weapon.\nHe develops fine machines..."}
+{"id": 7146, "en": "Burn: Este hombre... ¿¡Quién es!?", "en_ref": "Burn: This man... Who is he!?"}
+{"id": 7147, "en": "1. Todos los aliados llegan al extremo norte del mapa en\n8 turnos.", "en_ref": "1. All allied units reach the northern edge\n   of the map within 8 turns."}
+{"id": 7148, "en": "1. Algún aliado no llega al extremo norte en 8 turnos.\n2. Derriban a algún aliado.", "en_ref": "1. Any allied unit fails to reach the\n   northern edge of the map within 8 turns.\n2. Any allied unit is destroyed."}
+{"id": 7149, "en": "Amuro: Pero... este mundo me resulta nostálgico, no sé\npor qué...", "en_ref": "Amuro: But... this world feels nostalgic somehow..."}
+{"id": 7150, "en": "Sho: Es que a Byston Well lo llaman la patria de las almas.", "en_ref": "Sho: That's because Byston Well is\ncalled the homeland of souls."}
+{"id": 7151, "en": "Marvel: Dicen que, cuando termina la vida en la\nSuperficie, uno se reencarna aquí.", "en_ref": "Marvel: It's said that when a person's life\non the surface ends, they are reincarnated here."}
+{"id": 7152, "en": "Marvel: Quizá las leyendas del paraíso que hay por toda\nla Superficie hablen en realidad de Byston Well.", "en_ref": "Marvel: Perhaps the legends of paradise left all over the\nsurface are actually about Byston Well."}
+{"id": 7153, "en": "Amuro: Si es así, los de la Superficie somos unos\nmalvados que hemos traído la guerra hasta al paraíso.", "en_ref": "Amuro: If so, then surface dwellers are\nevil beings who brought war even to paradise."}
+{"id": 7154, "en": "Sho: ¿Tan mal están las cosas en la Superficie?", "en_ref": "Sho: Are things on the surface really that bad?"}
+{"id": 7155, "en": "Amuro: Sí. El caos es aún mayor que aquí, en Byston\nWell.", "en_ref": "Amuro: Yeah. The chaos is even worse\nthan here in Byston Well."}
+{"id": 7156, "en": "Amuro: Zeon ha resurgido y ha empezado a invadir la\nTierra.", "en_ref": "Amuro: Zeon has risen again and begun invading Earth."}
+{"id": 7157, "en": "Sho: ¿¡Zeon!?", "en_ref": "Sho: Zeon!?"}
+{"id": 7158, "en": "Amuro: Sí. Está a punto de empezar una guerra como la\nde Un Año... No, una aún mayor...", "en_ref": "Amuro: Yeah. A war on par with the One Year War...\nNo, an even greater war is about to begin..."}
+{"id": 7159, "en": "Amuro: Quizá, al final, los hombres no puedan librarse de\nla guerra estén donde estén.", "en_ref": "Amuro: In the end, maybe people can't\nescape war no matter where they are."}
+{"id": 7160, "en": "Ryusei: Si morimos en esa guerra, ¿volveremos a nacer\naquí...?", "en_ref": "Ryusei: If we die in that war,\nI wonder if we'll be reborn here..."}
 {"id": 7161, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 7162, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 7163, "en": "$n: ...", "en_ref": "$n: ..."}
@@ -7167,15 +7167,15 @@
 {"id": 7166, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 7167, "en": "$n: ...", "en_ref": "$n: ..."}
 {"id": 7168, "en": "$n: ...", "en_ref": "$n: ..."}
-{"id": 7169, "en_ref": "$n: (If $N is dead...\nCould they have been reincarnated here...?)"}
-{"id": 7170, "en_ref": "$n: (If $N is truly dead...\nHave they been reincarnated here...?)"}
-{"id": 7171, "en_ref": "$n: (If $N is dead...\nI wonder if they've been reincarnated here...)"}
-{"id": 7172, "en_ref": "$n: (If $N is really gone...\nDo ya think they got reincarnated here...?)"}
-{"id": 7173, "en_ref": "$n: (If $N is dead...\nCould they have been reincarnated here...?)"}
-{"id": 7174, "en_ref": "$n: (If $N is truly dead...\nHave they been reincarnated here...?)"}
-{"id": 7175, "en_ref": "$n: (If $N is dead...\nI wonder if they've been reincarnated here...)"}
-{"id": 7176, "en_ref": "$n: (If $N is really gone...\nCould they have been reincarnated here...?)"}
-{"id": 7177, "en_ref": "Ingram: Nonsense.\nWhen people die, they cease to exist.\nThat is all there is to it."}
+{"id": 7169, "en": "$n: (Si $N ha perdido la vida... ¿se\nhabrá reencarnado aquí...?)", "en_ref": "$n: (If $N is dead...\nCould they have been reincarnated here...?)"}
+{"id": 7170, "en": "$n: (Si $N ha perdido la vida de\nverdad... ¿se habrá reencarnado aquí...?)", "en_ref": "$n: (If $N is truly dead...\nHave they been reincarnated here...?)"}
+{"id": 7171, "en": "$n: (Si $N ha perdido la vida... me\npregunto si se habrá reencarnado aquí...)", "en_ref": "$n: (If $N is dead...\nI wonder if they've been reincarnated here...)"}
+{"id": 7172, "en": "$n: (Si $N ya no está... ¿se habrá\nreencarnado por aquí...?)", "en_ref": "$n: (If $N is really gone...\nDo ya think they got reincarnated here...?)"}
+{"id": 7173, "en": "$n: (Si $N ha perdido la vida... ¿se\nhabrá reencarnado aquí...?)", "en_ref": "$n: (If $N is dead...\nCould they have been reincarnated here...?)"}
+{"id": 7174, "en": "$n: (Si $N ha perdido la vida de\nverdad... ¿se habrá reencarnado aquí...?)", "en_ref": "$n: (If $N is truly dead...\nHave they been reincarnated here...?)"}
+{"id": 7175, "en": "$n: (Si $N ha perdido la vida... me\npregunto si se habrá reencarnado aquí...)", "en_ref": "$n: (If $N is dead...\nI wonder if they've been reincarnated here...)"}
+{"id": 7176, "en": "$n: (Si $N ya no está con nosotros...\n¿se habrá reencarnado aquí...?)", "en_ref": "$n: (If $N is really gone...\nCould they have been reincarnated here...?)"}
+{"id": 7177, "en": "Ingram: Tonterías. Cuando uno muere, deja de existir. No\nhay más.", "en_ref": "Ingram: Nonsense.\nWhen people die, they cease to exist.\nThat is all there is to it."}
 {"id": 7178, "en": "$n: !", "en_ref": "$n: !"}
 {"id": 7179, "en": "$n: !", "en_ref": "$n: !"}
 {"id": 7180, "en": "$n: !", "en_ref": "$n: !"}
@@ -7184,24 +7184,24 @@
 {"id": 7183, "en": "$n: !", "en_ref": "$n: !"}
 {"id": 7184, "en": "$n: !", "en_ref": "$n: !"}
 {"id": 7185, "en": "$n: !", "en_ref": "$n: !"}
-{"id": 7186, "en_ref": "Reccoa: You're quite the realist, Major."}
-{"id": 7187, "en_ref": "Ingram: I simply have no interest in dead people."}
-{"id": 7188, "en_ref": "$n: Major, could you still say that\neven if someone important to you died!?"}
-{"id": 7189, "en_ref": "$n: Could you still say that, Major,\neven if someone important to you died?"}
-{"id": 7190, "en_ref": "$n: Um, Major... could you still say that\neven if someone important to you died...?"}
-{"id": 7191, "en_ref": "$n: Major, could you really say that\neven if someone important to you died?"}
-{"id": 7192, "en_ref": "$n: Major, could you still say that\neven if someone important to you died!?"}
-{"id": 7193, "en_ref": "$n: Could you still say that, Major,\neven if someone important to you died?"}
-{"id": 7194, "en_ref": "$n: Major... could you still say that\neven if someone important to you died...?"}
-{"id": 7195, "en_ref": "$n: Major, could you really say that\neven if someone important to you died!?"}
-{"id": 7196, "en_ref": "Ryusei: H-Hey, $n!"}
-{"id": 7197, "en_ref": "$n: Have you ever considered the feelings\nof the people left behind!?"}
-{"id": 7198, "en_ref": "$n: Have you ever considered the feelings\nof those left behind?"}
-{"id": 7199, "en_ref": "$n: Have you ever considered the feelings\nof the people left behind...?"}
-{"id": 7200, "en_ref": "$n: Have ya ever thought about how\nthe people left behind feel?"}
-{"id": 7201, "en_ref": "$n: Have you ever considered the feelings\nof the people left behind!?"}
-{"id": 7202, "en_ref": "$n: Have you ever considered the feelings\nof those left behind?"}
-{"id": 7203, "en_ref": "$n: Have you ever considered the feelings\nof the people left behind...?"}
+{"id": 7186, "en": "Reccoa: Es usted muy realista, comandante.", "en_ref": "Reccoa: You're quite the realist, Major."}
+{"id": 7187, "en": "Ingram: Simplemente, no me interesan los muertos.", "en_ref": "Ingram: I simply have no interest in dead people."}
+{"id": 7188, "en": "$n: Comandante, ¿¡diría lo mismo si muriera\nalguien importante para usted!?", "en_ref": "$n: Major, could you still say that\neven if someone important to you died!?"}
+{"id": 7189, "en": "$n: ¿Podría decir lo mismo, comandante, si\nmuriera alguien importante para usted?", "en_ref": "$n: Could you still say that, Major,\neven if someone important to you died?"}
+{"id": 7190, "en": "$n: Esto... comandante... ¿diría lo mismo si\nmuriera alguien importante para usted...?", "en_ref": "$n: Um, Major... could you still say that\neven if someone important to you died...?"}
+{"id": 7191, "en": "$n: Comandante, ¿de verdad diría eso si\nmuriera alguien importante para usted?", "en_ref": "$n: Major, could you really say that\neven if someone important to you died?"}
+{"id": 7192, "en": "$n: Comandante, ¿¡diría lo mismo si muriera\nalguien importante para usted!?", "en_ref": "$n: Major, could you still say that\neven if someone important to you died!?"}
+{"id": 7193, "en": "$n: ¿Podría decir lo mismo, comandante, si\nmuriera alguien importante para usted?", "en_ref": "$n: Could you still say that, Major,\neven if someone important to you died?"}
+{"id": 7194, "en": "$n: Comandante... ¿podría decir lo mismo si\nmuriera alguien importante para usted...?", "en_ref": "$n: Major... could you still say that\neven if someone important to you died...?"}
+{"id": 7195, "en": "$n: Comandante, ¿¡de verdad diría eso si\nmuriera alguien importante para usted!?", "en_ref": "$n: Major, could you really say that\neven if someone important to you died!?"}
+{"id": 7196, "en": "Ryusei: ¡E-Eh, $n!", "en_ref": "Ryusei: H-Hey, $n!"}
+{"id": 7197, "en": "$n: ¿¡Ha pensado alguna vez en lo que sienten\nlos que se quedan!?", "en_ref": "$n: Have you ever considered the feelings\nof the people left behind!?"}
+{"id": 7198, "en": "$n: ¿Ha pensado alguna vez en los sentimientos\nde quienes se quedan?", "en_ref": "$n: Have you ever considered the feelings\nof those left behind?"}
+{"id": 7199, "en": "$n: ¿Ha pensado alguna vez en lo que sienten\nlos que se quedan...?", "en_ref": "$n: Have you ever considered the feelings\nof the people left behind...?"}
+{"id": 7200, "en": "$n: ¿Se ha parado a pensar alguna vez en cómo\nse sienten los que se quedan?", "en_ref": "$n: Have ya ever thought about how\nthe people left behind feel?"}
+{"id": 7201, "en": "$n: ¿¡Ha pensado alguna vez en lo que sienten\nlos que se quedan!?", "en_ref": "$n: Have you ever considered the feelings\nof the people left behind!?"}
+{"id": 7202, "en": "$n: ¿Ha pensado alguna vez en los sentimientos\nde quienes se quedan?", "en_ref": "$n: Have you ever considered the feelings\nof those left behind?"}
+{"id": 7203, "en": "$n: ¿Ha pensado alguna vez en lo que sienten\nlos que se quedan...?", "en_ref": "$n: Have you ever considered the feelings\nof the people left behind...?"}
 {"id": 7204, "en_ref": "$n: Have you ever thought about how\nthe people left behind feel!?"}
 {"id": 7205, "en": "Ingram: ...", "en_ref": "Ingram: ..."}
 {"id": 7206, "en_ref": "Ingram: $n.\nSentimentality is fatal on the battlefield.\nRemember that well."}
@@ -8032,7 +8032,7 @@
 {"id": 8031, "en_ref": "Federation Soldier: At this rate, this Medea will be shot\ndown too!!"}
 {"id": 8032, "en_ref": "Grawl: You take Dr. Hazuki and escape!"}
 {"id": 8033, "en_ref": "Federation Soldier: Wh-What!?"}
-{"id": 8034, "en_ref": "Hazuki: Captain Grawl!"}
+{"id": 8034, "en": "Hazuki: ¡Capitán Grawl!", "en_ref": "Hazuki: Captain Grawl!"}
 {"id": 8035, "en_ref": "Grawl: Dr. Hazuki, can the Beast Machines still pull off\nthat formation from before!?"}
 {"id": 8036, "en_ref": "Hazuki: If the Beast Machines' energy bypass opens..."}
 {"id": 8037, "en_ref": "Grawl: Good enough. Hey, hurry and escape with the\ndoctor!"}
@@ -8298,7 +8298,7 @@
 {"id": 8297, "en_ref": "Federation Soldier: At this rate, this Medea will be shot\ndown too!!"}
 {"id": 8298, "en_ref": "Grawl: You take Dr. Hazuki and escape!"}
 {"id": 8299, "en_ref": "Federation Soldier: Wh-What!?"}
-{"id": 8300, "en_ref": "Hazuki: Captain Grawl!"}
+{"id": 8300, "en": "Hazuki: ¡Capitán Grawl!", "en_ref": "Hazuki: Captain Grawl!"}
 {"id": 8301, "en_ref": "Grawl: Dr. Hazuki, can the Beast Machines still pull off\nthat formation from before!?"}
 {"id": 8302, "en_ref": "Hazuki: If the Beast Machines' energy bypass opens..."}
 {"id": 8303, "en_ref": "Grawl: Good enough. Hey, hurry and escape with the\ndoctor!"}
@@ -8680,7 +8680,7 @@
 {"id": 8679, "en_ref": "Gorgon: Now, the RyuOhKi and KoOhKi, awakened after\neons, will finally send you to your end."}
 {"id": 8680, "en_ref": "Koji: Don't make me laugh! No matter what enemy comes,\nI'll fight it out with Mazinger Z!"}
 {"id": 8681, "en_ref": "Koji: Just... like I always have!!"}
-{"id": 8682, "en_ref": "Sayaka: Koji!!"}
+{"id": 8682, "en": "Sayaka: ¡¡Koji!!", "en_ref": "Sayaka: Koji!!"}
 {"id": 8683, "en_ref": "Gorgon: Gwahahaha! Now, send Mazinger Z to hell!!"}
 {"id": 8684, "en_ref": "Koji: (...This... might be the last battle for me and\nMazinger Z...)"}
 {"id": 8685, "en_ref": "Koji: (But I won't run! Even if it means going down with\nthem, I'll beat them for sure!!)"}
@@ -8689,7 +8689,7 @@
 {"id": 8688, "en_ref": "Koji: They're strong... I can't touch them!"}
 {"id": 8689, "en_ref": "Prof. Yumi: Koji, give up on Mazinger Z and escape in the\nPilder!"}
 {"id": 8690, "en_ref": "Koji: ...The docking mechanism's broken, I can't escape!\nAnd I don't intend to escape anyway!"}
-{"id": 8691, "en_ref": "Prof. Yumi: Koji!!"}
+{"id": 8691, "en": "Prof. Yumi: ¡¡Koji!!", "en_ref": "Prof. Yumi: Koji!!"}
 {"id": 8692, "en_ref": "Koji: Ugh..."}
 {"id": 8693, "en_ref": "Gorgon: Gwahahaha! What's wrong, Mazinger Z!?"}
 {"id": 8694, "en_ref": "Sayaka: Father! At this rate Koji... Koji's going to die!!"}
@@ -11936,7 +11936,7 @@
 {"id": 11935, "en_ref": "$n: Yeah, he's right...\nI'm not gonna forgive you!"}
 {"id": 11936, "en_ref": "Ingram: $n.\nIf you have something to say, come to me..."}
 {"id": 11937, "en_ref": "Ryusei: You bastard! Did you put me in the SRX Team...\njust to let the Aerogaters use my power!?"}
-{"id": 11938, "en_ref": "Ingram: I did."}
+{"id": 11938, "en": "Ingram: Más o menos.", "en_ref": "Ingram: I did."}
 {"id": 11939, "en_ref": "Ryusei: Don't tell me... $n too!?"}
 {"id": 11940, "en_ref": "Ingram: Yes. Like you, a prime sample of a Psycho Driver."}
 {"id": 11941, "en": "Ryusei: !!", "en_ref": "Ryusei: !!"}
@@ -13606,7 +13606,7 @@
 {"id": 13605, "en_ref": "$n: He's right...\nI will never forgive you!"}
 {"id": 13606, "en_ref": "Ingram: $n.\nIf you have something to say, come to me..."}
 {"id": 13607, "en_ref": "Ryusei: You bastard! Did you put me in the SRX Team...\njust to let the Aerogaters use my power!?"}
-{"id": 13608, "en_ref": "Ingram: I did."}
+{"id": 13608, "en": "Ingram: Más o menos.", "en_ref": "Ingram: I did."}
 {"id": 13609, "en_ref": "Ryusei: Don't tell me... $n too!?"}
 {"id": 13610, "en_ref": "Ingram: Yes. Like you, a prime sample of a Psycho Driver."}
 {"id": 13611, "en": "Ryusei: !!", "en_ref": "Ryusei: !!"}
@@ -13647,7 +13647,7 @@
 {"id": 13646, "en_ref": "$n: But he's become my enemy! Is that to draw\nout my power too!?"}
 {"id": 13647, "en_ref": "$n: But he's become my enemy!\nIs that to draw out my power, too!?"}
 {"id": 13648, "en_ref": "$n: But he's become my enemy! Is that to draw\nout my power too!?"}
-{"id": 13649, "en_ref": "Ingram: I did."}
+{"id": 13649, "en": "Ingram: Más o menos.", "en_ref": "Ingram: I did."}
 {"id": 13650, "en_ref": "$n: Why go to such lengths just to\nget my power, Ryusei's, and Masaki's!?"}
 {"id": 13651, "en_ref": "$n: Why go to such lengths just to\nget my power, Ryusei's, and Masaki's!?"}
 {"id": 13652, "en_ref": "$n: Um... why go to such lengths just to\nget my power, Ryusei's, and Masaki's!?"}
@@ -17106,7 +17106,7 @@
 {"id": 17105, "en_ref": "Ritsuko: Commander Ikari prepared all this believing\nyou'd come."}
 {"id": 17106, "en": "Shinji: ...", "en_ref": "Shinji: ..."}
 {"id": 17107, "en_ref": "Misato: Shinji, Asuka, Rei. Into the entry plugs, quickly!"}
-{"id": 17108, "en_ref": "Shinji: Yes!"}
+{"id": 17108, "en": "Shinji: ¡Sí!", "en_ref": "Shinji: Yes!"}
 {"id": 17109, "en_ref": "Maya: Plug insertion, no problems."}
 {"id": 17110, "en_ref": "Ritsuko: All units activated on auxiliary power."}
 {"id": 17111, "en_ref": "Gendo: Remove the first lock bolts."}
@@ -21684,7 +21684,7 @@
 {"id": 21683, "en": "Prof. Yumi: ...", "en_ref": "Prof. Yumi: ..."}
 {"id": 21684, "en_ref": "Prof. Yumi: ...Tetsuya?"}
 {"id": 21685, "en_ref": "Staff: D-Director!! Th-There are many more signals!!"}
-{"id": 21686, "en_ref": "Prof. Yumi: What!?"}
+{"id": 21686, "en": "Prof. Yumi: ¿¡Qué!?", "en_ref": "Prof. Yumi: What!?"}
 {"id": 21687, "en_ref": "Staff: A-And what's more...\nTh-This is impossible!"}
 {"id": 21688, "en_ref": "Prof. Yumi: Wh-What... is that!?"}
 {"id": 21689, "en_ref": "Dr. Nossori: Nine... Great Mazingers!?"}
@@ -21756,7 +21756,7 @@
 {"id": 21755, "en_ref": "Koji: ...then with a human mind, a human heart, it'll be a\nMazinger, not a demon god!"}
 {"id": 21756, "en": "Prof. Yumi: !", "en_ref": "Prof. Yumi: !"}
 {"id": 21757, "en_ref": "Koji: I'm going! I'll stop the 'Emperor' going berserk!"}
-{"id": 21758, "en_ref": "Prof. Yumi: Koji!!"}
+{"id": 21758, "en": "Prof. Yumi: ¡¡Koji!!", "en_ref": "Prof. Yumi: Koji!!"}
 {"id": 21759, "en_ref": "Koji: So this is the 'Emperor'...\nthe 'Demon God Emperor'... no, the 'Mazinkaiser'!!"}
 {"id": 21760, "en_ref": "Koji: Wh-Whoa... Its output is twenty times\nMazinger Z's... no, even more!!"}
 {"id": 21761, "en_ref": "Prof. Yumi: O-Ohh...!"}
@@ -26424,7 +26424,7 @@
 {"id": 26423, "en": "Rei: ...!", "en_ref": "Rei: ...!"}
 {"id": 26424, "en_ref": "Rei: ...Is this... tears? Is it... me who's crying?"}
 {"id": 26425, "en_ref": "Misato: Reiii!!"}
-{"id": 26426, "en_ref": "Shinji: Ayanami!!"}
+{"id": 26426, "en": "Shinji: ¡¡Ayanami!!", "en_ref": "Shinji: Ayanami!!"}
 {"id": 26427, "en_ref": "Euzeth: ...Don't be so hasty. I'll deal with you after this..."}
 {"id": 26428, "en": "Rei: !", "en_ref": "Rei: !"}
 {"id": 26429, "en_ref": "Maya: Unit-00's AT Field has inverted! It's being eroded\nall at once!!"}
@@ -26910,7 +26910,7 @@
 {"id": 26909, "en_ref": "Koji: All right, that's the spirit! But don't push yourself!"}
 {"id": 26910, "en_ref": "Shinji: ...You can't beat them without pushing yourself,\nright?"}
 {"id": 26911, "en_ref": "Koji: You punk... Talking big now, huh. All right... let's go,\nShinji!!"}
-{"id": 26912, "en_ref": "Shinji: Yes!"}
+{"id": 26912, "en": "Shinji: ¡Sí!", "en_ref": "Shinji: Yes!"}
 {"id": 26913, "en_ref": "Max: Here I go!"}
 {"id": 26914, "en_ref": "Milia: What... This one!?"}
 {"id": 26915, "en_ref": "Milia: To drive me into a corner like this...!"}
