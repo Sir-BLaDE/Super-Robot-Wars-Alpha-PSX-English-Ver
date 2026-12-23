@@ -24062,7 +24062,7 @@
 {"script": 158, "inst": 230, "en_ref": "Ciela: Do you know where the Neo Technetium Base on the Moon\nis?"}
 {"script": 158, "inst": 231, "en_ref": "Kawasse: The League Militaire is sending out a guidance beacon,\nso there's no problem."}
 {"script": 158, "inst": 232, "en_ref": "Ciela: Then prepare for landing."}
-{"script": 158, "inst": 233, "en_ref": "Kawasse: Yes, Your Majesty."}
+{"script": 158, "inst": 233, "en": "Kawasse: Sí, majestad.", "en_ref": "Kawasse: Yes, Your Majesty."}
 {"script": 158, "inst": 235, "en_ref": "Elle: Hey, hey, Lady Ciela! Do we get time off when we arrive?"}
 {"script": 158, "inst": 237, "en_ref": "Ciela: Let's see... Perhaps half the crew can rest in shifts."}
 {"script": 158, "inst": 239, "en_ref": "Kawasse: Lady Ciela, please take this opportunity to rest\nyourself."}
