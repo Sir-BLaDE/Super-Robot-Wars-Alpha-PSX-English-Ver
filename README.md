@@ -1,3 +1,15 @@
+# Super Robot Taisen Alpha: traducción al castellano (en curso)
+
+Traducción al español de España de *Super Robot Taisen Alpha* (PlayStation, 2000). Está en curso: todavía no hay parche publicado y lo que falta sigue en inglés.
+
+- **Based on the English translation by Nrlemo:** <https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver>. Las herramientas y el texto inglés de partida son suyos.
+- **Apoya al autor original:** <https://buymeacoffee.com/srwa_en>
+- Este repositorio no contiene el juego. Hace falta una copia propia del disco japonés.
+
+El README original del proyecto inglés sigue a continuación.
+
+---
+
 
 # Super Robot Taisen Alpha — English Translation
 

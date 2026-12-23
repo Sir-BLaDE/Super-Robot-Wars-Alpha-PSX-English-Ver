@@ -129,7 +129,7 @@ def build(kind):
         # checks
         lim={0:47,48:19 if kind=='dc' else 31,68:63,132:19,80:31,112:63}  # campos reales: option_dict.LAYOUT
         for x,s in zip(e['fields'],en):
-            if any(ord(c)>126 for c in s.replace('\n','')): issues.append(f'{kind} #{i} nonascii {s!r}')
+            if any(ord(c)>126 and c not in 'áéíóúñü¿¡ÁÉÍÓÚÑÜ' for c in s.replace('\n','')): issues.append(f'{kind} #{i} nonascii {s!r}')
             L=lim.get(x['off'])
             if L and x['off']<body0 and len(s)>L: issues.append(f'{kind} #{i} long@{x["off"]} {len(s)} {s!r}')
         if flags: issues.append(f'{kind} #{i} {flags} rows {len(rows)}/{len(body)}')

@@ -114,7 +114,7 @@ class Validacion(unittest.TestCase):
         self.assertEqual(marker_positions(bytes([0x88, 0xDF])), [])  # 0xDF como 2º byte de un kanji
 
     def test_encoding(self):
-        self.assertEqual(kinds(check_text('café', '', FORMATS['snmsg'])), [('encoding', 'error')])
+        self.assertEqual(kinds(check_text('cafè', '', FORMATS['snmsg'])), [('encoding', 'error')])
 
     def test_dc_tope_por_campo(self):
         f = FORMATS['dc']

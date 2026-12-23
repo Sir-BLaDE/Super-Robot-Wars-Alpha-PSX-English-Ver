@@ -31,7 +31,7 @@ def parse_glyphs(path: Path) -> dict[int, tuple[list[str], int | None]]:
             if cur is not None and adv == 'keep':
                 glyphs[cur] = ([], 'keep')
             elif cur is not None:
-                assert len(rows) == GLYPH_ROWS, f'glifo {cur!r}: {len(rows)} filas'
+                assert len(rows) in (GLYPH_ROWS, GLYPH_ROWS + 2), f'glifo {cur!r}: {len(rows)} filas'
                 assert len({len(r) for r in rows}) == 1, f'glifo {cur!r}: filas de distinto ancho'
                 glyphs[cur] = (rows, adv)
             parts = line[3:].split()
@@ -84,13 +84,14 @@ def build(tim_in: Path | bytes, glyphs: dict, tim_out: Path | None, table_out: P
             continue
         rows, adv = glyphs[ch]
         w = len(rows[0])
+        top = ROW_OFFSET - (len(rows) - GLYPH_ROWS)      # 13 rows: two more above, for capital accents
         assert w <= 7, f'{chr(ch)!r}: ancho {w} > 7 (no entra la sombra)'
         ink = {(x, y) for y, row in enumerate(rows) for x, p in enumerate(row) if p == '#'}
         for x, y in ink:                           # sombra primero, tinta encima
-            if (x + 1, y + 1) not in ink and y + 1 + ROW_OFFSET < 16:
-                tim.set(x0 + x + 1, y0 + y + 1 + ROW_OFFSET, SHADOW)
+            if (x + 1, y + 1) not in ink and y + 1 + top < 16:
+                tim.set(x0 + x + 1, y0 + y + 1 + top, SHADOW)
         for x, y in ink:
-            tim.set(x0 + x, y0 + y + ROW_OFFSET, INK)
+            tim.set(x0 + x, y0 + y + top, INK)
         table[ch] = adv if adv is not None else w + 1
     if tim_out:
         tim_out.parent.mkdir(parents=True, exist_ok=True)
