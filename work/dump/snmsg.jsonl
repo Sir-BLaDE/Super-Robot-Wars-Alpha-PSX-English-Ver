@@ -9482,7 +9482,7 @@
 {"id": 9481, "en_ref": "Kamille: Sorry I'm late!"}
 {"id": 9482, "en_ref": "Monsha: Where the hell have you been all this time!?"}
 {"id": 9483, "en_ref": "Burning: We'll talk later. Kamille, enemy reinforcements\nmay be coming. Stay alert!"}
-{"id": 9484, "en_ref": "Kamille: Understood!"}
+{"id": 9484, "en": "Kamille: ¡Entendido!", "en_ref": "Kamille: Understood!"}
 {"id": 9485, "en_ref": "Gomez: Everyone, five minutes until we leave port!"}
 {"id": 9486, "en_ref": "Buran: So it's finally here... the Psyco Gundam."}
 {"id": 9487, "en_ref": "Marbet: Wh-What is that...!?"}
@@ -9552,7 +9552,7 @@
 {"id": 9551, "en_ref": "Kamille: Four, why are you riding something like that!?\nAre you with the Titans!?"}
 {"id": 9552, "en": "Four: .........", "en_ref": "Four: ........."}
 {"id": 9553, "en_ref": "Four: Yes. I'm riding this Psyco Gundam to defeat you."}
-{"id": 9554, "en_ref": "Kamille: What!?"}
+{"id": 9554, "en": "Kamille: ¿¡Qué!?", "en_ref": "Kamille: What!?"}
 {"id": 9555, "en_ref": "Four: They said if I defeat you and the League Militaire,\nthe Murasame Lab will give me back my memories..."}
 {"id": 9556, "en_ref": "Kamille: Memories? Just what are you..."}
 {"id": 9557, "en_ref": "Four: My name... I'm Four because I'm the fourth at the\nfacility now. Number Four..."}
@@ -9666,7 +9666,7 @@
 {"id": 9665, "en_ref": "Gomez: Everyone, five minutes until we leave port!"}
 {"id": 9666, "en_ref": "Kamille: Sorry I'm late!"}
 {"id": 9667, "en_ref": "Burning: Kamille, $n. Enemy reinforcements may\nbe coming. Stay alert!"}
-{"id": 9668, "en_ref": "Kamille: Understood!"}
+{"id": 9668, "en": "Kamille: ¡Entendido!", "en_ref": "Kamille: Understood!"}
 {"id": 9669, "en_ref": "Gomez: Everyone, four minutes until we leave port!"}
 {"id": 9670, "en_ref": "Buran: So it's finally here... the Psyco Gundam."}
 {"id": 9671, "en_ref": "Marbet: Wh-What is that...!?"}
@@ -9736,7 +9736,7 @@
 {"id": 9735, "en_ref": "Kamille: Four, why are you riding something like that!?\nAre you with the Titans!?"}
 {"id": 9736, "en": "Four: .........", "en_ref": "Four: ........."}
 {"id": 9737, "en_ref": "Four: Yes. I'm riding this Psyco Gundam to defeat you."}
-{"id": 9738, "en_ref": "Kamille: What!?"}
+{"id": 9738, "en": "Kamille: ¿¡Qué!?", "en_ref": "Kamille: What!?"}
 {"id": 9739, "en_ref": "Four: They said if I defeat you and the League Militaire,\nthe Murasame Lab will give me back my memories..."}
 {"id": 9740, "en_ref": "Kamille: Memories? Just what are you..."}
 {"id": 9741, "en_ref": "Four: My name... I'm Four because I'm the fourth at the\nfacility now. Number Four..."}
@@ -10076,7 +10076,7 @@
 {"id": 10075, "en_ref": "Gomez: Kamille!"}
 {"id": 10076, "en_ref": "Kamille: Captain, if it's about the Zeta's launch\npermission, ask Captain Burning..."}
 {"id": 10077, "en_ref": "Gomez: That's not it! There are enemy signals. Be\ncareful!"}
-{"id": 10078, "en_ref": "Kamille: What!?"}
+{"id": 10078, "en": "Kamille: ¿¡Qué!?", "en_ref": "Kamille: What!?"}
 {"id": 10079, "en_ref": "Mashymre: That's... AEUG... no, a League Militaire unit...?"}
 {"id": 10080, "en_ref": "Chara: Isn't it a mixed unit of both? ...You gonna fight,\nMashymre?"}
 {"id": 10081, "en_ref": "Mashymre: Of course! To eliminate every enemy who\nopposes us of Neo Zeon..."}
@@ -10302,7 +10302,7 @@
 {"id": 10301, "en_ref": "Gato: But one who fights on grudges alone cannot defeat\nme!"}
 {"id": 10302, "en_ref": "Gato: For I stand on righteousness!"}
 {"id": 10303, "en_ref": "Gato: A man who fights as a mere cog could never\nunderstand the crisis facing the Earth Sphere!!"}
-{"id": 10304, "en_ref": "Kou: Damn...!"}
+{"id": 10304, "en": "Kou: ¡Maldita sea...!", "en_ref": "Kou: Damn...!"}
 {"id": 10305, "en_ref": "Glemy: The Federation fleet is wiped out. The power of\nnukes is impressive indeed."}
 {"id": 10306, "en_ref": "Glemy: Major Gato. I've come to escort you."}
 {"id": 10307, "en_ref": "Gato: Glemy Toto. I'm withdrawing from the combat zone\nas is."}
@@ -10676,7 +10676,7 @@
 {"id": 10675, "en_ref": "Maya: Pattern Blue. No doubt about it, it's an Angel."}
 {"id": 10676, "en_ref": "Bright: Why is there an Angel in a place like this!?"}
 {"id": 10677, "en_ref": "Misato: (Could it be... after Evangelion Unit-02...?)"}
-{"id": 10678, "en_ref": "Asuka: Heh... a chance! Let's go, Third Child!"}
+{"id": 10678, "en": "Asuka: Je... ¡Mi oportunidad! ¡Vamos, Tercer Niño!", "en_ref": "Asuka: Heh... a chance! Let's go, Third Child!"}
 {"id": 10679, "en_ref": "Shinji: Huh? Wh-Where are we going!?"}
 {"id": 10680, "en_ref": "Asuka: Are you stupid? We're going to take out the\nAngel with Unit 02!"}
 {"id": 10681, "en_ref": "Bright: Major Katsuragi, can the Evangelion launch!?"}
@@ -12480,7 +12480,7 @@
 {"id": 12479, "en_ref": "Levi: Ryusei Date... A dangerous being who neutralizes\nmy mental barrier. I'll dispose of you here..."}
 {"id": 12480, "en_ref": "Ryusei: (So this time I'm the target!?)"}
 {"id": 12481, "en_ref": "Ryusei: Everyone, leave that one to me!"}
-{"id": 12482, "en_ref": "Kamille: What!?"}
+{"id": 12482, "en": "Kamille: ¿¡Qué!?", "en_ref": "Kamille: What!?"}
 {"id": 12483, "en_ref": "Ryusei: It's after me. I'll draw it away somehow, so\neveryone take care of rescuing the captain and the\nothers!!"}
 {"id": 12484, "en_ref": "Uso: B-But then you'll be in danger, Ryusei!!"}
 {"id": 12485, "en_ref": "Ryusei: Don't worry! I don't die that easy! But in\nexchange, don't lay a finger on that thing!"}
@@ -16429,7 +16429,7 @@
 {"id": 16428, "en_ref": "1. Kou reaches the colony."}
 {"id": 16429, "en_ref": "1. Kou fails to reach the colony by turn 8.\n2. Kou is shot down.\n3. The mothership is destroyed."}
 {"id": 16430, "en_ref": "Burning: Ensign Uraki, you have the procedure\nmemorized? Approach the colony in the Dendrobium or\nthe Stamen."}
-{"id": 16431, "en_ref": "Kou: Yes."}
+{"id": 16431, "en": "Kou: Sí.", "en_ref": "Kou: Yes."}
 {"id": 16432, "en_ref": "Burning: This is the entry point."}
 {"id": 16433, "en_ref": "Burning: Once inside, fire the orbit-correction verniers.\nSteer the colony off its course toward Earth."}
 {"id": 16434, "en_ref": "Kou: Roger!"}
@@ -16644,7 +16644,7 @@
 {"id": 16643, "en_ref": "Quatre: Wufei, you're here too...!"}
 {"id": 16644, "en_ref": "Wufei: ...Whatever the reason or the cause, there is no\njustice in a colony drop. That's all."}
 {"id": 16645, "en_ref": "Burning: Ensign Uraki, you have the procedure\nmemorized? Approach the colony in the Dendrobium or\nthe Stamen."}
-{"id": 16646, "en_ref": "Kou: Yes."}
+{"id": 16646, "en": "Kou: Sí.", "en_ref": "Kou: Yes."}
 {"id": 16647, "en_ref": "Burning: This is the entry point."}
 {"id": 16648, "en_ref": "Burning: Once inside, fire the orbit-correction verniers.\nSteer the colony off its course toward Earth."}
 {"id": 16649, "en_ref": "Kou: Roger!"}
@@ -20067,7 +20067,7 @@
 {"id": 20066, "en_ref": "Uso: !? What is this...!?"}
 {"id": 20067, "en_ref": "Judau: This is...!?"}
 {"id": 20068, "en_ref": "Amuro: Judau, Uso, did you feel it too!?"}
-{"id": 20069, "en_ref": "Uso: Yeah..."}
+{"id": 20069, "en": "Uso: Sí...", "en_ref": "Uso: Yeah..."}
 {"id": 20070, "en_ref": "Kamille: Pressure from above... And I remember this\nfeeling...!"}
 {"id": 20071, "en": "Uso: !", "en_ref": "Uso: !"}
 {"id": 20072, "en_ref": "$n: Wh-What...!?"}
@@ -27025,7 +27025,7 @@
 {"id": 27024, "en_ref": "$n: 10 minutes!?"}
 {"id": 27025, "en_ref": "Focker: That's right. In 10 minutes, the all-out attack\nwith Minmay's song begins!"}
 {"id": 27026, "en_ref": "Focker: Until then, we hold the final defense line\nourselves!"}
-{"id": 27027, "en_ref": "Kamille: Understood!"}
+{"id": 27027, "en": "Kamille: ¡Entendido!", "en_ref": "Kamille: Understood!"}
 {"id": 27028, "en_ref": "Sho: That many enemies... and they keep sending\nreinforcements one after another... We have to stop\nthem for 10 minutes...!"}
 {"id": 27029, "en_ref": "$n: So if even one enemy reaches our side, it's\nover!"}
 {"id": 27030, "en_ref": "$n: So if even one enemy reaches our side, it's\nover."}
@@ -27949,7 +27949,7 @@
 {"id": 27948, "en_ref": "Kamille: Scirocco! You always look down on people like\nthat!!"}
 {"id": 27949, "en_ref": "Scirocco: Fighting with raw emotion laid bare... At this\nrate, asking for dignity in people is hopeless."}
 {"id": 27950, "en_ref": "Scirocco: As expected, people must be guided better.\nThey need an absolute leader."}
-{"id": 27951, "en_ref": "Kamille: What!?"}
+{"id": 27951, "en": "Kamille: ¿¡Qué!?", "en_ref": "Kamille: What!?"}
 {"id": 27952, "en_ref": "Scirocco: ...Do you know why I side with Laodicea's fleet?"}
 {"id": 27953, "en_ref": "Kamille: Because it was the most convenient way to let\nonly superior humans survive!"}
 {"id": 27954, "en_ref": "Scirocco: Exactly... Besides, a giant enemy is best\nbrought down from within."}
@@ -29388,7 +29388,7 @@
 {"id": 29387, "en_ref": "Kamille: Scirocco! You always look down on people like\nthat!!"}
 {"id": 29388, "en_ref": "Scirocco: Fighting with raw emotion laid bare... At this\nrate, asking for dignity in people is hopeless."}
 {"id": 29389, "en_ref": "Scirocco: As expected, people must be guided better.\nThey need an absolute leader."}
-{"id": 29390, "en_ref": "Kamille: What!?"}
+{"id": 29390, "en": "Kamille: ¿¡Qué!?", "en_ref": "Kamille: What!?"}
 {"id": 29391, "en_ref": "Scirocco: ...Do you know why I side with the Aerogaters?"}
 {"id": 29392, "en_ref": "Kamille: Because it was the most convenient way to let\nonly superior humans survive!"}
 {"id": 29393, "en_ref": "Scirocco: Exactly... Besides, a giant enemy is best\nbrought down from within."}
