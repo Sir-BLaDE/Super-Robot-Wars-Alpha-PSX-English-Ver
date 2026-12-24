@@ -23,6 +23,10 @@ HALF_ONLY = re.compile(r'[ｦ-ﾟ!-~]+')   # nombres solo en kana de ancho medio
 FIELD_RX = re.compile(rb'(?:[\x81-\x9f\xe0-\xef][\x40-\x7e\x80-\xfc]|[\xa1-\xdf]|[\x21-\x7e])+\0*')
 
 
+# nombres que fields() no reconoce
+SUELTOS = {'ﾐﾗ-': 'Espejo', '基地内 壁': 'Pared de base', '基地内 床': 'Suelo de base', '基地内 柱': 'Pilar de base', 'ﾌﾞﾘﾀｲ艦内 壁': 'Pared Britai', 'ﾌﾞﾘﾀｲ艦内 床': 'Suelo Britai', 'ｱ･ﾊﾞｵｱ･ｸ-': 'A Baoa Qu', 'ﾏｸﾛｽ艦内 柱': 'Pilar Macross'}
+
+
 def encode_en(s):
     """Inglés → bytes del juego (espacio = 0xA0, ver notes/fuente_en.md), relleno NUL hasta 16."""
     b = s.encode('cp932').replace(b' ', b'\xa0')
@@ -66,6 +70,16 @@ def build(data, rows):
             assert out[r['off']:r['off'] + FIELD].rstrip(b'\0').decode('cp932') == r['jp'], f'{r["file"]}:{r["off"]:#x} no coincide'
             out[r['off']:r['off'] + FIELD] = encode_en(en)
             n += 1
+    if n:                                           # sin traducción no se toca nada (selftest)
+        for jp, en in SUELTOS.items():
+            k = jp.encode('cp932')
+            k += b'\0' * (FIELD - len(k))
+            p = out.find(k)
+            while p >= 0:
+                if p % 4 == 0:
+                    out[p:p + FIELD] = encode_en(en)
+                    n += 1
+                p = out.find(k, p + 1)
     return bytes(out), n
 
 
