@@ -516,14 +516,14 @@
 {"script": 5, "inst": 67, "en": "$n: (...)", "en_ref": "$n: (...)"}
 {"script": 5, "inst": 68, "en": "$n: (...)", "en_ref": "$n: (...)"}
 {"script": 5, "inst": 69, "en": "$n: (...)", "en_ref": "$n: (...)"}
-{"script": 5, "inst": 73, "en": "$n: ¡¡!! Me entra información en la cabeza... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation is flowing into my head...\nAre these... enemies!?"}
-{"script": 5, "inst": 74, "en": "$n: ¡¡!! Fluye información hacia mi mente... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation is flowing into my mind...\nAre these... enemies!?"}
-{"script": 5, "inst": 75, "en": "$n: ¡¡!! Me entra información en la cabeza... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation is flowing into my head...\nAre these... enemies!?"}
-{"script": 5, "inst": 76, "en": "$n: ¡¡!! Se me mete información en la cabeza... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation's flowing into my head...\nAre these... enemies!?"}
-{"script": 5, "inst": 77, "en": "$n: ¡¡!! Me entra información en la cabeza... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation is flowing into my head...\nAre these... enemies!?"}
-{"script": 5, "inst": 78, "en": "$n: ¡¡!! Fluye información hacia mi mente... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation is flowing into my mind...\nAre these... enemies!?"}
-{"script": 5, "inst": 79, "en": "$n: ¡¡!! Me entra información en la cabeza... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation is flowing into my head...\nAre these... enemies!?"}
-{"script": 5, "inst": 80, "en": "$n: ¡¡!! Se me mete información en la cabeza... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation's flowing into my head...\nAre these... enemies!?"}
+{"script": 5, "inst": 73, "en": "$n: ¡¡Ah!! Me entra información en la cabeza... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation is flowing into my head...\nAre these... enemies!?"}
+{"script": 5, "inst": 74, "en": "$n: ¡¡Ah!! Fluye información hacia mi mente... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation is flowing into my mind...\nAre these... enemies!?"}
+{"script": 5, "inst": 75, "en": "$n: ¡¡Ah!! Me entra información en la cabeza... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation is flowing into my head...\nAre these... enemies!?"}
+{"script": 5, "inst": 76, "en": "$n: ¡¡Ah!! Se me mete información en la cabeza... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation's flowing into my head...\nAre these... enemies!?"}
+{"script": 5, "inst": 77, "en": "$n: ¡¡Ah!! Me entra información en la cabeza... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation is flowing into my head...\nAre these... enemies!?"}
+{"script": 5, "inst": 78, "en": "$n: ¡¡Ah!! Fluye información hacia mi mente... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation is flowing into my mind...\nAre these... enemies!?"}
+{"script": 5, "inst": 79, "en": "$n: ¡¡Ah!! Me entra información en la cabeza... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation is flowing into my head...\nAre these... enemies!?"}
+{"script": 5, "inst": 80, "en": "$n: ¡¡Ah!! Se me mete información en la cabeza... ¿¡Son...\nenemigos!?", "en_ref": "$n: !!\nInformation's flowing into my head...\nAre these... enemies!?"}
 {"script": 5, "inst": 82, "en": "Koji: ¿¡Enemigos!? ¡Si en el radar no sale nada!", "en_ref": "Koji: Enemies!?\nThere's nothing on the radar!"}
 {"script": 5, "inst": 84, "en": "$n: El Grungust... me lo ha dicho.", "en_ref": "$n: The Grungust...\nIt told me."}
 {"script": 5, "inst": 85, "en": "$n: El Grungust... me lo ha dicho.", "en_ref": "$n: The Grungust...\nIt told me."}
@@ -1508,10 +1508,10 @@
 {"script": 13, "inst": 277, "en": "$l: (...)", "en_ref": "$l: (...)"}
 {"script": 13, "inst": 278, "en": "$l: (...)", "en_ref": "$l: (...)"}
 {"script": 13, "inst": 279, "en": "$l: (...)", "en_ref": "$l: (...)"}
-{"script": 13, "inst": 281, "en": "$l: ¿? ...Qué extraño. ¿Hay partículas Minovsky\ndispersas a densidad de combate...?", "en_ref": "$l: \"? ...That's strange.\nMinovsky particles are being scattered at combat density...?\""}
-{"script": 13, "inst": 282, "en": "$l: ¿? ...Qué raro. ¿Están esparciendo partículas\nMinovsky a densidad de combate...?", "en_ref": "$l: \"? ...That's weird.\nAre Minovsky particles being scattered at combat density...?\""}
-{"script": 13, "inst": 283, "en": "$l: ¿? ...Qué extraño. ¿Hay partículas Minovsky\ndispersas a densidad de combate...?", "en_ref": "$l: \"? ...That's strange.\nMinovsky particles are being scattered at combat density...?\""}
-{"script": 13, "inst": 284, "en": "$l: ¿? ...Es extraño. ¿Partículas Minovsky dispersas a\ndensidad de combate...?", "en_ref": "$l: \"? ...How strange.\nMinovsky particles are being scattered at combat density...?\""}
+{"script": 13, "inst": 281, "en": "$l: ¿Eh? ...Qué extraño. ¿Hay partículas Minovsky\ndispersas a densidad de combate...?", "en_ref": "$l: \"? ...That's strange.\nMinovsky particles are being scattered at combat density...?\""}
+{"script": 13, "inst": 282, "en": "$l: ¿Eh? ...Qué raro. ¿Están esparciendo partículas\nMinovsky a densidad de combate...?", "en_ref": "$l: \"? ...That's weird.\nAre Minovsky particles being scattered at combat density...?\""}
+{"script": 13, "inst": 283, "en": "$l: ¿Eh? ...Qué extraño. ¿Hay partículas Minovsky\ndispersas a densidad de combate...?", "en_ref": "$l: \"? ...That's strange.\nMinovsky particles are being scattered at combat density...?\""}
+{"script": 13, "inst": 284, "en": "$l: ¿Eh? ...Es extraño. ¿Partículas Minovsky dispersas\na densidad de combate...?", "en_ref": "$l: \"? ...How strange.\nMinovsky particles are being scattered at combat density...?\""}
 {"script": 13, "inst": 285, "en": "$l: ...¿Qué? ¿Están esparciendo partículas Minovsky a\ndensidad de combate...?", "en_ref": "$l: \"...What?\nMinovsky particles are being scattered at combat density...?\""}
 {"script": 13, "inst": 286, "en": "$l: ...¿Pero qué? ¿Están soltando partículas Minovsky\na densidad de combate...?", "en_ref": "$l: \"...What the?\nMinovsky particles are bein' scattered at combat density...?\""}
 {"script": 13, "inst": 287, "en": "$l: ...¿Qué? ¿Están esparciendo partículas Minovsky a\ndensidad de combate...?", "en_ref": "$l: \"...What?\nMinovsky particles are being scattered at combat density...?\""}
@@ -17171,7 +17171,7 @@
 {"script": 107, "inst": 62, "en": "$n: Eso tengo entendido... pero ¿qué clase de arma es?", "en_ref": "$n: I'd heard as much... but what kind of weapon is it?"}
 {"script": 107, "inst": 63, "en": "$n: Algo había oído... pero ¿qué arma es?", "en_ref": "$n: I'd heard about that... but what kind of weapon is\nit?"}
 {"script": 107, "inst": 64, "en": "$n: Sí, algo sabía... pero ¿qué clase de arma será?", "en_ref": "$n: Yeah, I heard... but what kind of weapon is it?"}
-{"script": 107, "inst": 65, "en": "Rai: Creo que se llama Torment Blade...", "en_ref": "Rai: Apparently it's called the Torment Blade..."}
+{"script": 107, "inst": 65, "en": "Rai: Creo que se llama Espada Keito Shungoku...", "en_ref": "Rai: Apparently it's called the Torment Blade..."}
 {"script": 107, "inst": 67, "en": "Ryusei: Por cierto, Rai. ¿Has visto a Aya?", "en_ref": "Ryusei: By the way, Rai. Have you seen Aya?"}
 {"script": 107, "inst": 68, "en": "Rai: No... No he visto a la capitana.", "en_ref": "Rai: No... I haven't seen the Captain."}
 {"script": 107, "inst": 69, "en": "Ryusei: Creo que había venido aquí con Banjo...", "en_ref": "Ryusei: She's supposed to have come here with Banjo, I think..."}
@@ -20006,7 +20006,7 @@
 {"script": 127, "inst": 134, "en": "Lune: (.........)", "en_ref": "Lune: (.........)"}
 {"script": 127, "inst": 136, "en": "Masaki: ¿Qué? ¿Qué pasa?", "en_ref": "Masaki: What? What's up?"}
 {"script": 127, "inst": 138, "en": "Lune: ¿P-Puedo... ir contigo?", "en_ref": "Lune: C-Can I... come with you?"}
-{"script": 127, "inst": 139, "en": "Masaki: ¿? Claro, no me importa.", "en_ref": "Masaki: ? Sure, I don't mind."}
+{"script": 127, "inst": 139, "en": "Masaki: ¿Eh? Claro, no me importa.", "en_ref": "Masaki: ? Sure, I don't mind."}
 {"script": 127, "inst": 141, "en": "Lune: ¿¡De verdad!? ¡Pues vamos!", "en_ref": "Lune: Really!? Then let's go!"}
 {"script": 127, "inst": 143, "en": "Masaki: ¿Q-Qué haces? No te me pegues así.", "en_ref": "Masaki: Wh-What the heck? Don't cling to me like that."}
 {"script": 127, "inst": 148, "en": "Shiro: (.........)", "en_ref": "Shiro: (.........)"}
@@ -20050,7 +20050,7 @@
 {"script": 127, "inst": 216, "en": "Lune: (.........)", "en_ref": "Lune: (.........)"}
 {"script": 127, "inst": 218, "en": "Masaki: ¿Qué? ¿Qué pasa?", "en_ref": "Masaki: What? What's up?"}
 {"script": 127, "inst": 219, "en": "Lune: ¿P-Puedo... ir contigo?", "en_ref": "Lune: C-Can I... come with you?"}
-{"script": 127, "inst": 220, "en": "Masaki: ¿? Claro, no me importa.", "en_ref": "Masaki: ? Sure, I don't mind."}
+{"script": 127, "inst": 220, "en": "Masaki: ¿Eh? Claro, no me importa.", "en_ref": "Masaki: ? Sure, I don't mind."}
 {"script": 127, "inst": 222, "en": "Lune: ¿¡De verdad!? ¡Pues vamos!", "en_ref": "Lune: Really!? Then let's go!"}
 {"script": 127, "inst": 224, "en": "Masaki: ¿Q-Qué haces? No te me pegues así.", "en_ref": "Masaki: Wh-What the heck? Don't cling to me like that."}
 {"script": 127, "inst": 228, "en": "Shiro: (.........)", "en_ref": "Shiro: (.........)"}
@@ -22013,7 +22013,7 @@
 {"script": 142, "inst": 115, "en": "Lune: (.........)", "en_ref": "Lune: (.........)"}
 {"script": 142, "inst": 117, "en": "Masaki: ¿Qué? ¿Qué pasa?", "en_ref": "Masaki: What? What's up?"}
 {"script": 142, "inst": 119, "en": "Lune: ¿P-Puedo... ir contigo?", "en_ref": "Lune: C-Can I... come with you?"}
-{"script": 142, "inst": 121, "en": "Masaki: ¿? Claro, no me importa.", "en_ref": "Masaki: ? Sure, I don't mind."}
+{"script": 142, "inst": 121, "en": "Masaki: ¿Eh? Claro, no me importa.", "en_ref": "Masaki: ? Sure, I don't mind."}
 {"script": 142, "inst": 123, "en": "Lune: ¿¡De verdad!? ¡Pues vamos!", "en_ref": "Lune: Really!? Then let's go!"}
 {"script": 142, "inst": 124, "en": "Masaki: ¿Q-Qué haces? No te me pegues así.", "en_ref": "Masaki: Wh-What the heck? Don't cling to me like that."}
 {"script": 142, "inst": 128, "en": "Shiro: (.........)", "en_ref": "Shiro: (.........)"}
@@ -22050,7 +22050,7 @@
 {"script": 142, "inst": 184, "en": "Lune: (.........)", "en_ref": "Lune: (.........)"}
 {"script": 142, "inst": 186, "en": "Masaki: ¿Qué? ¿Qué pasa?", "en_ref": "Masaki: What? What's up?"}
 {"script": 142, "inst": 187, "en": "Lune: ¿P-Puedo... ir contigo?", "en_ref": "Lune: C-Can I... come with you?"}
-{"script": 142, "inst": 189, "en": "Masaki: ¿? Claro, no me importa.", "en_ref": "Masaki: ? Sure, I don't mind."}
+{"script": 142, "inst": 189, "en": "Masaki: ¿Eh? Claro, no me importa.", "en_ref": "Masaki: ? Sure, I don't mind."}
 {"script": 142, "inst": 191, "en": "Lune: ¿¡De verdad!? ¡Pues vamos!", "en_ref": "Lune: Really!? Then let's go!"}
 {"script": 142, "inst": 192, "en": "Masaki: ¿Q-Qué haces? No te me pegues así.", "en_ref": "Masaki: Wh-What the heck? Don't cling to me like that."}
 {"script": 142, "inst": 196, "en": "Hyoma: Anda, se han ido los dos juntos.", "en_ref": "Hyoma: Whoa, the two of 'em left together."}

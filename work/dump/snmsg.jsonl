@@ -75,12 +75,12 @@
 {"id": 74, "en": "$n: ¡Por favor, muévete! ¡¡Si no, los matarán a\ntodos!!", "en_ref": "$n: Please, move!\nIf you don't, everyone will be killed!!"}
 {"id": 75, "en": "$n: ¡Porfa, tienes que moverte! ¡¡Si no te\nmueves ya, los matarán a todos!!", "en_ref": "$n: Please, you gotta move!\nIf you don't move now, everyone's gonna be killed!!"}
 {"id": 76, "en": "$n: ¿¡Q-Qué!? ¿¡La información para pilotarlo... me\nestá entrando en la cabeza!?", "en_ref": "$n: Wh-What!?\nInformation on how to pilot it...\nis flowing into my head!?"}
-{"id": 77, "en": "$n: ¡! ¿¡La información para pilotarlo... está\nfluyendo hacia mi mente!?", "en_ref": "$n: !\nInformation on how to pilot it...\nis flowing into my mind!?"}
-{"id": 78, "en": "$n: ¡¡!! ¡La información para pilotarlo... me está\nentrando en la cabeza...!", "en_ref": "$n: !!\nInformation on how to pilot it...\nis flowing into my head...!"}
-{"id": 79, "en": "$n: ¡¡!! ¡Cómo se pilota... se me está metiendo en\nla cabeza...!", "en_ref": "$n: !!\nInformation on how to pilot it...\nis flowin' into my head...!"}
+{"id": 77, "en": "$n: ¡Ah! ¿¡La información para pilotarlo... está\nfluyendo hacia mi mente!?", "en_ref": "$n: !\nInformation on how to pilot it...\nis flowing into my mind!?"}
+{"id": 78, "en": "$n: ¡¡Ah!! ¡La información para pilotarlo... me está\nentrando en la cabeza...!", "en_ref": "$n: !!\nInformation on how to pilot it...\nis flowing into my head...!"}
+{"id": 79, "en": "$n: ¡¡Ah!! ¡Cómo se pilota... se me está metiendo\nen la cabeza...!", "en_ref": "$n: !!\nInformation on how to pilot it...\nis flowin' into my head...!"}
 {"id": 80, "en": "$n: ¿¡Q-Qué!? ¿¡La información para pilotarlo... me\nestá entrando en la cabeza!?", "en_ref": "$n: Wh-What!?\nInformation on how to pilot it...\nis flowing into my head!?"}
-{"id": 81, "en": "$n: ¡! ¿¡La información para pilotarlo... está\nfluyendo hacia mi mente!?", "en_ref": "$n: !\nInformation on how to pilot it...\nis flowing into my mind!?"}
-{"id": 82, "en": "$n: ¡¡!! ¿¡La información para pilotarlo... me está\nllegando a la cabeza...!?", "en_ref": "$n: !!\nInformation on how to pilot it...\nis flowing into my head...!?"}
+{"id": 81, "en": "$n: ¡Ah! ¿¡La información para pilotarlo... está\nfluyendo hacia mi mente!?", "en_ref": "$n: !\nInformation on how to pilot it...\nis flowing into my mind!?"}
+{"id": 82, "en": "$n: ¡¡Ah!! ¿¡La información para pilotarlo... me\nestá llegando a la cabeza...!?", "en_ref": "$n: !!\nInformation on how to pilot it...\nis flowing into my head...!?"}
 {"id": 83, "en": "$n: ¿¡Q-Qué!? ¿¡Se me está metiendo en la\ncabeza... cómo se pilota...!?", "en_ref": "$n: Wh-What!?\nInformation on how to pilot it...\nis flowing into my head...!?"}
 {"id": 84, "en": "$n: ¿¡Este robot... me está enseñando a\npilotarlo!?", "en_ref": "$n: Is this robot...\nteaching me how to pilot it!?"}
 {"id": 85, "en": "$n: ¿¡Esta máquina... me está enseñando a\npilotarla!?", "en_ref": "$n: Is this machine...\nteaching me how to pilot it!?"}
@@ -437,14 +437,14 @@
 {"id": 436, "en": "$n: ¿Koji está... decidido a morir?", "en_ref": "$n: Koji is... prepared to die?"}
 {"id": 437, "en": "$n: ¿¡K-Koji está... dispuesto a morir!?", "en_ref": "$n: K-Koji's... ready to die!?"}
 {"id": 438, "en": "$n: ¿¡K-Koji está... dispuesto a morir!?", "en_ref": "$n: K-Koji's... ready to die!?"}
-{"id": 439, "en": "$n: ¡¡!! ¿¡C-Cómo... sé yo eso!?", "en_ref": "$n: !! H-How do I... know that!?"}
-{"id": 440, "en": "$n: ¡¡!! ¿¡Por qué sé eso!?", "en_ref": "$n: !! Why do I know that!?"}
-{"id": 441, "en": "$n: ¡¡!! ¿¡C-Cómo es que... sé algo así!?", "en_ref": "$n: !! H-How do I... know something like that!?"}
-{"id": 442, "en": "$n: ¡¡!! ¿¡C-Cómo narices... sé yo eso!?", "en_ref": "$n: !! H-How the heck do I... know that!?"}
-{"id": 443, "en": "$n: ¡¡!! ¿¡P-Por qué... sé eso!?", "en_ref": "$n: !! W-Why do I... know that!?"}
-{"id": 444, "en": "$n: ¡¡!! ¿Por qué sé eso?", "en_ref": "$n: !! Why do I know that?"}
-{"id": 445, "en": "$n: ¡¡!! ¿¡C-Cómo... sé yo eso!?", "en_ref": "$n: !! H-How do I... know that!?"}
-{"id": 446, "en": "$n: ¡¡!! E-Espera... ¿¡C-Cómo sé yo eso!?", "en_ref": "$n: !! W-Wait... H-How do I know that!?"}
+{"id": 439, "en": "$n: ¡¡Ah!! ¿¡C-Cómo... sé yo eso!?", "en_ref": "$n: !! H-How do I... know that!?"}
+{"id": 440, "en": "$n: ¡¡Ah!! ¿¡Por qué sé eso!?", "en_ref": "$n: !! Why do I know that!?"}
+{"id": 441, "en": "$n: ¡¡Ah!! ¿¡C-Cómo es que... sé algo así!?", "en_ref": "$n: !! H-How do I... know something like that!?"}
+{"id": 442, "en": "$n: ¡¡Ah!! ¿¡C-Cómo narices... sé yo eso!?", "en_ref": "$n: !! H-How the heck do I... know that!?"}
+{"id": 443, "en": "$n: ¡¡Ah!! ¿¡P-Por qué... sé eso!?", "en_ref": "$n: !! W-Why do I... know that!?"}
+{"id": 444, "en": "$n: ¡¡Ah!! ¿Por qué sé eso?", "en_ref": "$n: !! Why do I know that?"}
+{"id": 445, "en": "$n: ¡¡Ah!! ¿¡C-Cómo... sé yo eso!?", "en_ref": "$n: !! H-How do I... know that!?"}
+{"id": 446, "en": "$n: ¡¡Ah!! E-Espera... ¿¡C-Cómo sé yo eso!?", "en_ref": "$n: !! W-Wait... H-How do I know that!?"}
 {"id": 447, "en": "$n: P-Pero eso ahora da igual... ¡Si no hago algo,\nKabuto...! No queda otra que subir a ese robot...", "en_ref": "$n: B-But more importantly...\nI have to do something, or Kabuto will...!\nI'll just have to get in that robot..."}
 {"id": 448, "en": "$n: Eso ahora no importa... ¡Si no hago algo,\nKabuto...! Parece que tendré que pilotar ese robot...", "en_ref": "$n: More importantly...\nI must do something, or Kabuto will...!\nIt seems I must pilot that robot..."}
 {"id": 449, "en": "$n: P-Pero eso ahora da igual... ¡Si no hago algo,\nKoji...! N-No me queda otra que subir a ese robot...", "en_ref": "$n: B-But more importantly...\nI have to do something, or Koji will...!\nI-I'll just have to get in that robot..."}
@@ -472,12 +472,12 @@
 {"id": 471, "en": "$n: ¡Por favor, muévete! ¡¡Si no te mueves,\nmorirán todos!!", "en_ref": "$n: Please, move!\nIf you don't, everyone will get killed!!"}
 {"id": 472, "en": "$n: ¡Porfa, muévete! ¡¡Si no te mueves ya, van a\nmorir todos!!", "en_ref": "$n: Please, move!\nIf you don't move now, everyone's gonna get killed!!"}
 {"id": 473, "en": "$n: ¿¡Q-Qué!? ¿¡Las instrucciones de pilotaje...\nme están entrando en la cabeza!?", "en_ref": "$n: Wh-What!?\nThe piloting instructions...\nare flowing into my head!?"}
-{"id": 474, "en": "$n: ¡! Esto es... ¿¡Las instrucciones de pilotaje\nfluyen hacia mi mente!?", "en_ref": "$n: !\nThis is... The piloting instructions\nare flowing into my head!?"}
-{"id": 475, "en": "$n: ¡¡!! Esto es... ¡Las instrucciones de pilotaje\nme están entrando en la cabeza...!", "en_ref": "$n: !!\nThis is... The piloting instructions\nare flowing into my head...!"}
-{"id": 476, "en": "$n: ¡¡!! Hala... ¡Las instrucciones de pilotaje se me\nestán metiendo en la cabeza...!", "en_ref": "$n: !!\nWhoa... The piloting instructions\nare flowing into my head...!"}
+{"id": 474, "en": "$n: ¡Ah! Esto es... ¿¡Las instrucciones de pilotaje\nfluyen hacia mi mente!?", "en_ref": "$n: !\nThis is... The piloting instructions\nare flowing into my head!?"}
+{"id": 475, "en": "$n: ¡¡Ah!! Esto es... ¡Las instrucciones de pilotaje\nme están entrando en la cabeza...!", "en_ref": "$n: !!\nThis is... The piloting instructions\nare flowing into my head...!"}
+{"id": 476, "en": "$n: ¡¡Ah!! Hala... ¡Las instrucciones de pilotaje se\nme están metiendo en la cabeza...!", "en_ref": "$n: !!\nWhoa... The piloting instructions\nare flowing into my head...!"}
 {"id": 477, "en": "$n: ¿¡Q-Qué!? ¿¡Las instrucciones de pilotaje...\nme están entrando en la cabeza!?", "en_ref": "$n: Wh-What!?\nThe piloting instructions...\nare flowing into my head!?"}
-{"id": 478, "en": "$n: ¡! ¿Qué es esto...? ¿¡Las instrucciones de\npilotaje me están entrando en la cabeza!?", "en_ref": "$n: !\nWhat is this...? The piloting instructions\nare flowing into my head!?"}
-{"id": 479, "en": "$n: ¡¡!! ¿¡Las instrucciones de pilotaje... me están\nllegando a la cabeza...!?", "en_ref": "$n: !!\nThe piloting instructions...\nare flowing into my head...!?"}
+{"id": 478, "en": "$n: ¡Ah! ¿Qué es esto...? ¿¡Las instrucciones de\npilotaje me están entrando en la cabeza!?", "en_ref": "$n: !\nWhat is this...? The piloting instructions\nare flowing into my head!?"}
+{"id": 479, "en": "$n: ¡¡Ah!! ¿¡Las instrucciones de pilotaje... me\nestán llegando a la cabeza...!?", "en_ref": "$n: !!\nThe piloting instructions...\nare flowing into my head...!?"}
 {"id": 480, "en": "$n: ¿¡Q-Qué!? ¿¡Se me están metiendo en la\ncabeza... las instrucciones de pilotaje...!?", "en_ref": "$n: Wh-What!?\nThe piloting instructions are...\nflowing into my head...!?"}
 {"id": 481, "en": "$n: ¿¡Este robot me está enseñando a\npilotarlo!?", "en_ref": "$n: Is this robot teaching me how to pilot it!?"}
 {"id": 482, "en": "$n: ¿¡Este robot me está enseñando a\nmanejarlo!?", "en_ref": "$n: Is this robot teaching me\nhow to operate it!?"}
@@ -894,7 +894,7 @@
 {"id": 893, "en": "$n: Tal como nos informó el Grungust Tipo 2. El\nenemigo está aquí, en efecto.", "en_ref": "$n: Just as the Grungust Type 2 informed us.\nThe enemy is indeed here."}
 {"id": 894, "en": "$n: Es justo lo que nos dijo el Grungust Tipo\n2... ¡El enemigo está aquí de verdad!", "en_ref": "$n: It's just like the Grungust Type 2 told us...\nThe enemy really is here!"}
 {"id": 895, "en": "$n: ¡El Grungust Tipo 2 tenía toda la razón! ¡El\nenemigo está aquí!", "en_ref": "$n: The Grungust Type 2 was totally right!\nThe enemy's really here!"}
-{"id": 896, "en": "Hayato: ¡¡!! ¿¡Ese robot...!?", "en_ref": "Hayato: !!\nThat robot!?"}
+{"id": 896, "en": "Hayato: ¡¡Ah!! ¿¡Ese robot...!?", "en_ref": "Hayato: !!\nThat robot!?"}
 {"id": 897, "en": "Saotome: ¿¡El Grungust Tipo 2!? ¿Qué hace aquí...?", "en_ref": "Saotome: The Grungust Type 2!?\nWhy is it here...?"}
 {"id": 898, "en": "Koji: ¡Hala, es verdad...! ¡Justo lo que decía $n,\nel enemigo está aquí!", "en_ref": "Koji: Whoa, it's true...\nJust like $n said, the enemy's here!"}
 {"id": 899, "en": "Ryoma: ¡Koji!", "en_ref": "Ryoma: Koji!"}
@@ -1011,14 +1011,14 @@
 {"id": 1010, "en": "Ashler: ¡¡Silencio!! ¡Hoy se te acaba esa lengua tan larga!", "en_ref": "Ashura: \"Silence!! That smart mouth of yours\nends today!\""}
 {"id": 1011, "en": "Boss: ¡¡Allá va el gran Boooss!!", "en_ref": "Boss: \"Here I cooome, see!!\""}
 {"id": 1012, "en": "Ashler: ¡Grrr, no tenéis ningún sentido del peligro!", "en_ref": "Ashura: \"Grr, you have zero sense of danger!\""}
-{"id": 1013, "en": "$n: ¡! ¿¡Eres tú!?", "en_ref": "$n: \"! It's you!?\""}
-{"id": 1014, "en": "$n: ¡! Tú...", "en_ref": "$n: \"! You...\""}
-{"id": 1015, "en": "$n: ¡! ¿¡E-Eres tú!?", "en_ref": "$n: \"! I-It's you!?\""}
+{"id": 1013, "en": "$n: ¡Ah! ¿¡Eres tú!?", "en_ref": "$n: \"! It's you!?\""}
+{"id": 1014, "en": "$n: ¡Ah! Tú...", "en_ref": "$n: \"! You...\""}
+{"id": 1015, "en": "$n: ¡Ah! ¿¡E-Eres tú!?", "en_ref": "$n: \"! I-It's you!?\""}
 {"id": 1016, "en": "$n: ¡Ah! ¿¡Tú, desgraciado!?", "en_ref": "$n: \"! You bastard!?\""}
-{"id": 1017, "en": "$n: ¡! ¿¡Tú!?", "en_ref": "$n: \"! You!?\""}
-{"id": 1018, "en": "$n: ¡! ¿Tú eres...?", "en_ref": "$n: \"! You are...?\""}
-{"id": 1019, "en": "$n: ¡! ¿¡Tú eres...!?", "en_ref": "$n: \"! You're...!?\""}
-{"id": 1020, "en": "$n: ¡! ¿¡Oye, tú eres...!?", "en_ref": "$n: \"! Hey, you're...!?\""}
+{"id": 1017, "en": "$n: ¡Ah! ¿¡Tú!?", "en_ref": "$n: \"! You!?\""}
+{"id": 1018, "en": "$n: ¡Ah! ¿Tú eres...?", "en_ref": "$n: \"! You are...?\""}
+{"id": 1019, "en": "$n: ¡Ah! ¿¡Tú eres...!?", "en_ref": "$n: \"! You're...!?\""}
+{"id": 1020, "en": "$n: ¡Ah! ¿¡Oye, tú eres...!?", "en_ref": "$n: \"! Hey, you're...!?\""}
 {"id": 1021, "en": "Ashler: ¡El robot de la otra vez!", "en_ref": "Ashura: \"The robot from before!\""}
 {"id": 1022, "en": "$n: ¡Esta vez los vengaré! ¡¡Prepárate!!", "en_ref": "$n: \"This time, I'm gonna avenge them!!\nPrepare yourself!!\""}
 {"id": 1023, "en": "$n: ¡Me vengaré por ellos! ¡Prepárate!", "en_ref": "$n: \"I will take my revenge for them!\nPrepare yourself!\""}
@@ -1114,14 +1114,14 @@
 {"id": 1113, "en": "Ashler: ¡¡Silencio!! ¡Hoy se te acaba esa lengua tan larga!", "en_ref": "Ashura: Silence!!\nThat smart mouth of yours ends today!"}
 {"id": 1114, "en": "Boss: ¡¡Allá va el gran Boooss!!", "en_ref": "Boss: Here I cooome, see!!"}
 {"id": 1115, "en": "Ashler: ¡Grrr, no tenéis ningún sentido del peligro!", "en_ref": "Ashura: Gah, you have no sense of danger!"}
-{"id": 1116, "en": "$n: ¡! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
-{"id": 1117, "en": "$n: ¡! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
-{"id": 1118, "en": "$n: ¡! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
+{"id": 1116, "en": "$n: ¡Ah! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
+{"id": 1117, "en": "$n: ¡Ah! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
+{"id": 1118, "en": "$n: ¡Ah! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
 {"id": 1119, "en": "$n: ¡Ah! ¿¡Tú, desgraciado!?", "en_ref": "$n: ! You bastard!?"}
-{"id": 1120, "en": "$n: ¡! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
-{"id": 1121, "en": "$n: ¡! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
-{"id": 1122, "en": "$n: ¡! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
-{"id": 1123, "en": "$n: ¡! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
+{"id": 1120, "en": "$n: ¡Ah! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
+{"id": 1121, "en": "$n: ¡Ah! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
+{"id": 1122, "en": "$n: ¡Ah! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
+{"id": 1123, "en": "$n: ¡Ah! ¿¡Tú!?", "en_ref": "$n: ! You!?"}
 {"id": 1124, "en": "Ashler: ¡Ese robot de la otra vez!", "en_ref": "Ashura: That robot from before!"}
 {"id": 1125, "en": "$n: ¡Esta vez los vengaré! ¡¡Prepárate!!", "en_ref": "$n: This time, I'm gonna avenge them!!\nPrepare yourself!!"}
 {"id": 1126, "en": "$n: ¡Los vengaré! ¡Prepárate!", "en_ref": "$n: I will avenge them!\nPrepare yourself!"}
@@ -1329,28 +1329,28 @@
 {"id": 1328, "en": "Koji: ¡Déjate de eso, que tenemos enemigos justo\ndelante!", "en_ref": "Koji: Never mind that, we've got enemies right\nin front of us!"}
 {"id": 1329, "en": "Duo: Vas a morir... ¡Todo el que me pone los ojos encima\nacaba muerto!", "en_ref": "Duo: You're gonna die... Anyone who lays eyes on me\nends up dead!"}
 {"id": 1330, "en": "Duo: Esta máquina... La he visto en los archivos del\nprofesor G... ¿¡Es el Grungust ese que usa EOT!?", "en_ref": "Duo: This machine... I've seen it in Professor G's\ndatabanks... Is this that Grungust thing that uses EOT!?"}
-{"id": 1331, "en": "$n: ¡¡!! Conoces el Grungust... ¿¡Quién eres!?", "en_ref": "$n: !! You know about the Grungust...\nWho are you!?"}
-{"id": 1332, "en": "$n: ¡! Conoces el Grungust... ¿Quién eres?", "en_ref": "$n: ! You know of the Grungust...\nWho are you?"}
-{"id": 1333, "en": "$n: ¡¡!! Conoces el Grungust... ¿¡Q-Quién eres!?", "en_ref": "$n: !! You know about the Grungust...\nWh-Who are you!?"}
-{"id": 1334, "en": "$n: ¡¡!! Conoces el Grungust... ¿¡Quién narices\neres!?", "en_ref": "$n: !! You know about the Grungust...\nWho the heck are you!?"}
-{"id": 1335, "en": "$n: ¡¡!! Conoces el Grungust... ¿¡Se puede saber\nquién eres!?", "en_ref": "$n: !! You know about the Grungust...\nJust who are you!?"}
-{"id": 1336, "en": "$n: ¡! Conoces el Grungust... ¿Quién eres?", "en_ref": "$n: ! You know of the Grungust...\nWho are you?"}
-{"id": 1337, "en": "$n: ¡¡!! Conoces el Grungust... ¿Quién eres...?", "en_ref": "$n: !! You know about the Grungust...\nWho are you...?"}
-{"id": 1338, "en": "$n: ¡¡!! Conoces el Grungust... ¿¡Y tú quién eres!?", "en_ref": "$n: !! You know about the Grungust...\nWho are you anyway!?"}
+{"id": 1331, "en": "$n: ¡¡Ah!! Conoces el Grungust... ¿¡Quién eres!?", "en_ref": "$n: !! You know about the Grungust...\nWho are you!?"}
+{"id": 1332, "en": "$n: ¡Ah! Conoces el Grungust... ¿Quién eres?", "en_ref": "$n: ! You know of the Grungust...\nWho are you?"}
+{"id": 1333, "en": "$n: ¡¡Ah!! Conoces el Grungust... ¿¡Q-Quién eres!?", "en_ref": "$n: !! You know about the Grungust...\nWh-Who are you!?"}
+{"id": 1334, "en": "$n: ¡¡Ah!! Conoces el Grungust... ¿¡Quién narices\neres!?", "en_ref": "$n: !! You know about the Grungust...\nWho the heck are you!?"}
+{"id": 1335, "en": "$n: ¡¡Ah!! Conoces el Grungust... ¿¡Se puede\nsaber quién eres!?", "en_ref": "$n: !! You know about the Grungust...\nJust who are you!?"}
+{"id": 1336, "en": "$n: ¡Ah! Conoces el Grungust... ¿Quién eres?", "en_ref": "$n: ! You know of the Grungust...\nWho are you?"}
+{"id": 1337, "en": "$n: ¡¡Ah!! Conoces el Grungust... ¿Quién eres...?", "en_ref": "$n: !! You know about the Grungust...\nWho are you...?"}
+{"id": 1338, "en": "$n: ¡¡Ah!! Conoces el Grungust... ¿¡Y tú quién\neres!?", "en_ref": "$n: !! You know about the Grungust...\nWho are you anyway!?"}
 {"id": 1339, "en": "Koji: ¡Pero si nosotros no buscamos pelea!", "en_ref": "Koji: Even though we ain't trying to pick a fight!"}
 {"id": 1340, "en": "Duo: ¡Lo siento, pero podríais convertiros en un enemigo\npeligroso para las colonias!", "en_ref": "Duo: Sorry, but you guys have the potential to become\ntroublesome enemies for the colonies!"}
 {"id": 1341, "en": "Koji: ¿¡Enemigos de las colonias!?", "en_ref": "Koji: Enemies of the colonies!?"}
 {"id": 1342, "en": "Duo: ¡Mientras estéis en las fuerzas de la Federación, si\nlos Titanes os lo ordenan, atacaréis también las colonias!", "en_ref": "Duo: As long as you're in the Federation Forces, if the\nTitans order you to, you'll attack the colonies too!"}
 {"id": 1343, "en": "Koji: ¡No recuerdo haberme alistado! ¡Además, no\npensamos dejar que los Titanes nos manden!", "en_ref": "Koji: I don't remember joining the military!\nBesides, we ain't gonna let the Titans order us around!"}
 {"id": 1344, "en": "Duo: !", "en_ref": "Duo: !"}
-{"id": 1345, "en": "$n: ¡¡!! ¿¡Vienen enemigos!?", "en_ref": "$n: !! We've got incoming!?"}
-{"id": 1346, "en": "$n: ¡! Se acercan enemigos.", "en_ref": "$n: ! Enemies are approaching."}
-{"id": 1347, "en": "$n: ¡¡!! ¿¡V-Vienen enemigos!?", "en_ref": "$n: !! E-Enemies are coming!?"}
-{"id": 1348, "en": "$n: ¡¡!! ¿¡Tenemos visita!?", "en_ref": "$n: !! We got company!?"}
-{"id": 1349, "en": "$n: ¡¡!! ¡¡Ya vienen!!", "en_ref": "$n: !! We have incoming!!"}
-{"id": 1350, "en": "$n: ¡! Se aproximan unidades enemigas.", "en_ref": "$n: ! Enemy units approaching."}
-{"id": 1351, "en": "$n: ¡¡!! ¡¡V-Vienen enemigos!!", "en_ref": "$n: !! E-Enemies are coming!!"}
-{"id": 1352, "en": "$n: ¡¡!! ¡¡Ya están aquí los malos!!", "en_ref": "$n: !! Here come the bad guys!!"}
+{"id": 1345, "en": "$n: ¡¡Ah!! ¿¡Vienen enemigos!?", "en_ref": "$n: !! We've got incoming!?"}
+{"id": 1346, "en": "$n: ¡Ah! Se acercan enemigos.", "en_ref": "$n: ! Enemies are approaching."}
+{"id": 1347, "en": "$n: ¡¡Ah!! ¿¡V-Vienen enemigos!?", "en_ref": "$n: !! E-Enemies are coming!?"}
+{"id": 1348, "en": "$n: ¡¡Ah!! ¿¡Tenemos visita!?", "en_ref": "$n: !! We got company!?"}
+{"id": 1349, "en": "$n: ¡¡Ah!! ¡¡Ya vienen!!", "en_ref": "$n: !! We have incoming!!"}
+{"id": 1350, "en": "$n: ¡Ah! Se aproximan unidades enemigas.", "en_ref": "$n: ! Enemy units approaching."}
+{"id": 1351, "en": "$n: ¡¡Ah!! ¡¡V-Vienen enemigos!!", "en_ref": "$n: !! E-Enemies are coming!!"}
+{"id": 1352, "en": "$n: ¡¡Ah!! ¡¡Ya están aquí los malos!!", "en_ref": "$n: !! Here come the bad guys!!"}
 {"id": 1353, "en": "Broken: ¡Tal como había planeado, luchan entre ellos!\n¡Los aplastaremos a todos de una vez!", "en_ref": "Brocken: Just as I planned, they are fighting amongst\nthemselves! We shall crush them all at once!"}
 {"id": 1354, "en": "Mashymre: ¡Ya me he dado cuenta! ¡Te agradecería que\nno dieras órdenes a un caballero!", "en_ref": "Mashymre: I am well aware! I would ask that you\nrefrain from barking orders at a knight!"}
 {"id": 1355, "en": "Broken: Hum... ¿Qué caballero?", "en_ref": "Brocken: Hmph... What knight?"}
@@ -10084,7 +10084,7 @@
 {"id": 10083, "en": "Chara: Ah... Así que al final hay que luchar...", "en_ref": "Chara: Ah... So we're fighting after all..."}
 {"id": 10084, "en": "Mashymre: ¿Qué, te has acobardado? ¡Chara Soon!", "en_ref": "Mashymre: What, losing your nerve? Chara Soon!"}
 {"id": 10085, "en": "Chara: Cuando me subo a un mobile suit... pues... me entra\nun calentón... y acabo agotada. No me gusta.", "en_ref": "Chara: When I get in a mobile suit... I, um... get all worked\nup... and worn out. I don't like it."}
-{"id": 10086, "en": "Mashymre: ¿? Qué tonterías dices... En fin, se acerca el\ndía en que se moverá la unidad del comandante Gato.", "en_ref": "Mashymre: ? What nonsense is this... Anyway, the day\nMajor Gato's unit makes its move is near."}
+{"id": 10086, "en": "Mashymre: ¿Eh? Qué tonterías dices... En fin, se acerca\nel día en que se moverá la unidad del comandante Gato.", "en_ref": "Mashymre: ? What nonsense is this... Anyway, the day\nMajor Gato's unit makes its move is near."}
 {"id": 10087, "en": "Mashymre: ¡Aplastaremos a esta unidad como preludio de\nla Operación Stardust!", "en_ref": "Mashymre: As a prelude to Operation Stardust, we'll\ncrush this unit!"}
 {"id": 10088, "en": "Chara: Es que por aquí Solomon queda cerca.", "en_ref": "Chara: We're close to Solomon out here, after all."}
 {"id": 10089, "en": "Mashymre: Chara Soon... Te enviaron para informar de\nmis hazañas a lady Haman, ¿no es así?", "en_ref": "Mashymre: Chara Soon... You were sent to report my\nachievements to Lady Haman, were you not?"}
