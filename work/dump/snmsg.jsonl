@@ -16927,7 +16927,7 @@
 {"id": 16926, "en": "Heinel: ¡Do Zuhl! ¿¡Qué significa esto!? ¿¡Por qué estás con\nlos campbellianos!?", "en_ref": "Heinel: Do Zuhl! What is the meaning of this!? Why are you\nwith the Campbellians!?"}
 {"id": 16927, "en": "Do Zuhl: Qué cosas más raras decís.", "en_ref": "Do Zuhl: What a strange thing to say."}
 {"id": 16928, "en": "Heinel: ¿¡Cómo!?", "en_ref": "Heinel: What!?"}
-{"id": 16929, "en": "Garuda: Heinel, comandante supremo del ejército de\nBoazan. Por orden de la juez Laodicea, debemos\ncooperar.", "en_ref": "Garuda: Heinel, Supreme Commander of the Boazan army.\nBy order of Judge Laodicea, we are to cooperate with\none another."}
+{"id": 16929, "en": "Garuda: Heinel, comandante supremo del ejército de\nBoazan. Por orden del juez Laodicea, debemos cooperar.", "en_ref": "Garuda: Heinel, Supreme Commander of the Boazan army.\nBy order of Judge Laodicea, we are to cooperate with\none another."}
 {"id": 16930, "en": "Heinel: ¿¡Con vosotros, precisamente, nuestros rivales\nen gloria, tenemos que aliarnos...!?", "en_ref": "Heinel: Of all people, we're to join hands with you, our\nrivals for glory...!?"}
 {"id": 16931, "en": "Garuda: Eso es. El Ejército Imperial de Inspección tiene\nprisa por absorber las fuerzas de la Tierra. Ya no\npodemos seguir compitiendo por la gloria.", "en_ref": "Garuda: Exactly. The Imperial Inspection Army is in a\nhurry to annex Earth's forces. We can no longer afford\nto compete for glory."}
 {"id": 16932, "en": "Heinel: ¡Ngh, ngh...!", "en_ref": "Heinel: Ngh, ngh...!"}
@@ -16949,7 +16949,7 @@
 {"id": 16948, "en": "Hyoma: Tch... ¡Uno detrás de otro!", "en_ref": "Hyoma: Tch... One after another!"}
 {"id": 16949, "en": "Garuda: Así que Heinel ya ha huido...", "en_ref": "Garuda: So Heinel has already been routed..."}
 {"id": 16950, "en": "Do Zuhl: Y yo que pensaba que era una buena ocasión\npara deshacernos de él...", "en_ref": "Do Zuhl: I had thought it a convenient chance to do away\nwith him..."}
-{"id": 16951, "en": "Garuda: La juez Laodicea ha ordenado a los ejércitos\ncampbelliano y de Boazan que cooperen.", "en_ref": "Garuda: Judge Laodicea has ordered the Campbellian and\nBoazan armies to cooperate."}
+{"id": 16951, "en": "Garuda: El juez Laodicea ha ordenado a los ejércitos\ncampbelliano y de Boazan que cooperen.", "en_ref": "Garuda: Judge Laodicea has ordered the Campbellian and\nBoazan armies to cooperate."}
 {"id": 16952, "en": "Garuda: Seguro que se presentará otra ocasión para\nacabar con Heinel.", "en_ref": "Garuda: Another chance to get rid of Heinel will surely\ncome."}
 {"id": 16953, "en": "Do Zuhl: Además, esto empeorará su posición. Y vuestro\nprestigio subirá, mi señor.", "en_ref": "Do Zuhl: Besides, this will worsen his standing. And then\nyour stock will rise, my lord."}
 {"id": 16954, "en": "Garuda: ¡Eso será después de derrotar a Combattler V y\na Voltes V!", "en_ref": "Garuda: That's only after we defeat the Combattler V\nand the Voltes V!"}
@@ -20821,7 +20821,7 @@
 {"id": 20820, "en_ref": "Koji: Everyone, let's show 'em what the super robot\narmy's made of!!"}
 {"id": 20821, "en_ref": "Ryoma: Koji...!"}
 {"id": 20822, "en_ref": "Misato: Listen up, destroy Gilgilgan within three minutes!!"}
-{"id": 20823, "en_ref": "Misato: Wh-What!?"}
+{"id": 20823, "en": "Misato: ¿¡C-Cómo!?", "en_ref": "Misato: Wh-What!?"}
 {"id": 20824, "en_ref": "Asuka: N-No way... we beat it!!"}
 {"id": 20825, "en_ref": "Hyoma: Th-That thing... it transformed...!!"}
 {"id": 20826, "en_ref": "Hayato: Th-There's no time left! Is this it...!?"}
@@ -22021,7 +22021,7 @@
 {"id": 22020, "en_ref": "Shu: Even if I told you, I doubt you would understand my\nthinking..."}
 {"id": 22021, "en_ref": "Masaki: Don't you move from there, bastard!!"}
 {"id": 22022, "en_ref": "Shu: I'm afraid... I don't have time to deal with you alone."}
-{"id": 22023, "en_ref": "Masaki: What...!?"}
+{"id": 22023, "en": "Masaki: ¿¡Qué...!?", "en_ref": "Masaki: What...!?"}
 {"id": 22024, "en_ref": "Shu: Today I have come to give a warning to everyone\nhere."}
 {"id": 22025, "en": "Ingram: ...", "en_ref": "Ingram: ..."}
 {"id": 22026, "en_ref": "Ciela: A warning...?"}
@@ -23140,7 +23140,7 @@
 {"id": 23139, "en_ref": "Hiyoshi: Dad... Is it really you, Dad!?"}
 {"id": 23140, "en_ref": "Kentaro: Yes, it is. It's your father, Kentaro Go."}
 {"id": 23141, "en_ref": "Hiyoshi: D-Dad!"}
-{"id": 23142, "en_ref": "Daijiro: Fatheh!"}
+{"id": 23142, "en": "Daijiro: ¡Papá!", "en_ref": "Daijiro: Fatheh!"}
 {"id": 23143, "en_ref": "Kenichi: Father... thank goodness you're safe...!!"}
 {"id": 23144, "en_ref": "Kentaro: Oh... Kenichi...!"}
 {"id": 23145, "en_ref": "Kentaro: How long... how long I've waited for this day to\ncome...!!"}
@@ -23173,7 +23173,7 @@
 {"id": 23172, "en_ref": "Hiyoshi: Dad... Is it really you, Dad!?"}
 {"id": 23173, "en_ref": "Kentaro: Yes, it is. It's your father, Kentaro Go."}
 {"id": 23174, "en_ref": "Hiyoshi: D-Dad!"}
-{"id": 23175, "en_ref": "Daijiro: Fatheh!"}
+{"id": 23175, "en": "Daijiro: ¡Papá!", "en_ref": "Daijiro: Fatheh!"}
 {"id": 23176, "en_ref": "Kenichi: Father... thank goodness you're safe...!!"}
 {"id": 23177, "en_ref": "Kentaro: Oh... Kenichi...!"}
 {"id": 23178, "en_ref": "Kentaro: How long... how long I've waited for this day to\ncome...!!"}
@@ -23763,14 +23763,14 @@
 {"id": 23762, "en_ref": "Scirocco: The Jupitris will now withdraw from this area.\nAll units attached to this ship, follow me."}
 {"id": 23763, "en_ref": "Kagatie: Scirocco! Where do you think you're going!?"}
 {"id": 23764, "en_ref": "Scirocco: Once the psychic waves lost their effect, the\noutcome was clear. This operation has already failed..."}
-{"id": 23765, "en_ref": "Kagatie: You...!"}
+{"id": 23765, "en": "Kagatie: ¡Maldito...!", "en_ref": "Kagatie: You...!"}
 {"id": 23766, "en_ref": "Scirocco: If you can't forgive me, shoot me in the back.\nThat is, if you have the leisure to do so..."}
 {"id": 23767, "en_ref": "Scirocco: (...It seems Kagatie's luck has run out. Staying\nhere any longer is dangerous...)"}
 {"id": 23768, "en_ref": "Scirocco: (Besides, the SDF will not destroy the\nAngel Halo with 30,000 civilians aboard.)"}
 {"id": 23769, "en_ref": "Scirocco: The Jupitris will now withdraw from this area.\nAll units attached to this ship, follow me."}
 {"id": 23770, "en_ref": "Kagatie: Scirocco! Where do you think you're going!?"}
 {"id": 23771, "en_ref": "Scirocco: Once the psychic waves lost their effect, the\noutcome was clear. This operation has already failed..."}
-{"id": 23772, "en_ref": "Kagatie: You...!"}
+{"id": 23772, "en": "Kagatie: ¡Maldito...!", "en_ref": "Kagatie: You...!"}
 {"id": 23773, "en_ref": "Scirocco: If you can't forgive me, shoot me in the back.\nThat is, if you have the leisure to do so..."}
 {"id": 23774, "en_ref": "Scirocco: Thanks to the SDF, I was able to whittle down\nthe surplus forces nicely. There's no point staying here\nany longer..."}
 {"id": 23775, "en_ref": "Scirocco: (Besides, the SDF will not destroy the\nAngel Halo with 30,000 civilians aboard.)"}
@@ -23891,7 +23891,7 @@
 {"id": 23890, "en_ref": "Uso: I can sense Shakti beyond that bulkhead...!"}
 {"id": 23891, "en_ref": "Abe: Princess Ele, Uso Ewin has reached the Angel Halo."}
 {"id": 23892, "en_ref": "Ele: Then tell the remaining units to secure Uso's escape\nroute."}
-{"id": 23893, "en_ref": "Abe: Understood."}
+{"id": 23893, "en": "Abe: Entendido.", "en_ref": "Abe: Understood."}
 {"id": 23894, "en_ref": "Ele: (The rest... is up to Uso and the others...)"}
 {"id": 23895, "en_ref": "Heero: Target locked on..."}
 {"id": 23896, "en_ref": "Kagatie: The Gundam with white wings... I-Is that Wing\nZero!?"}
@@ -23907,12 +23907,12 @@
 {"id": 23906, "en_ref": "Duo: Jeez, that guy's as reckless as ever."}
 {"id": 23907, "en_ref": "Abe: Princess Ele, Heero Yuy has infiltrated the\nAngel Halo."}
 {"id": 23908, "en_ref": "Ele: Then tell the remaining units to secure Heero's\nescape route."}
-{"id": 23909, "en_ref": "Abe: Understood."}
+{"id": 23909, "en": "Abe: Entendido.", "en_ref": "Abe: Understood."}
 {"id": 23910, "en_ref": "Ele: (The rest... is up to Heero and the others...)"}
 {"id": 23911, "en_ref": "Abe: Princess Ele, our units have reached the Angel Halo."}
 {"id": 23912, "en_ref": "Abe: They say Wing Zero and the V2 have gone inside."}
 {"id": 23913, "en_ref": "Ele: Then tell the remaining units to secure those two's\nescape route."}
-{"id": 23914, "en_ref": "Abe: Understood."}
+{"id": 23914, "en": "Abe: Entendido.", "en_ref": "Abe: Understood."}
 {"id": 23915, "en_ref": "Ele: (The rest... is up to Heero, Uso and the others...)"}
 {"id": 23916, "en_ref": "Tassilo: Hmph... Has the SDF taken fright at the\nAngel Halo...?"}
 {"id": 23917, "en_ref": "Fuala: No... the boy is close by, heh heh heh..."}
@@ -24232,14 +24232,14 @@
 {"id": 24231, "en_ref": "Scirocco: The Jupitris will now withdraw from this area.\nAll units attached to this ship, follow me."}
 {"id": 24232, "en_ref": "Kagatie: Scirocco! Where do you think you're going!?"}
 {"id": 24233, "en_ref": "Scirocco: Once the psychic waves lost their effect, the\noutcome was clear. This operation has already failed..."}
-{"id": 24234, "en_ref": "Kagatie: You...!"}
+{"id": 24234, "en": "Kagatie: ¡Maldito...!", "en_ref": "Kagatie: You...!"}
 {"id": 24235, "en_ref": "Scirocco: If you can't forgive me, shoot me in the back.\nThat is, if you have the leisure to do so..."}
 {"id": 24236, "en_ref": "Scirocco: (...It seems Kagatie's luck has run out. Staying\nhere any longer is dangerous...)"}
 {"id": 24237, "en_ref": "Scirocco: (Besides, the SDF will not destroy the\nAngel Halo with 30,000 civilians aboard.)"}
 {"id": 24238, "en_ref": "Scirocco: The Jupitris will now withdraw from this area.\nAll units attached to this ship, follow me."}
 {"id": 24239, "en_ref": "Kagatie: Scirocco! Where do you think you're going!?"}
 {"id": 24240, "en_ref": "Scirocco: Once the psychic waves lost their effect, the\noutcome was clear. This operation has already failed..."}
-{"id": 24241, "en_ref": "Kagatie: You...!"}
+{"id": 24241, "en": "Kagatie: ¡Maldito...!", "en_ref": "Kagatie: You...!"}
 {"id": 24242, "en_ref": "Scirocco: If you can't forgive me, shoot me in the back.\nThat is, if you have the leisure to do so..."}
 {"id": 24243, "en_ref": "Scirocco: Thanks to the SDF, I was able to whittle down\nthe surplus forces nicely. There's no point staying here\nany longer..."}
 {"id": 24244, "en_ref": "Scirocco: (Besides, the SDF will not destroy the\nAngel Halo with 30,000 civilians aboard.)"}
@@ -24358,7 +24358,7 @@
 {"id": 24357, "en_ref": "Uso: I can sense Shakti beyond that bulkhead...!"}
 {"id": 24358, "en_ref": "Abe: Princess Ele, Uso Ewin has reached the Angel Halo."}
 {"id": 24359, "en_ref": "Ele: Then tell the remaining units to secure Uso's escape\nroute."}
-{"id": 24360, "en_ref": "Abe: Understood."}
+{"id": 24360, "en": "Abe: Entendido.", "en_ref": "Abe: Understood."}
 {"id": 24361, "en_ref": "Ele: (The rest... is up to Uso and the others...)"}
 {"id": 24362, "en_ref": "Heero: Target locked on..."}
 {"id": 24363, "en_ref": "Kagatie: The Gundam with white wings... I-Is that Wing\nZero!?"}
@@ -24374,12 +24374,12 @@
 {"id": 24373, "en_ref": "Duo: Jeez, that guy's as reckless as ever."}
 {"id": 24374, "en_ref": "Abe: Princess Ele, Heero Yuy has infiltrated the\nAngel Halo."}
 {"id": 24375, "en_ref": "Ele: Then tell the remaining units to secure Heero's\nescape route."}
-{"id": 24376, "en_ref": "Abe: Understood."}
+{"id": 24376, "en": "Abe: Entendido.", "en_ref": "Abe: Understood."}
 {"id": 24377, "en_ref": "Ele: (The rest... is up to Heero and the others...)"}
 {"id": 24378, "en_ref": "Abe: Princess Ele, our units have reached the Angel Halo."}
 {"id": 24379, "en_ref": "Abe: They say Wing Zero and the V2 have gone inside."}
 {"id": 24380, "en_ref": "Ele: Then tell the remaining units to secure those two's\nescape route."}
-{"id": 24381, "en_ref": "Abe: Understood."}
+{"id": 24381, "en": "Abe: Entendido.", "en_ref": "Abe: Understood."}
 {"id": 24382, "en_ref": "Ele: (The rest... is up to Heero, Uso and the others...)"}
 {"id": 24383, "en": "1. Derrota a todos los enemigos.", "en_ref": "1. Defeat all enemies."}
 {"id": 24384, "en": "1. Derriban a algún aliado.", "en_ref": "1. Any allied unit is destroyed."}
@@ -26286,7 +26286,7 @@
 {"id": 26285, "en_ref": "Maya: Her psychograph is disrupted! Mental\ncontamination is starting!!"}
 {"id": 26286, "en_ref": "Maya: Th-This is...!? Detecting powerful psychic waves\nfrom outside!"}
 {"id": 26287, "en_ref": "Maya: The waveform pattern closely resembles the\nAngel Halo's!!"}
-{"id": 26288, "en_ref": "Misato: Wh-What!?"}
+{"id": 26288, "en": "Misato: ¿¡C-Cómo!?", "en_ref": "Misato: Wh-What!?"}
 {"id": 26289, "en_ref": "Ritsuko: It can't be... The Angel Halo should have\nstopped functioning...!"}
 {"id": 26290, "en_ref": "Misato: Where are the psychic waves coming from!?"}
 {"id": 26291, "en_ref": "Hyuga: Hold on...!"}
