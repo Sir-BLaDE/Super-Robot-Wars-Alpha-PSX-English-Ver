@@ -13551,7 +13551,7 @@
 {"script": 85, "inst": 74, "en": "Garuda: ¿Qué quieres decir?", "en_ref": "Garuda: What do you mean?"}
 {"script": 85, "inst": 75, "en": "Do Zuhl: Lady Oreana, lord Garuda. Os ruego que forjéis una\nalianza conmigo.", "en_ref": "Do Zuhl: Lady Oreana, Lord Garuda. I earnestly wish for you\nto form an alliance with me."}
 {"script": 85, "inst": 76, "en": "Garuda: ¿Una alianza?", "en_ref": "Garuda: An alliance?"}
-{"script": 85, "inst": 77, "en": "Do Zuhl: Sí... Por orden secreta del emperador de Boazan, Zu\nZanbajil, debo eliminar a Heinel.", "en_ref": "Do Zuhl: Yes... under a secret order from the Boazan Emperor,\nZu Zanbajil, my purpose is to do away with Heinel."}
+{"script": 85, "inst": 77, "en": "Do Zuhl: Sí... Por orden secreta del emperador de Boazan, Zu\nZambajil, debo eliminar a Heinel.", "en_ref": "Do Zuhl: Yes... under a secret order from the Boazan Emperor,\nZu Zanbajil, my purpose is to do away with Heinel."}
 {"script": 85, "inst": 78, "en": "Garuda: ¿¡Qué!? ¿¡Que vas a matarlo!?", "en_ref": "Garuda: What!? You mean to kill him!?"}
 {"script": 85, "inst": 80, "en": "Oreana: ¿Y el motivo?", "en_ref": "Oreana: And the reason?"}
 {"script": 85, "inst": 82, "en": "Do Zuhl: Eso... no puedo decirlo. Solo que, en el ejército de\nBoazan, soy el único que lo sabe.", "en_ref": "Do Zuhl: That... I cannot say. Only that I alone in the\nBoazan Army know of this."}
@@ -13732,7 +13732,7 @@
 {"script": 86, "inst": 108, "en": "Heinel: ¡Maldita mocosa! ¡¡Quién se cree que soy!!", "en_ref": "Heinel: Damn that slip of a girl! Who does she think I am!!"}
 {"script": 86, "inst": 110, "en": "Katherine: Lord Heinel, calmaos, por favor. Todo es por el\nplaneta Boazan.", "en_ref": "Katherine: Lord Heinel, please calm yourself. It is all\nfor the sake of the Planet Boazan."}
 {"script": 86, "inst": 112, "en": "Heinel: ......!", "en_ref": "Heinel: ......!"}
-{"script": 86, "inst": 113, "en": "Heinel: ...Ya lo sé. Mientras tengan de rehén a su majestad el\nemperador Zu Zanbajil, no queda más remedio que obedecerlos...", "en_ref": "Heinel: ...I know. As long as His Majesty Emperor Zu Zanbajil is\nheld hostage, we have no choice but to obey them for now..."}
+{"script": 86, "inst": 113, "en": "Heinel: ...Ya lo sé. Mientras tengan de rehén a su majestad el\nemperador Zu Zambajil, no queda más remedio que obedecerlos...", "en_ref": "Heinel: ...I know. As long as His Majesty Emperor Zu Zanbajil is\nheld hostage, we have no choice but to obey them for now..."}
 {"script": 86, "inst": 114, "en": "Heinel: ¡Pero que esperen...! ¡¡Derrotaré a Laodicea y liberaré el\nplaneta Boazan del Ejército Imperial de Inspección!!", "en_ref": "Heinel: But just you wait... I will surely defeat Laodicea and\nliberate the Planet Boazan from the Imperial Inspection Army!!"}
 {"script": 86, "inst": 116, "en": "Heinel: ¡Do Zuhl!", "en_ref": "Heinel: Do Zuhl!"}
 {"script": 86, "inst": 118, "en": "Do Zuhl: ¡Sí!", "en_ref": "Do Zuhl: Yes, my lord!"}
@@ -22978,7 +22978,7 @@
 {"script": 151, "inst": 198, "en": "Heinel: Para liberar mi planeta natal, conquistado por la flota de\nLaodicea, y para poner a salvo a su majestad el emperador de\nBoazan.", "en_ref": "Heinel: To liberate our homeworld, conquered by Laodicea's fleet,\nand to secure the safety of His Majesty the Emperor of Boazan."}
 {"script": 151, "inst": 199, "en": "Heinel: No tengo por qué oír sermones de un terrícola.", "en_ref": "Heinel: I'll not have an Earthling like you lecture me."}
 {"script": 151, "inst": 200, "en": "Kentaro: (.........)", "en_ref": "Kentaro: (.........)"}
-{"script": 151, "inst": 202, "en": "Kentaro: No eres más que el chivo expiatorio de Zu Zanbajil, el\nemperador de Boazan.", "en_ref": "Kentaro: You are merely a scapegoat for the Emperor of\nBoazan, Zu Zambajil."}
+{"script": 151, "inst": 202, "en": "Kentaro: No eres más que el chivo expiatorio de Zu Zambajil, el\nemperador de Boazan.", "en_ref": "Kentaro: You are merely a scapegoat for the Emperor of\nBoazan, Zu Zambajil."}
 {"script": 151, "inst": 203, "en": "Kentaro: Para él, mandarte a la flota de Laodicea fue solo una\nforma de librarse de ti.", "en_ref": "Kentaro: All he thinks is that sending you to Laodicea's fleet got\nyou off his hands."}
 {"script": 151, "inst": 204, "en": "Heinel: ¡Calla, insolente! ¡¡Conoce tu lugar!!", "en_ref": "Heinel: Hold your insolent tongue! Know your place!!"}
 {"script": 151, "inst": 205, "en": "Heinel: ¡Además, su majestad me nombró comandante del ejército\nsabiendo que soy el hijo de un traidor!", "en_ref": "Heinel: Besides, His Majesty the Emperor of Boazan appointed me\narmy commander knowing full well I was the son of a traitor!"}
@@ -24045,7 +24045,7 @@
 {"script": 158, "inst": 196, "en": "Heinel: Para liberar mi planeta natal, conquistado por la flota de\nLaodicea, y para poner a salvo a su majestad el emperador de\nBoazan.", "en_ref": "Heinel: To liberate our homeworld, conquered by Laodicea's fleet,\nand to secure the safety of His Majesty the Emperor of Boazan."}
 {"script": 158, "inst": 197, "en": "Heinel: No tengo por qué oír sermones de un terrícola.", "en_ref": "Heinel: I'll not have an Earthling like you lecture me."}
 {"script": 158, "inst": 198, "en": "Kentaro: (.........)", "en_ref": "Kentaro: (.........)"}
-{"script": 158, "inst": 199, "en": "Kentaro: No eres más que el chivo expiatorio de Zu Zanbajil, el\nemperador de Boazan.", "en_ref": "Kentaro: You are merely a scapegoat for the Emperor of\nBoazan, Zu Zambajil."}
+{"script": 158, "inst": 199, "en": "Kentaro: No eres más que el chivo expiatorio de Zu Zambajil, el\nemperador de Boazan.", "en_ref": "Kentaro: You are merely a scapegoat for the Emperor of\nBoazan, Zu Zambajil."}
 {"script": 158, "inst": 200, "en": "Kentaro: Para él, mandarte a la flota de Laodicea fue solo una\nforma de librarse de ti.", "en_ref": "Kentaro: All he thinks is that sending you to Laodicea's fleet got\nyou off his hands."}
 {"script": 158, "inst": 201, "en": "Heinel: ¡Calla, insolente! ¡¡Conoce tu lugar!!", "en_ref": "Heinel: Hold your insolent tongue! Know your place!!"}
 {"script": 158, "inst": 202, "en": "Heinel: ¡Además, su majestad me nombró comandante del ejército\nsabiendo que soy el hijo de un traidor!", "en_ref": "Heinel: Besides, His Majesty the Emperor of Boazan appointed me\narmy commander knowing full well I was the son of a traitor!"}
@@ -25256,7 +25256,7 @@
 {"script": 166, "inst": 196, "en": "Heinel: Para liberar mi planeta natal, conquistado por la flota de\nLaodicea, y para poner a salvo a su majestad el emperador de\nBoazan.", "en_ref": "Heinel: To liberate our homeworld, conquered by Laodicea's fleet,\nand to secure the safety of His Majesty the Emperor of Boazan."}
 {"script": 166, "inst": 197, "en": "Heinel: No tengo por qué oír sermones de un terrícola.", "en_ref": "Heinel: I'll not have an Earthling like you lecture me."}
 {"script": 166, "inst": 198, "en": "Kentaro: (.........)", "en_ref": "Kentaro: (.........)"}
-{"script": 166, "inst": 199, "en": "Kentaro: No eres más que el chivo expiatorio de Zu Zanbajil, el\nemperador de Boazan.", "en_ref": "Kentaro: You are merely a scapegoat for the Emperor of\nBoazan, Zu Zambajil."}
+{"script": 166, "inst": 199, "en": "Kentaro: No eres más que el chivo expiatorio de Zu Zambajil, el\nemperador de Boazan.", "en_ref": "Kentaro: You are merely a scapegoat for the Emperor of\nBoazan, Zu Zambajil."}
 {"script": 166, "inst": 200, "en": "Kentaro: Para él, mandarte a la flota de Laodicea fue solo una\nforma de librarse de ti.", "en_ref": "Kentaro: All he thinks is that sending you to Laodicea's fleet got\nyou off his hands."}
 {"script": 166, "inst": 201, "en": "Heinel: ¡Calla, insolente! ¡¡Conoce tu lugar!!", "en_ref": "Heinel: Hold your insolent tongue! Know your place!!"}
 {"script": 166, "inst": 202, "en": "Heinel: ¡Además, su majestad me nombró comandante del ejército\nsabiendo que soy el hijo de un traidor!", "en_ref": "Heinel: Besides, His Majesty the Emperor of Boazan appointed me\narmy commander knowing full well I was the son of a traitor!"}
@@ -34757,7 +34757,7 @@
 {"script": 213, "inst": 18, "en": "Kentaro: (.........)", "en_ref": "Kentaro: (.........)"}
 {"script": 213, "inst": 19, "en": "Kentaro: Heinel... Si buscas liberar el planeta Boazan, deja de\nayudar al Ejército Imperial de Inspección.", "en_ref": "Kentaro: Heinel... If you seek to liberate Planet Boazan, stop\nlending your hand to the Imperial Inspection Army."}
 {"script": 213, "inst": 20, "en": "Heinel: (.........)", "en_ref": "Heinel: (.........)"}
-{"script": 213, "inst": 21, "en": "Kentaro: Como ya te dije, el emperador de Boazan, Zu Zanbajil,\nte considera un estorbo y solo piensa en su propia seguridad.", "en_ref": "Kentaro: As I told you before, the Boazan Emperor Zu Zambajil\nsees you as a nuisance and cares only for his own safety."}
+{"script": 213, "inst": 21, "en": "Kentaro: Como ya te dije, el emperador de Boazan, Zu Zambajil,\nte considera un estorbo y solo piensa en su propia seguridad.", "en_ref": "Kentaro: As I told you before, the Boazan Emperor Zu Zambajil\nsees you as a nuisance and cares only for his own safety."}
 {"script": 213, "inst": 22, "en": "Heinel: Esa forma de hablar, sin temer a nada... De verdad que te\npareces a él.", "en_ref": "Heinel: That manner of speaking, fearing nothing...\nYou truly do resemble him."}
 {"script": 213, "inst": 24, "en": "Kentaro: ¿Me parezco...? ¿¡No querrás decir...!?", "en_ref": "Kentaro: Resemble...? You don't mean...!?"}
 {"script": 213, "inst": 25, "en": "Heinel: Es justo lo que piensas. Me batí en duelo con tu hijo,\nKenichi Go.", "en_ref": "Heinel: It is just as you think. I dueled your son, Kenichi Go."}
@@ -34842,14 +34842,14 @@
 {"script": 214, "inst": 84, "en": "Kentaro: Mis padres, preocupados por mí, me hicieron llevar\nunos cuernos falsos desde pequeño...", "en_ref": "Kentaro: Fearing for me, my parents had me wear\nfalse horns from a young age..."}
 {"script": 214, "inst": 85, "en": "Kentaro: Pero, el día en que debía subir al trono, la verdad\nquedó al descubierto ante todos.", "en_ref": "Kentaro: But on the day of my succession,\nthat truth was laid bare for all to see."}
 {"script": 214, "inst": 87, "en": "Ele: (.........)", "en_ref": "Ele: (.........)"}
-{"script": 214, "inst": 89, "en": "Kentaro: Fue todo un complot del actual emperador de Boazan,\nZu Zanbajil, que no quería que yo subiera al trono.", "en_ref": "Kentaro: It was all a plot by the current Boazan Emperor, Zu\nZambajil, who did not want me to take the throne."}
+{"script": 214, "inst": 89, "en": "Kentaro: Fue todo un complot del actual emperador de Boazan,\nZu Zambajil, que no quería que yo subiera al trono.", "en_ref": "Kentaro: It was all a plot by the current Boazan Emperor, Zu\nZambajil, who did not want me to take the throne."}
 {"script": 214, "inst": 91, "en": "Kentaro: Expulsado y viviendo entre el pueblo, aprendí el valor\nde la igualdad y la libertad humanas, y empecé un movimiento\npara liberar Boazan.", "en_ref": "Kentaro: Cast out among the common people, I learned\nthe value of human equality and freedom, and\nbegan a movement to liberate Planet Boazan."}
 {"script": 214, "inst": 92, "en": "Kentaro: Pero... en plena lucha, empezó la invasión del Imperio Ze\nBalmary, lo que en la Tierra llaman los Aerogaters.", "en_ref": "Kentaro: But... in the midst of that struggle, the invasion of the\nZe Balmary Empire, known on Earth as the Aerogaters, began."}
 {"script": 214, "inst": 93, "en": "Kentaro: Y así... el Imperio Ze Balmary conquistó el planeta\nBoazan en un abrir y cerrar de ojos.", "en_ref": "Kentaro: As a result... Planet Boazan was conquered by\nthe Ze Balmary Empire in the blink of an eye."}
 {"script": 214, "inst": 95, "en": "Misato: O sea... que el planeta Boazan sí que lo dominaban los\nAerogaters.", "en_ref": "Misato: So... Planet Boazan really was ruled by the Aerogaters."}
 {"script": 214, "inst": 96, "en": "Kentaro: Eso es. Y, como reconocieron mis capacidades de\ncientífico, me pusieron a su servicio.", "en_ref": "Kentaro: That's right. And recognizing my abilities\nas a scientist, they took me into their service."}
 {"script": 214, "inst": 97, "en": "Kentaro: Aproveché ese puesto para reunir a la resistencia y\npreparar una rebelión contra el Ejército Imperial de Inspección,\npero...", "en_ref": "Kentaro: I used that position to rally the resistance and plot a\nrebellion against the Imperial Inspection Army, but..."}
-{"script": 214, "inst": 99, "en": "Kentaro: ...fracasó por la intromisión del emperador Zanbajil... La\nresistencia quedó aniquilada, y yo escapé de Boazan por los\npelos.", "en_ref": "Kentaro: It failed due to Emperor Zambajil's interference...\nThe resistance was wiped out, and I barely\nescaped Planet Boazan with my life."}
+{"script": 214, "inst": 99, "en": "Kentaro: ...fracasó por la intromisión del emperador Zambajil... La\nresistencia quedó aniquilada, y yo escapé de Boazan por los\npelos.", "en_ref": "Kentaro: It failed due to Emperor Zambajil's interference...\nThe resistance was wiped out, and I barely\nescaped Planet Boazan with my life."}
 {"script": 214, "inst": 101, "en": "Kentaro: Y, tras vagar por el espacio... llegué al tercer planeta\nde un sistema estelar del borde de la galaxia.", "en_ref": "Kentaro: And after wandering through space... I arrived at the\nthird planet of a star system on the edge of the galaxy."}
 {"script": 214, "inst": 103, "en": "Hiyoshi: Y era la Tierra...", "en_ref": "Hiyoshi: And that was Earth..."}
 {"script": 214, "inst": 104, "en": "Kentaro: Sí. Allí conocí a vuestra madre, Mitsuyo, me casé con\nella y tomé el nombre de Kentaro Go...", "en_ref": "Kentaro: Yes. There I met your mother, Mitsuyo,\nmarried her, and took the name Kentaro Go..."}
