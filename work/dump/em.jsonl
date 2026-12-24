@@ -1,30 +1,30 @@
-{"rec": 0, "en_ref": "Rai: Stopping here? A wise decision.\nLong operations are bad for your health.\nRest well, then rejoin the operation."}
-{"rec": 1, "en_ref": "Noriko: Huh? You're stopping here? Aww,\njust when it was getting good..."}
-{"rec": 2, "en_ref": "Kazumi: Noriko...\nEveryone has their own circumstances."}
-{"rec": 3, "en_ref": "Noriko: I see... Yeah, you're right.\nThen, same time next time...\nI-NA-ZU-MA KIIICK!!"}
-{"rec": 4, "en_ref": "Fitzcarraldo: Well, well... How lucky\nyou are, to meet me here."}
-{"rec": 5, "en_ref": "Fitzcarraldo: What? You have something else to do?"}
-{"rec": 6, "en_ref": "Fitzcarraldo: Then shall I lend a hand?\nMind you, I cut everything in two."}
-{"rec": 7, "en_ref": "Shu: Oh? You're suspending the game?\nA pity after coming so far, but so be it...\nThen let us lower the curtain for a while."}
-{"rec": 8, "en_ref": "Masaki: Huh? You're quitting already?\nC'mon, that's giving up way too fast. One\nCyflash would wipe out small fry like these!"}
-{"rec": 9, "en_ref": "Ryusei: Y-You're quitting here?\nI see... That's a shame."}
-{"rec": 10, "en_ref": "Ryusei: I... want to fight someone stronger!\n...Wait, that's not my line."}
-{"rec": 11, "en_ref": "Ryusei: Oh, taking a break here?"}
-{"rec": 12, "en_ref": "Ryusei: Then I'll spend the time playing \"Super Robot\nWars Complete Box\", on sale now!"}
-{"rec": 13, "en_ref": "Ryusei: Thanks for playing this far! If you\nlike, try \"Super Hero Operations\" too.\nI'm in it!"}
-{"rec": 14, "en_ref": "Ryusei: See you next week!!\n...Wait, this isn't a TV show."}
-{"rec": 15, "en_ref": "Aya: Oh? Stopping here? Of course, not everyone can\nplay Robot Wars three days and nights straight like Ryu."}
-{"rec": 16, "en_ref": "Aya: Well then, see you again!"}
-{"rec": 17, "en_ref": "Heero: You intend to suspend the mission...?\nThen don't forget this."}
-{"rec": 18, "en_ref": "Heero: Even while you're gone, our battle continues...\nSo make sure you return to the mission."}
-{"rec": 19, "en_ref": "Koji: Alright, that's that!\nTake it easy for a while! But come back\nand keep playing as soon as you can!"}
-{"rec": 20, "en_ref": "Koji: I'll be waiting!\nSame time next time! Mazin, Go!!"}
-{"rec": 21, "en_ref": "Banjo: Good work. You did well.\nGet some rest.\nBut I'd like you to resume soon."}
-{"rec": 22, "en_ref": "Banjo: Don't forget, our fate rests in\nyour hands. Until your next session...\nCome heeeeeere!!"}
-{"rec": 23, "en_ref": "Lune: What!? Suspend the game!?\nGive me a break!! ...is what I'd say,\nbut I guess you've got your own stuff..."}
-{"rec": 24, "en_ref": "Lune: Well, can't be helped.\nBut hurry up and come back."}
-{"rec": 25, "en_ref": "Lune: I won't be satisfied until\nwe settle this once and for all!"}
-{"rec": 26, "en_ref": "Shinji: Oh... You're stopping? Ah, no, it's\nfine, I mean... sorry."}
-{"rec": 27, "en_ref": "Shinji: I just thought... maybe you'd play\na little longer. Well, see you."}
-{"rec": 28, "en_ref": "Scirocco: Suspending the game after coming this far...\nExpecting dignity from people is hopeless, then."}
-{"rec": 29, "en_ref": "Scirocco: Indeed, people must be guided.\nThey need an absolute ruler to lead them..."}
+{"rec": 0, "en": "Rai: ¿Lo dejas aquí? Sabia decisión. Las operaciones\nlargas son malas para la salud. Descansa bien y vuelve a\nla operación.", "en_ref": "Rai: Stopping here? A wise decision.\nLong operations are bad for your health.\nRest well, then rejoin the operation."}
+{"rec": 1, "en": "Noriko: ¿Eh? ¿Lo dejas aquí? Jo, con lo interesante que\nse estaba poniendo...", "en_ref": "Noriko: Huh? You're stopping here? Aww,\njust when it was getting good..."}
+{"rec": 2, "en": "Kazumi: Noriko... Cada uno tiene sus cosas.", "en_ref": "Kazumi: Noriko...\nEveryone has their own circumstances."}
+{"rec": 3, "en": "Noriko: Ya... Sí, es verdad. ¡Pues hasta la próxima, a la\nmisma hora! ¡¡I-NA-ZU-MA KIIICK!!", "en_ref": "Noriko: I see... Yeah, you're right.\nThen, same time next time...\nI-NA-ZU-MA KIIICK!!"}
+{"rec": 4, "en": "Fitzcarraldo: Vaya, vaya... Qué suerte tienes de\nencontrarte conmigo aquí.", "en_ref": "Fitzcarraldo: Well, well... How lucky\nyou are, to meet me here."}
+{"rec": 5, "en": "Fitzcarraldo: ¿Cómo? ¿Que tienes otra cosa que hacer?", "en_ref": "Fitzcarraldo: What? You have something else to do?"}
+{"rec": 6, "en": "Fitzcarraldo: Entonces, ¿te echo una mano? Eso sí, yo lo\ncorto todo en dos.", "en_ref": "Fitzcarraldo: Then shall I lend a hand?\nMind you, I cut everything in two."}
+{"rec": 7, "en": "Shu: ¿Oh? ¿Interrumpe la partida? Lástima, después de\nllegar tan lejos, pero qué se le va a hacer... Bajemos el\ntelón por un rato.", "en_ref": "Shu: Oh? You're suspending the game?\nA pity after coming so far, but so be it...\nThen let us lower the curtain for a while."}
+{"rec": 8, "en": "Masaki: ¿Eh? ¿Ya lo dejas? ¡Venga, qué pronto te rindes!\n¡A esta morralla me la cargo yo con un Cyflash!", "en_ref": "Masaki: Huh? You're quitting already?\nC'mon, that's giving up way too fast. One\nCyflash would wipe out small fry like these!"}
+{"rec": 9, "en": "Ryusei: ¿¡L-Lo dejas aquí!? Vaya... Qué pena.", "en_ref": "Ryusei: Y-You're quitting here?\nI see... That's a shame."}
+{"rec": 10, "en": "Ryusei: ¡Yo... quiero luchar contra alguien más fuerte!\n...Ah, no, que esa frase no es mía.", "en_ref": "Ryusei: I... want to fight someone stronger!\n...Wait, that's not my line."}
+{"rec": 11, "en": "Ryusei: Ah, ¿haces una pausa?", "en_ref": "Ryusei: Oh, taking a break here?"}
+{"rec": 12, "en": "Ryusei: ¡Pues yo me pondré a jugar a \"Super Robot Wars\nComplete Box\", ya a la venta!", "en_ref": "Ryusei: Then I'll spend the time playing \"Super Robot\nWars Complete Box\", on sale now!"}
+{"rec": 13, "en": "Ryusei: ¡Gracias por jugar hasta aquí! Si te apetece,\nprueba también \"Super Hero Operations\". ¡Salgo yo!", "en_ref": "Ryusei: Thanks for playing this far! If you\nlike, try \"Super Hero Operations\" too.\nI'm in it!"}
+{"rec": 14, "en": "Ryusei: ¡¡Hasta la semana que viene!! ...Ah, no, que esto\nno es una serie de la tele.", "en_ref": "Ryusei: See you next week!!\n...Wait, this isn't a TV show."}
+{"rec": 15, "en": "Aya: ¿Oh? ¿Lo dejas aquí? Claro, no todo el mundo\npuede pasarse tres días y tres noches con Robot Wars,\ncomo Ryu.", "en_ref": "Aya: Oh? Stopping here? Of course, not everyone can\nplay Robot Wars three days and nights straight like Ryu."}
+{"rec": 16, "en": "Aya: Bueno, ¡hasta la próxima!", "en_ref": "Aya: Well then, see you again!"}
+{"rec": 17, "en": "Heero: ¿Vas a interrumpir la misión...? Entonces, no\nolvides esto.", "en_ref": "Heero: You intend to suspend the mission...?\nThen don't forget this."}
+{"rec": 18, "en": "Heero: Aunque tú no estés, nuestra batalla continúa...\nAsí que vuelve a la misión sin falta.", "en_ref": "Heero: Even while you're gone, our battle continues...\nSo make sure you return to the mission."}
+{"rec": 19, "en": "Koji: ¡Hala, listo por hoy! ¡Descansa un poco! ¡Pero vuelve\na jugar en cuanto puedas!", "en_ref": "Koji: Alright, that's that!\nTake it easy for a while! But come back\nand keep playing as soon as you can!"}
+{"rec": 20, "en": "Koji: ¡Te espero! ¡La próxima vez, a la misma hora!\n¡¡Mazin, Go!!", "en_ref": "Koji: I'll be waiting!\nSame time next time! Mazin, Go!!"}
+{"rec": 21, "en": "Banjo: Buen trabajo. Lo has hecho muy bien. Descansa.\nPero me gustaría que volvieras pronto.", "en_ref": "Banjo: Good work. You did well.\nGet some rest.\nBut I'd like you to resume soon."}
+{"rec": 22, "en": "Banjo: No lo olvides: nuestro destino está en tus manos.\nHasta la próxima partida... ¡¡Come heeeeeere!!", "en_ref": "Banjo: Don't forget, our fate rests in\nyour hands. Until your next session...\nCome heeeeeere!!"}
+{"rec": 23, "en": "Lune: ¿¡Qué!? ¿¡Que lo dejas!? ¡¡Ni en broma!! ...diría yo,\npero supongo que tendrás tus cosas...", "en_ref": "Lune: What!? Suspend the game!?\nGive me a break!! ...is what I'd say,\nbut I guess you've got your own stuff..."}
+{"rec": 24, "en": "Lune: En fin, qué remedio. Pero vuelve pronto, ¿eh?", "en_ref": "Lune: Well, can't be helped.\nBut hurry up and come back."}
+{"rec": 25, "en": "Lune: ¡Yo no me quedo a gusto hasta que esto quede\nzanjado del todo!", "en_ref": "Lune: I won't be satisfied until\nwe settle this once and for all!"}
+{"rec": 26, "en": "Shinji: Ah... ¿Lo dejas? Ah, no, si da igual, es que...\nperdona.", "en_ref": "Shinji: Oh... You're stopping? Ah, no, it's\nfine, I mean... sorry."}
+{"rec": 27, "en": "Shinji: Es que... creía que a lo mejor jugarías un poco\nmás. Bueno, hasta luego.", "en_ref": "Shinji: I just thought... maybe you'd play\na little longer. Well, see you."}
+{"rec": 28, "en": "Scirocco: Interrumpir la partida después de llegar hasta\naquí... Es inútil pedirle nobleza a la gente.", "en_ref": "Scirocco: Suspending the game after coming this far...\nExpecting dignity from people is hopeless, then."}
+{"rec": 29, "en": "Scirocco: Lo que pensaba: hay que guiar a las personas.\nNecesitan un gobernante absoluto que las lleve...", "en_ref": "Scirocco: Indeed, people must be guided.\nThey need an absolute ruler to lead them..."}
