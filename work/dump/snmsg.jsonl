@@ -20666,7 +20666,7 @@
 {"id": 20665, "en": "Glemy: ¡Pero, al final, solo protegéis a las masas necias\nde la Federación!", "en_ref": "Glemy: But in the end, all you do is protect the\nFederation's foolish masses!"}
 {"id": 20666, "en": "Amuro: ¡Yo, al contrario que tú, no he perdido la fe en la\nhumanidad!", "en_ref": "Amuro: Unlike you, I haven't given up on humanity!"}
 {"id": 20667, "en": "Amuro: Ese Rick Dom... ¿¡Las Tres Estrellas Negras!?", "en_ref": "Amuro: This Rick Dom... the Black Tri-Stars!?"}
-{"id": 20668, "en": "Gaia: ¡Voy a zanjar lo que empezó hace siete años,\nDestello Blanco!", "en_ref": "Gaia: I'll settle what began seven years ago, White\nShooting Star!"}
+{"id": 20668, "en": "Gaia: ¡Voy a zanjar lo que empezó hace siete años,\nEstrella Fugaz Blanca!", "en_ref": "Gaia: I'll settle what began seven years ago, White\nShooting Star!"}
 {"id": 20669, "en": "Quess: ¿¡Qué...!? ¿¡Alguien me bloquea...!?", "en_ref": "Quess: What...!? There's someone blocking me...!?"}
 {"id": 20670, "en": "Amuro: Su hostilidad es demasiado inocente. ¿Quién es...?", "en_ref": "Amuro: Her hostility is too innocent. Who is she...?"}
 {"id": 20671, "en": "Gyunei: ¡Si te derribo, yo...!", "en_ref": "Gyunei: If I shoot you down, I'll...!"}
@@ -21802,7 +21802,7 @@
 {"id": 21801, "en_ref": "Irm: No time for chitchat.\nLet's clean up the enemy, fast!"}
 {"id": 21802, "en_ref": "Irm: They should be showing up about now..."}
 {"id": 21803, "en_ref": "Koji: They!?"}
-{"id": 21804, "en_ref": "Irm: Well, I'm off."}
+{"id": 21804, "en": "Irm: Bueno, me voy.", "en_ref": "Irm: Well, I'm off."}
 {"id": 21805, "en_ref": "Koji: Off... where!?"}
 {"id": 21806, "en_ref": "Irm: We'll meet again someday."}
 {"id": 21807, "en": "Koji: ...", "en_ref": "Koji: ..."}
@@ -26943,7 +26943,7 @@
 {"id": 26942, "en_ref": "Global: !! The Zentradi!?"}
 {"id": 26943, "en_ref": "Misa: C-Captain! The Zentradi that appeared aren't just\nthe fleet ahead!!"}
 {"id": 26944, "en_ref": "Misa: It seems countless battleships have defolded\naround this area...!!"}
-{"id": 26945, "en_ref": "Global: Wh-What...!?"}
+{"id": 26945, "en": "Global: ¿¡Q-Qué...!?", "en_ref": "Global: Wh-What...!?"}
 {"id": 26946, "en_ref": "Exsedol: Success. The Meltrandi have retreated."}
 {"id": 26947, "en_ref": "Boddole Zer: Fodantz. If the \"lyrics\" Minmay spoke of are\nassembled in this mi-zone, we can make the Meltrandi\nsurrender."}
 {"id": 26948, "en_ref": "Exsedol: Then, as arranged..."}
@@ -27003,7 +27003,7 @@
 {"id": 27002, "en_ref": "Global: !! The Zentradi!?"}
 {"id": 27003, "en_ref": "Misa: C-Captain! The Zentradi that appeared aren't just\nthe fleet ahead!!"}
 {"id": 27004, "en_ref": "Misa: It seems countless battleships have defolded\naround this area!!"}
-{"id": 27005, "en_ref": "Global: Wh-What...!?"}
+{"id": 27005, "en": "Global: ¿¡Q-Qué...!?", "en_ref": "Global: Wh-What...!?"}
 {"id": 27006, "en_ref": "Exsedol: Success. The Meltrandi have retreated."}
 {"id": 27007, "en_ref": "Boddole Zer: Fodantz. If the \"lyrics\" Minmay spoke of are\nassembled in this mi-zone, we can make the Meltrandi\nsurrender."}
 {"id": 27008, "en_ref": "Exsedol: Then, as arranged..."}
@@ -27608,7 +27608,7 @@
 {"id": 27607, "en_ref": "Hyoma: Wh-What...!?"}
 {"id": 27608, "en_ref": "Juzo: Hyoma... Now we got no choice but ta take him\ndown!"}
 {"id": 27609, "en_ref": "Hyoma: D-Don't be stupid...! Garuda wasn't fighting us of\nhis own will!"}
-{"id": 27610, "en_ref": "Chizuru: Hyoma..."}
+{"id": 27610, "en": "Chizuru: Hyoma...", "en_ref": "Chizuru: Hyoma..."}
 {"id": 27611, "en_ref": "Hyoma: Is there any point to fighting any more!?"}
 {"id": 27612, "en_ref": "Daisaku: Hyoma...!"}
 {"id": 27613, "en_ref": "Hyoma: You all saw it, right!? Garuda was just being\ncontrolled!"}
@@ -27678,7 +27678,7 @@
 {"id": 27677, "en": "Hyoma: !", "en_ref": "Hyoma: !"}
 {"id": 27678, "en_ref": "Juzo: S-So this... this is how they do things...!"}
 {"id": 27679, "en_ref": "Hyoma: N-No way...! Garuda wasn't fighting us of his own\nwill...!"}
-{"id": 27680, "en_ref": "Chizuru: Hyoma..."}
+{"id": 27680, "en": "Chizuru: Hyoma...", "en_ref": "Chizuru: Hyoma..."}
 {"id": 27681, "en_ref": "Hyoma: He... was fighting us to free his homeworld from\nthe Aerogaters..."}
 {"id": 27682, "en_ref": "Hyoma: And it was all just to defeat us... Robot or not,\nhe was given memories and a heart, and they were\nmanipulated...!"}
 {"id": 27683, "en_ref": "Hyoma: What... what was his fight even for..."}
@@ -31131,10 +31131,10 @@
 {"id": 31130, "en_ref": "$n: Ngh...!"}
 {"id": 31131, "en_ref": "$n: Ngh...!"}
 {"id": 31132, "en_ref": "$n: Ngh...!"}
-{"id": 31133, "en_ref": "$n: No way...!"}
-{"id": 31134, "en_ref": "$n: No way...!"}
-{"id": 31135, "en_ref": "$n: No way...!"}
-{"id": 31136, "en_ref": "$n: No way...!"}
+{"id": 31133, "en": "$n: ¡Imposible...!", "en_ref": "$n: No way...!"}
+{"id": 31134, "en": "$n: ¡Imposible...!", "en_ref": "$n: No way...!"}
+{"id": 31135, "en": "$n: ¡Imposible...!", "en_ref": "$n: No way...!"}
+{"id": 31136, "en": "$n: ¡Imposible...!", "en_ref": "$n: No way...!"}
 {"id": 31137, "en_ref": "$n: (Us having to fight each other... I won't\naccept something so absurd!)"}
 {"id": 31138, "en_ref": "$n: (Us having to fight each other... I refuse to\naccept something so absurd!)"}
 {"id": 31139, "en_ref": "$n: (Us having to fight each other... I won't\naccept something so absurd!)"}
@@ -31680,10 +31680,10 @@
 {"id": 31679, "en_ref": "$n: Ngh...!"}
 {"id": 31680, "en_ref": "$n: Ngh...!"}
 {"id": 31681, "en_ref": "$n: Ngh...!"}
-{"id": 31682, "en_ref": "$n: No way...!"}
-{"id": 31683, "en_ref": "$n: No way...!"}
-{"id": 31684, "en_ref": "$n: No way...!"}
-{"id": 31685, "en_ref": "$n: No way...!"}
+{"id": 31682, "en": "$n: ¡Imposible...!", "en_ref": "$n: No way...!"}
+{"id": 31683, "en": "$n: ¡Imposible...!", "en_ref": "$n: No way...!"}
+{"id": 31684, "en": "$n: ¡Imposible...!", "en_ref": "$n: No way...!"}
+{"id": 31685, "en": "$n: ¡Imposible...!", "en_ref": "$n: No way...!"}
 {"id": 31686, "en_ref": "$n: (Us having to fight each other... I won't\naccept something so absurd!)"}
 {"id": 31687, "en_ref": "$n: (Us having to fight each other... I refuse to\naccept something so absurd!)"}
 {"id": 31688, "en_ref": "$n: (Us having to fight each other... I won't\naccept something so absurd!)"}
@@ -31965,7 +31965,7 @@
 {"id": 31964, "en_ref": "Tashiro: Very well, we'll concentrate our attacks on\nenemies along our course and force our way through the\ncenter of the enemy fleet!!"}
 {"id": 31965, "en_ref": "Noriko: At this rate, Jung and the others... Jung and the\nothers...!!"}
 {"id": 31966, "en_ref": "Ohta: Takaya."}
-{"id": 31967, "en_ref": "Noriko: Coach..."}
+{"id": 31967, "en": "Noriko: Entrenador...", "en_ref": "Noriko: Coach..."}
 {"id": 31968, "en_ref": "Ohta: Are you okay with this?"}
 {"id": 31969, "en": "Noriko: !?", "en_ref": "Noriko: !?"}
 {"id": 31970, "en_ref": "Kazumi: Coach, what are you...!?"}
@@ -32141,7 +32141,7 @@
 {"id": 32140, "en_ref": "Vice Captain: They're intact. But...!"}
 {"id": 32141, "en_ref": "Noriko: At this rate, Jung and the others... Jung and the\nothers...!!"}
 {"id": 32142, "en_ref": "Ohta: Takaya."}
-{"id": 32143, "en_ref": "Noriko: Coach..."}
+{"id": 32143, "en": "Noriko: Entrenador...", "en_ref": "Noriko: Coach..."}
 {"id": 32144, "en_ref": "Ohta: Are you okay with this?"}
 {"id": 32145, "en": "Noriko: !?", "en_ref": "Noriko: !?"}
 {"id": 32146, "en_ref": "Kazumi: Coach, what are you...!?"}
