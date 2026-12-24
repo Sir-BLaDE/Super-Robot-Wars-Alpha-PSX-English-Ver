@@ -1,105 +1,105 @@
-#335 Space Monster Fast
-Space's immune system: they nest in stars and wipe out a bacteria called intelligent life, the foe of all thinking beings.
-A nimble cruiser-class type. Its wing-like back parts are radiators, and it can raise a gravity shield.
-#336 Space Monster Lander
-Space's immune system: they nest in stars and wipe out a bacteria called intelligent life, the foe of all thinking beings.
-They sense VDW (Vanishing Drive Waves) from warps and charge straight toward them, destroying all in their path. To human eyes they act with strategy and tactics, but it seems to be instinct, not intent.
-A Lander carries 30 to 40 Soldiers inside; it drives its tip into the enemy to send them in. That is its only purpose, so it charges at full speed once it finds a foe. In episode 6, its short-range warp put the Eltreum fleet in peril.
-#337 Space Monster Mixed
-Space's immune system: they nest in stars and wipe out a bacteria called intelligent life, the foe of all thinking beings.
-The Mixed Type combines the strengths of many cruiser-class monsters, superior in every way, but rare. The first tough foe Gunbuster met, it fought at near light speed and was smashed by the Buster Collider.
-#338 Space Monster Fusion
-Space's immune system: they nest in stars and wipe out a bacteria called intelligent life, the foe of all thinking beings.
-The Fusion Monster splits in two and crushes its target between the halves. Their joining faces are mirror-like, reflecting even Gunbuster's Buster Beam.
-#339 EVA-01
-Formally the Multipurpose Humanoid Decisive Weapon, Artificial Human Evangelion Unit-01. An anti-Angel weapon built by the special agency NERV over 14 years at vast cost; Unit-01 is the test type. It has an A.T. Field (ABSOLUTE TERROR FIELD), an absolute physical barrier, and is piloted by motherless 14-year-olds called Children. It runs on power fed by an umbilical cable, which can be cut in an emergency (leaving about 5 minutes of activity).
-Unit-01, piloted by Shinji Ikari, holds more mysteries than other Evas, like restarting past its limit and going berserk. It has a red sphere called a core (Angels have one too). In the movie, the Spear of Longinus pierces this core and Unit-01 becomes the Tree of Life. In TV episode 19, fighting the 14th Angel Zeruel, it absorbed an S2 (SUPER SOLENOID) Engine, so it should no longer need its umbilical cable.
-The Magoroku Exterminate Sword and Counter Sword exist only in design notes, never in the anime.
-The Eva's official height is 40.0 to 200.0 m, and weight 700 to 96,000 t.
-#340 EVA-01 (Berserk)
-EVA-01 gone berserk, a mysterious state seen only in Unit-01. It mostly triggers when all seems lost, beyond even Shinji's control. Berserk, Unit-01 is savage, destroying its foes utterly. It can also regenerate, once restoring a severed arm on its own. In TV episode 18 it seems to have been forced berserk by the Dummy System, modeled on Rei Ayanami's personality.
-#341 EVA-00
-The world's first Evangelion, a prototype of Units 01, 02 and the rest. It seems it was never meant for combat, so it cannot use most equipment. It went berserk in its activation test and was frozen in special bakelite. Several Unit-00s seem to have been built before one actually activated. The Evas' height and weight were first set when they were cast in the Super Robot Wars series.
-#342 EVA-00 Kai
-EVA-00, wrecked in Operation Yashima, rebuilt with the same arms as the other Evas and repainted blue. Based on the test-type Unit-00, it rarely fought at the front, and mostly gave rear support. In the anime it was destroyed fighting the 16th Angel Armisael and left scrapped.
-#343 EVA-02
-A production model Evangelion built from Units 00 and 01 data, the first meant for real combat. Designed in Japan; final assembly and activation tests were in Germany. Asuka calls it "the real Evangelion." Its full power showed in the movie's battle with the nine Mass Produced Evas, but...
-#344 EVA-03
-The production model Evangelion after Unit-02, piloted by Toji Suzuhara, the Fourth Child. Shipped to Japan from NERV's 1st Branch in America, it was taken over by the 13th Angel Bardiel, with Toji aboard, in its activation test at the Matsushiro 2nd Test Site.
-It is written "3" not "San" in Japanese because it was built in America.
-#345 3rd Angel Sachiel
-The third Angel identified. The first to appear in 15 years since Second Impact in Antarctica, and the first Angel Unit-01 fought. In the TV series an N2 mine badly damaged it, but it regenerated into a second version with two faces.
-#346 4th Angel Shamshel
-The fourth Angel identified. It appeared three weeks after Sachiel and fought Unit-01. Its core was destroyed and it stopped, but its body stayed almost intact, and NERV took it as a sample.
-#347 5th Angel Ramiel
-The fifth Angel identified. Shaped like an octahedron, it fires a powerful particle beam at anyone who nears. To beat it, NERV used the Eva positron rifle, drawing power from all of Japan.
-#348 6th Angel Gaghiel
-The sixth Angel identified. An aquatic Angel that attacked the U.N. fleet carrying Unit-02. Over 500 m long, yet agile in the water.
-#349 7th Angel Israfel
-The seventh Angel identified.
-Cut in half by Unit-02, it split into two bodies, A and B (as a many-celled organism divides into many), and beat Units 01 and 02.
+#335 Monstruo Espacial Veloz
+Son las defensas del espacio: anidan en estrellas y acaban con unas bacterias llamadas vida inteligente.
+Es un tipo crucero muy ágil. Lo que parecen alas en la espalda son radiadores, y puede crear un escudo de gravedad.
+#336 Monstruo Espacial Lancha
+Son las defensas del espacio: anidan en estrellas y acaban con unas bacterias llamadas vida inteligente, enemigos de todo ser que piensa.
+Notan las ondas VDW (Vanishing Drive Waves) de los saltos y van derechos hacia ellas, destruyendo todo a su paso. A ojos humanos tienen estrategia y táctica, pero parece que es solo instinto.
+La Lancha lleva dentro de 30 a 40 Soldados, y clava la punta en el enemigo para meterlos. Es su único fin, así que en cuanto ve uno embiste a toda velocidad. En el episodio 6, su salto a corta distancia puso en peligro a la flota de la Eltreum.
+#337 Monstruo Espacial Mixto
+Son las defensas del espacio: anidan en estrellas y acaban con unas bacterias llamadas vida inteligente.
+El Mixto une lo mejor de muchos tipos crucero y es superior en todo, pero raro. Primer rival duro de Gunbuster, luchó casi a la velocidad de la luz, y lo aplastó el Colisionador Buster.
+#338 Monstruo Espacial Fusión
+Son las defensas del espacio: anidan en estrellas y acaban con unas bacterias llamadas vida inteligente.
+Este se parte en dos y aplasta al blanco entre las mitades. Sus caras interiores son como espejos, y reflejan hasta el Rayo Buster de Gunbuster.
+#339 EVA Unidad 01
+Oficialmente, arma humanoide polivalente definitiva, el humano artificial Evangelion Unidad 01. Arma contra los Ángeles que la agencia especial NERV hizo en 14 años con un gasto enorme; la Unidad 01 es la de pruebas. Tiene Campo AT (ABSOLUTE TERROR FIELD), una barrera física absoluta, y la pilotan los Niños, chicos de 14 años sin madre. Recibe la energía por el cable umbilical, que se puede soltar en una emergencia (y quedan unos 5 minutos).
+La Unidad 01, de Shinji Ikari, guarda más misterios que las demás: se mueve sin energía y pierde el control. Tiene una esfera roja, el núcleo (los Ángeles también). En la película, la Lanza de Longinos lo atraviesa y la Unidad 01 se vuelve el Árbol de la Vida. En el episodio 19 de la serie, contra Zeruel, el decimocuarto Ángel, absorbió un Motor S2 (SUPER SOLENOID), así que ya no debería necesitar el cable.
+La Espada Magoroku E y la Espada de Réplica solo están en notas de diseño, y no salen en el anime.
+Oficialmente mide de 40 a 200 m y pesa de 700 a 96.000 toneladas.
+#340 EVA Unidad 01 (Descontrol)
+EVA-01 fuera de control, un estado misterioso que solo se ve en la Unidad 01. Suele pasar cuando todo parece perdido, y ni Shinji puede pararlo. Así es salvaje y destroza del todo al enemigo. También se regenera: una vez recuperó sola un brazo cortado. En el episodio 18 de la serie parece que lo forzó el Dummy Plug, basado en la personalidad de Rei Ayanami.
+#341 EVA Unidad 00
+Primera Evangelion del mundo, prototipo de las Unidades 01, 02 y demás. Parece que no se hizo para luchar, y no puede usar casi ningún equipo. Perdió el control al activarla y la congelaron en baquelita especial. Parece que se hicieron varias Unidades 00 hasta que una se activó. La altura y el peso de las EVA se fijaron por primera vez para salir en Super Robot Wars.
+#342 EVA Unidad 00 Kai
+La EVA-00, destrozada en la Operación Yashima, rehecha con las armas de las demás y pintada de azul. Como era de pruebas, apenas luchó delante, y solía apoyar desde atrás. En el anime quedó destruida contra Armisael, el decimosexto Ángel, y no se reparó.
+#343 EVA Unidad 02
+Evangelion de producción, hecha con datos de las Unidades 00 y 01, la primera pensada para el combate real. Se diseñó en Japón, y se montó y probó en Alemania. Asuka la llama "la verdadera Evangelion". Todo su poder se vio en la película, contra las nueve EVA de serie, pero...
+#344 EVA Unidad 03
+Evangelion de producción, siguiente a la Unidad 02, con Toji Suzuhara, el Cuarto Niño, de piloto. Llegó a Japón desde la primera rama de NERV en Estados Unidos, y Bardiel, el decimotercer Ángel, la tomó con Toji dentro en la prueba de activación de Matsushiro.
+En japonés su "3" va en cifra, no en letra, porque se hizo en Estados Unidos.
+#345 Ángel 3: Sachiel
+Tercer Ángel identificado. El primero en 15 años, desde el Segundo Impacto en la Antártida, y el primero con el que luchó la Unidad 01. En la serie, una mina N2 lo dañó mucho, pero se regeneró con dos caras.
+#346 Ángel 4: Shamshel
+Cuarto Ángel identificado. Llegó tres semanas después de Sachiel y luchó con la Unidad 01. Paró al destruirse su núcleo, pero su cuerpo quedó casi entero, y NERV lo estudió.
+#347 Ángel 5: Ramiel
+Quinto Ángel identificado. Es un octaedro que dispara un potente rayo de partículas a quien se acerca. Para vencerlo, NERV usó el rifle de positrones con la energía de todo Japón.
+#348 Ángel 6: Gaghiel
+Sexto Ángel identificado. Acuático, atacó la flota de la ONU que llevaba la Unidad 02. Mide más de 500 m, pero es ágil en el agua.
+#349 Ángel 7: Israfel
+Séptimo Ángel identificado.
+La Unidad 02 lo cortó por la mitad y se dividió en dos, A y B (como quien separa un ser pluricelular), que vencieron a las Unidades 01 y 02.
 #350 Israfel (A)
-One half of the split 7th Angel Israfel. Halted by the U.N. forces' attack, it healed itself and attacked Tokyo-3 again. To strike the cores of A and B at once (the unison attack), Shinji and Asuka trained with a dance.
+Una de las mitades de Israfel, el séptimo Ángel. Lo frenó el ataque de la ONU, pero se curó solo y volvió a Tokio-3. Para dar a la vez en los núcleos de A y B, Shinji y Asuka ensayaron un baile, y así hicieron el ataque al unísono.
 #351 Israfel (B)
-One half of the split 7th Angel Israfel. Halted by the U.N. forces' attack, it healed itself and attacked Tokyo-3 again. It can also merge back into one.
-#352 9th Angel Matarael
-The ninth Angel identified. When it came, someone had cut NERV HQ's power, shutting it down. The battle was also the first to send out all three Evas at once. The eye-like pattern on its underside oozes acid that melted NERV HQ's special armor, but its defense seemed weak; pallet rifle fire at its core killed it.
-#353 13th Angel Bardiel
-The thirteenth Angel identified. Hidden in a thunderhead, it touched EVA-03 en route to the Matsushiro Test Site. Just after the activation test, it took over Unit-03 with Toji aboard, and was declared an Angel. It beat Units 00 and 02, but Unit-01 on the Dummy System destroyed it.
-#354 14th Angel Zeruel
-The fourteenth Angel identified. It broke into the GeoFront and, stronger than any Angel before, beat Units 02 and 00. It then fought the berserk Unit-01 and was devoured.
+Una de las mitades de Israfel, el séptimo Ángel. Lo frenó el ataque de la ONU, pero se curó solo y volvió a Tokio-3. También puede volver a unirse.
+#352 Ángel 9: Matarael
+Noveno Ángel identificado. Llegó cuando alguien había cortado la luz de la sede de NERV. Fue también el primer combate con tres EVA a la vez. Por la especie de ojo de abajo suelta un ácido que fundió el blindaje de la sede, pero se defiende mal: bastó dispararle al núcleo con el Rifle Pallet.
+#353 Ángel 13: Bardiel
+Decimotercer Ángel identificado. Oculto en una nube de tormenta, tocó la EVA-03 camino de Matsushiro. Tras la prueba de activación la tomó con Toji dentro, y se la declaró Ángel. Venció a las Unidades 00 y 02, pero la 01, con el Dummy Plug, la destruyó.
+#354 Ángel 14: Zeruel
+Decimocuarto Ángel identificado. Entró en el GeoFront y, más fuerte que ninguno, venció a las Unidades 02 y 00. Luego la 01 perdió el control y lo devoró.
 #355 Kaworu Nagisa
-The Fifth Child, sent by SEELE. Like Rei Ayanami, his past is a total mystery. He can change his sync ratio at will, astonishing the NERV staff. He reaches out to Shinji, whose heart opens to his honesty and kindness. But he is Tabris, the 17th Angel sent by SEELE, and he invades Terminal Dogma with the unmanned Unit-02. He died by his own wish, crushed in the hand of Shinji's Unit-01.
-Famously, joining the kanji "shi" and "sha" of episode 24's title, "The Final Messenger," makes his surname, Nagisa.
-#356 Mass Production EVA
-Eva series units sent to NERV HQ by SEELE, the secret group running the Human Instrumentality Project, to stop Gendo from pursuing it off their schedule. Nine exist. Unlike earlier Evas, they come standard with flight and S2 Engines. They are run by Dummy Plugs, which seem to hold Kaworu Nagisa's data.
-#357 Mass Production EVA
-Flight mode, with wings from its back. Their circling descent on NERV HQ recalls a certain ninja team.
+Quinto Niño, enviado por SEELE. Como el de Rei Ayanami, su pasado es un misterio. Cambia a voluntad su tasa de sincronización, para asombro de NERV. Busca a Shinji, que se abre a su sinceridad y su bondad. Pero es Tabris, el decimoséptimo Ángel, y entra en el Dogma Terminal con la Unidad 02 sin piloto. Murió porque quiso, aplastado en la mano de la Unidad 01 de Shinji.
+Es famoso que si se juntan los caracteres "shi" y "sha" del título del episodio 24, "El último mensajero", sale su apellido, Nagisa.
+#356 EVA de Serie
+EVA que SEELE, el grupo secreto tras el Proyecto de Complementación Humana, envió a la sede de NERV para que Gendo no siguiera por su cuenta. Son nueve. A diferencia de las anteriores, vuelan y llevan Motor S2 de serie. Las mueven Dummy Plugs, que parecen tener datos de Kaworu Nagisa.
+#357 EVA de Serie
+Modo de vuelo, con alas en la espalda. Su descenso en círculo sobre la sede de NERV recuerda a cierto grupo ninja.
 #358 Macross
-A space battleship rebuilt over 10 years by the U.N. Government and U.N. Forces, who learned of interstellar war and aliens from an alien ship that fell on South Ataria Island in 1999. First called ASS-1 (Alien Star Ship), it was then named SDF-1 (SUPER DIMENSION FORTRESS) Macross.
-A huge ship over 1 km long, it docks with the VF-1 Valkyrie carriers Armd-1 and Armd-2 (in the TV series, the attack carrier Daedalus and assault ship Prometheus). But it is a mass of Overtechnology, with many unknown areas (sealed blocks) even after the refit.
-In the TV series the Macross was a booby trap sent to Earth by the Supervision Army against the Zentradi; in the movie it seems to have been a mid-size Meltrandi gunship.
-In the TV series, after its first fold failed at South Ataria, it took in the island's buildings and made a city inside; in the movie it was also meant as an emigrant ship, so the city seems to have been there from the start.
+Acorazado espacial que el Gobierno y las Fuerzas de la ONU reformaron en 10 años. Supieron de los alienígenas y sus guerras por una nave que cayó en la isla de Ataria del Sur en 1999. Primero la llamaron ASS-1 (Alien Star Ship), y luego SDF-1 (SUPER DIMENSION FORTRESS) Macross.
+Mide más de 1 km y se une a la Armd-1 y la Armd-2, portanaves de VF-1 Valkyrie (en la serie, el portanaves Daedalus y la nave de asalto Prometheus). Pero es un cúmulo de Overtechnology, y aun reformada tiene muchas zonas sin conocer.
+En la serie era una trampa que el Ejército de Supervisión mandó a la Tierra contra los Zentradi; en la película parece que fue una nave cañonera mediana de las Meltrandi.
+En la serie, tras fallar el primer pliegue en Ataria del Sur, metió dentro los edificios de la isla e hizo una ciudad; en la película era también para emigrar, y parece que la ciudad estaba desde el principio.
 #359 Macross
-The Macross after transforming, able to fire its main gun. On its first fold (warp), the energy pipes linking engine and main gun vanished, so it rearranged its hull blocks into this form to reconnect them. This is called the Trans-Formation. This form is an irregular one; its main reaction engines, now its legs, cannot drive it forward, so it is slower. It also affects the city inside, so citizens are warned before it transforms.
-But besides the main gun, it can use pinpoint barriers for melee unfit for a battleship, so its overall power rises. The game's "Armd Attack" is the TV series' "Daedalus Attack."
+La Macross transformada, capaz de disparar el cañón principal. En el primer pliegue (salto) desapareció la conexión entre este y el motor, así que recolocó los bloques del casco para unirlos. Es la llamada Trans-Formación. Es una forma irregular: los motores principales son ahora las piernas y no empujan hacia delante, así que va más lenta. También afecta a la ciudad de dentro, y se avisa antes a la gente.
+Pero además del cañón puede luchar cuerpo a cuerpo con barreras puntuales, algo raro en un acorazado, y en conjunto gana poder. El "Ataque ARMD" del juego es el "Daedalus Attack" de la serie.
 #360 VF-1A Fighter
-The air combat/cruise form of the VF-1A Valkyrie, a transformable anti-alien fighter the U.N. Forces built with Macross Overtechnology. Called Fighter or F mode. Its reaction engines need no propellant, for nearly unlimited range. Main arms: the belly gun pod and the laser gun that is its head in Battroid form. Hikaru's colors in the movie.
+Forma de vuelo del VF-1A Valkyrie, caza transformable contra alienígenas de la ONU, hecho con la Overtechnology de la Macross. Es el Fighter o modo F. Sus motores no necesitan combustible, y su autonomía es casi infinita. Armas: el Gun Pod del vientre y el láser que en Battroid es la cabeza. Colores de Hikaru en la película.
 #361 VF-1A GERWALK
-The ground combat/cruise form of the VF-1A Valkyrie, a transformable anti-alien fighter the U.N. Forces built with Macross Overtechnology. Called GERWALK or G mode. First meant for VTOL landing, it was adopted as an official mode because hovering is faster over land than Battroid form and tires the pilot less. In this mode the gun pod is handheld. There is also a mode between Fighter and GERWALK, with the arms stowed and only the legs out. These colors are Hikaru's in the movie. The A type is the standard Valkyrie, the most numerous.
+Forma terrestre del VF-1A Valkyrie, caza transformable contra alienígenas de la ONU, hecho con la Overtechnology de la Macross. Es el GERWALK o modo G. Era para aterrizar en vertical, pero se hizo oficial porque flotando va más rápido que el Battroid y cansa menos al piloto. Así lleva el Gun Pod en la mano. También hay un modo entre Fighter y GERWALK, con las piernas fuera y los brazos guardados. Son los colores de Hikaru en la película. El tipo A es el normal, el más numeroso.
 #362 VF-1A Battroid
-The ground combat form of the VF-1A Valkyrie, a transformable anti-alien fighter the U.N. Forces built with Macross Overtechnology. Called Battroid or B mode. Built for melee with aliens nearly 10 times human size. It is also the ground form used after the Fighter wins air control, and does all sorts of work. Its small arm manipulators are precise enough for repair work. These colors are Hikaru's in the movie (unlike the TV series, he flew the A type from the start). The movie and TV A-type Battroids differ in head, arms and colors.
+Forma humanoide del VF-1A Valkyrie, caza transformable contra alienígenas de la ONU, hecho con la Overtechnology de la Macross. Es el Battroid o modo B. Es para luchar de cerca con alienígenas casi 10 veces mayores que un humano. También actúa en tierra cuando el Fighter domina el aire, y sirve para todo. Sus manos son tan precisas que hasta repara. Son los colores de Hikaru en la película (donde lleva el tipo A desde el principio, no como en la serie). El de la serie y el de la película cambian en cabeza, brazos y color.
 #363 VF-1A(S) Fighter
-The air combat/cruise form of the VF-1A Valkyrie with Super Pack, called the Super Valkyrie. The Super Pack is optional gear that extends range in space and boosts mobility, firepower and armor, and can be jettisoned from the cockpit. These colors are Hikaru's. The pack differs in shape from the TV series' Super Valkyrie.
+Forma de vuelo del VF-1A Valkyrie con el Super Pack, el Super Valkyrie. El Super Pack da más autonomía en el espacio, agilidad, potencia y blindaje, y se puede soltar desde la cabina. Son los colores de Hikaru. El Super Pack no es igual que el de la serie.
 #364 VF-1A(S) GERWALK
-The ground combat/cruise form of the VF-1A Valkyrie with Super Pack. These colors are Hikaru's in the movie.
+Forma terrestre del VF-1A Valkyrie con el Super Pack. Son los colores de Hikaru en la película.
 #365 VF-1A(S) Battroid
-The ground combat form of the VF-1A Valkyrie with Super Pack. The large back boosters and verniers all over greatly boost its mobility. These colors are Hikaru's in the movie.
+Forma humanoide del VF-1A Valkyrie con el Super Pack. Los grandes propulsores lo hacen mucho más ágil. Son los colores de Hikaru en la película.
 #366 VF-1A Fighter
-The air combat/cruise form of the VF-1A Valkyrie. These colors are Max's in the movie.
+Forma de vuelo del VF-1A Valkyrie. Son los colores de Max en la película.
 #367 VF-1A GERWALK
-The ground combat/cruise form of the VF-1A Valkyrie. These colors are Max's in the movie.
+Forma terrestre del VF-1A Valkyrie. Son los colores de Max en la película.
 #368 VF-1A Battroid
-The ground combat form of the VF-1A Valkyrie. These colors are Max's in the movie.
+Forma humanoide del VF-1A Valkyrie. Son los colores de Max en la película.
 #369 VF-1A(S) Fighter
-The air combat/cruise form of the VF-1A Valkyrie with Super Pack. These colors are Max's. In the movie, Max later switches to an S type (used in his duel with Milia).
+Forma de vuelo del VF-1A Valkyrie con el Super Pack. Son los colores de Max. En la película pasa luego a un tipo S (con el que se bate con Milia).
 #370 VF-1A(S) GERWALK
-The ground combat/cruise form of the VF-1A Valkyrie with Super Pack. These colors are Max's, seen in the movie's opening battle.
+Forma terrestre del VF-1A Valkyrie con el Super Pack. Son los colores de Max, y sale en el primer combate de la película.
 #371 VF-1A(S) Battroid
-The ground combat form of the VF-1A Valkyrie with Super Pack. These colors are Max's in the movie.
+Forma humanoide del VF-1A Valkyrie con el Super Pack. Son los colores de Max en la película.
 #372 VF-1A Fighter
-The air combat/cruise form of the VF-1A Valkyrie. These colors are Kakizaki's in the movie.
+Forma de vuelo del VF-1A Valkyrie. Son los colores de Kakizaki en la película.
 #373 VF-1A GERWALK
-The ground combat/cruise form of the VF-1A Valkyrie. These colors are Kakizaki's in the movie.
+Forma terrestre del VF-1A Valkyrie. Son los colores de Kakizaki en la película.
 #374 VF-1A Battroid
-The ground combat form of the VF-1A Valkyrie. These colors are Kakizaki's in the movie.
+Forma humanoide del VF-1A Valkyrie. Son los colores de Kakizaki en la película.
 #375 VF-1A(S) Fighter
-The air combat/cruise form of the VF-1A Valkyrie with Super Pack. These colors are Kakizaki's in the movie.
+Forma de vuelo del VF-1A Valkyrie con el Super Pack. Son los colores de Kakizaki en la película.
 #376 VF-1A(S) GERWALK
-The ground combat/cruise form of the VF-1A Valkyrie with Super Pack. These colors are Kakizaki's in the movie.
+Forma terrestre del VF-1A Valkyrie con el Super Pack. Son los colores de Kakizaki en la película.
 #377 VF-1A(S) Battroid
-The ground combat form of the VF-1A Valkyrie with Super Pack. These colors are Kakizaki's in the movie.
+Forma humanoide del VF-1A Valkyrie con el Super Pack. Son los colores de Kakizaki en la película.
 #378 VF-1J Valkyrie F
-The air combat/cruise form of the VF-1J Valkyrie, a transformable anti-alien fighter the U.N. Forces built with Macross Overtechnology. Called Fighter or F mode. Its powerful reaction engines need no propellant, giving it nearly unlimited range. Its main arms are the gun pod under its body and the laser gun on its head in Battroid form. Hikaru's first Valkyrie on TV was not this J but the two-seat D trainer.
+Forma de vuelo del VF-1J Valkyrie, caza transformable contra alienígenas de la ONU, hecho con la Overtechnology de la Macross. Es el Fighter o modo F. Sus potentes motores no necesitan combustible, y su autonomía es casi infinita. Sus armas son el Gun Pod del vientre y el láser que en Battroid es la cabeza. El primer Valkyrie de Hikaru en la serie no fue este, sino un tipo D biplaza de entrenamiento.
 #379 VF-1J Valkyrie G
-The ground combat/cruise form of the VF-1J Valkyrie, a transformable anti-alien fighter the U.N. Forces built with Macross Overtechnology. Called GERWALK or G mode. First meant for VTOL landing, it was adopted as an official mode because hovering is faster over land than Battroid form and tires the pilot less. In this mode the gun pod is handheld. There is also a mode between Fighter and GERWALK, with the arms stowed and only the legs out.
+Forma terrestre del VF-1J Valkyrie, caza transformable contra alienígenas de la ONU, hecho con la Overtechnology de la Macross. Es el GERWALK o modo G. Era para aterrizar en vertical, pero se hizo oficial porque flotando va más rápido que el Battroid y cansa menos al piloto. Así lleva el Gun Pod en la mano. También hay un modo entre Fighter y GERWALK, con las piernas fuera y los brazos guardados.

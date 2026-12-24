@@ -427,7 +427,7 @@ S2機関 || Motor S2 || Mot.S2 ||
 総ﾀｰﾝ数 || Turnos ||  ||
 資金 || Fondos || $ ||
 運動性 || Movilidad || Movil. ||
-装甲 || Blindaje || Blind. ||
+装甲 || Blind. || Blind. ||
 限界 || Límite ||  ||
 費用 || Coste ||  ||
 残金 || Quedan ||  ||
@@ -950,7 +950,7 @@ HPを全回復。\n使い捨て。 || Recupera todos los HP.\nUn solo uso. || HP
 登場作品 || Serie ||  ||
 全長 || Altura ||  ||
 重量 || Peso ||  ||
-収録率 || Completado || Hecho ||
+収録率 || Visto || Visto ||
 ﾏｼﾞﾝｶﾞｰZ発進 || Despegue de Mazinger Z ||  ||
 ﾁｪﾝｼﾞ! ｹﾞｯﾀｰﾛﾎﾞ || ¡Change! Getter Robo ||  ||
 ﾚｯﾂ･ｺﾝﾊﾞｲﾝ || Let's Combine ||  ||
@@ -979,7 +979,7 @@ EVA初号機、ﾘﾌﾄ･ｵﾌ || Unidad 01, despegue ||  ||
 陸@SNDU:0x801130ec || Tie\s ||  ||
 
 # Pantalla Parts: columnas restantes / total
-残 || Rest ||  ||
+残 || Res ||  ||
 総 || Tot ||  ||
 # Resumen de unidad en el mapa (#285): abreviatura de espíritu = 1 kanji → 3 letras (columna de 0x18 px, VWF). Orden = índice de espíritu 0–16
 熱 || Cor ||  ||

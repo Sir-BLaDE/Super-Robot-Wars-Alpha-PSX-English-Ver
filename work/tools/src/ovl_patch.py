@@ -38,6 +38,9 @@ def encode(s):
 SOFT_MAX = 64   # bytes máximos entre el lui y un addiu/ori alcanzado tras un salto
 
 
+IMIS_LEJANO = (0xAC440000, 0x3C10800F, 0x8E047B8C, 0x00000000, 0x90830267, 0x00000000, 0x10600004)
+
+
 def scan_refs(d, base):
     """dirección → [(tipo, offset, extra)]: ('ptr', off, None) o ('code', off_addiu, (op, off_lui))."""
     out = collections.defaultdict(list)
@@ -61,6 +64,10 @@ def scan_refs(d, base):
             out[v].append(('code', i * 4, (op, soft[rs][1])))
         if op in (0x02, 0x03) or (op == 0 and (w & 0x3F) in (8, 9)):   # j/jal/jr/jalr: los lui dejan de valer
             hi = {}
+    k = 0x800E6400 - 0x800D61D8   # IMIS: el lui de este addiu está en el delay slot de un salto lejano
+    if base == 0x800D61D8 and k // 4 < n and ws[k // 4 - 7:k // 4] == IMIS_LEJANO and ws[k // 4] >> 16 == 0x2445:
+        lo = ws[k // 4] & 0xFFFF
+        out[0x800D0000 + lo].append(('code', k, (0x09, None)))
     return out
 
 

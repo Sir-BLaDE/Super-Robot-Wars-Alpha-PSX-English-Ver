@@ -991,7 +991,7 @@
 {"id": 990, "en": "Hayato: ¡Ryo! ¡Musashi! ¡Habéis llegado!", "en_ref": "Hayato: \"Ryo! Musashi! You made it!\""}
 {"id": 991, "en": "Ryoma: Nos avisó el general Oka. ¡Perdonad el retraso!", "en_ref": "Ryoma: \"We got a call from General Oka.\nSorry we're late!\""}
 {"id": 992, "en": "Koji: ¡Gracias! ¡Con el Robot Getter aquí me quedo mucho\nmás tranquilo!", "en_ref": "Koji: \"Thanks! Having Getter Robo with us is\nreal reassuring!\""}
-{"id": 993, "en": "Musashi: ¡Muy bien, a los enemigos del agua los mando yo\na volar con la Daisetsuzan Oroshi de Getter-3!", "en_ref": "Musashi: \"Alright, any enemies in the water are gettin'\ntossed by Getter-3's Daisetsuzan Oroshi!!\""}
+{"id": 993, "en": "Musashi: ¡Muy bien, a los enemigos del agua los mando yo\na volar con la Tormenta Daisetsuzan de Getter-3!", "en_ref": "Musashi: \"Alright, any enemies in the water are gettin'\ntossed by Getter-3's Daisetsuzan Oroshi!!\""}
 {"id": 994, "en": "Ashler: Excelente, la entrega ha concluido.", "en_ref": "Ashura: \"Excellent, the transfer is complete.\""}
 {"id": 995, "en": "M'Quve: Entonces nos retiramos. Debemos reunirnos con\nel grueso de la flota, que va hacia la isla de Ataria del\nSur...", "en_ref": "M'Quve: \"Then we shall take our leave.\nWe must rendezvous with our main force\nheading for South Ataria Island...\""}
 {"id": 996, "en": "M'Quve: Daremos buen uso al objeto.", "en_ref": "M'Quve: \"We will put the item to good use.\""}
@@ -1064,7 +1064,7 @@
 {"id": 1063, "en": "Hayato: ¡Ryo! ¡Musashi! ¡Habéis venido!", "en_ref": "Hayato: Ryo! Musashi! You came!"}
 {"id": 1064, "en": "Ryoma: Nos avisó el general Oka. ¡Perdonad el retraso!", "en_ref": "Ryoma: We got a call from General Oka.\nSorry we're late!"}
 {"id": 1065, "en": "Koji: ¡Gracias! ¡Tener al Robot Getter de nuestro lado es\nuna ayuda enorme!", "en_ref": "Koji: Thanks! Having Getter Robo on our side\nis a huge help!"}
-{"id": 1066, "en": "Musashi: ¡Muy bien! ¡A los enemigos del agua los saco yo\nvolando con la Daisetsuzan Oroshi de Getter-3!", "en_ref": "Musashi: All right! I'll toss those underwater enemies\nright out with Getter-3's Daisetsuzan Oroshi!!"}
+{"id": 1066, "en": "Musashi: ¡Muy bien! ¡A los enemigos del agua los saco yo\nvolando con la Tormenta Daisetsuzan de Getter-3!", "en_ref": "Musashi: All right! I'll toss those underwater enemies\nright out with Getter-3's Daisetsuzan Oroshi!!"}
 {"id": 1067, "en": "Ashler: Bien, la entrega ha concluido.", "en_ref": "Ashura: Good, the transfer is complete."}
 {"id": 1068, "en": "M'Quve: Entonces, nos retiramos. Debemos reunirnos con\nla flota principal, que va hacia la isla de Ataria del Sur...", "en_ref": "M'Quve: We will take our leave here, then.\nWe must rendezvous with the main fleet\nheading for South Ataria Island..."}
 {"id": 1069, "en": "M'Quve: Daremos buen uso al objeto.", "en_ref": "M'Quve: We will put the item to good use."}
@@ -1594,14 +1594,14 @@
 {"id": 1593, "en": "$n: No obstante, si el enemigo es inferior a\nnosotros, rara vez acertará. Y aunque acierte, el daño\nserá leve.", "en_ref": "$n: However, if the enemy's stats are lower\nthan ours, their attacks will rarely connect.\nAnd even if they do, the damage will be minor."}
 {"id": 1594, "en": "$n: Pero si sus capacidades son menores que\nlas nuestras, no creo que nos den mucho... Y si nos dan,\nno nos harán mucho daño.", "en_ref": "$n: But if their stats are lower than ours,\nthey probably won't hit us very much... And even\nif they do, we won't take a lot of damage."}
 {"id": 1595, "en": "$n: Pero si son peores que nosotros, ¡fallarán\nseguro! Y aunque acierten, ¡tampoco dolerá tanto!", "en_ref": "$n: But if their stats are lower than ours,\nthey'll totally miss! And even if they do hit,\nit won't hurt that much anyway!"}
-{"id": 1596, "en": "$n: Además, parece que el Huckebein Mk-II lleva\nun sistema de defensa especial llamado \"Muro\nGravitatorio\".", "en_ref": "$n: Plus, it looks like the Huckebein Mk-II has a\nspecial defense system called a \"Gravity Wall.\""}
-{"id": 1597, "en": "$n: Asimismo, el Huckebein Mk-II parece\nequipado con un sistema de defensa especial, el \"Muro\nGravitatorio\".", "en_ref": "$n: Furthermore, the Huckebein Mk-II appears\nto be equipped with a special defense system\nknown as a \"Gravity Wall.\""}
-{"id": 1598, "en": "$n: También parece que el Huckebein Mk-II tiene\nun sistema de defensa especial llamado \"Muro\nGravitatorio\".", "en_ref": "$n: Also, it looks like the Huckebein Mk-II has a\nspecial defense system called a \"Gravity Wall.\""}
-{"id": 1599, "en": "$n: Y encima, parece que el Huckebein Mk-II va\nequipado con una defensa especial llamada \"Muro\nGravitatorio\".", "en_ref": "$n: Plus, looks like the Huckebein Mk-II's packin'\na special defense system called a \"Gravity Wall.\""}
-{"id": 1600, "en": "$n: Parece que el Huckebein Mk-II también tiene\nun sistema de defensa especial llamado \"Muro\nGravitatorio\".", "en_ref": "$n: It also seems the Huckebein Mk-II has a\nspecial defense system called a \"Gravity Wall.\""}
-{"id": 1601, "en": "$n: También parece que el Huckebein Mk-II está\nequipado con una defensa especial llamada \"Muro\nGravitatorio\".", "en_ref": "$n: Also, it seems the Huckebein Mk-II\nis equipped with a special defense system\ncalled a \"Gravity Wall.\""}
-{"id": 1602, "en": "$n: Esto, y parece que el Huckebein Mk-II tiene\nun sistema de defensa especial llamado \"Muro\nGravitatorio\"...", "en_ref": "$n: Um, it also looks like the Huckebein Mk-II\nhas a special defense system called a \"Gravity Wall\"..."}
-{"id": 1603, "en": "$n: ¡Y encima, parece que el Huckebein Mk-II\ntiene una defensa superespecial llamada \"Muro\nGravitatorio\"!", "en_ref": "$n: Plus, it looks like the Huckebein Mk-II has a\nsuper special defense system called a \"Gravity Wall\"!"}
+{"id": 1596, "en": "$n: Además, parece que el Huckebein Mk-II lleva\nun sistema de defensa especial llamado \"Muro de\nGravedad\".", "en_ref": "$n: Plus, it looks like the Huckebein Mk-II has a\nspecial defense system called a \"Gravity Wall.\""}
+{"id": 1597, "en": "$n: Asimismo, el Huckebein Mk-II parece\nequipado con un sistema de defensa especial, el \"Muro\nde Gravedad\".", "en_ref": "$n: Furthermore, the Huckebein Mk-II appears\nto be equipped with a special defense system\nknown as a \"Gravity Wall.\""}
+{"id": 1598, "en": "$n: También parece que el Huckebein Mk-II tiene\nun sistema de defensa especial llamado \"Muro de\nGravedad\".", "en_ref": "$n: Also, it looks like the Huckebein Mk-II has a\nspecial defense system called a \"Gravity Wall.\""}
+{"id": 1599, "en": "$n: Y encima, parece que el Huckebein Mk-II va\nequipado con una defensa especial llamada \"Muro de\nGravedad\".", "en_ref": "$n: Plus, looks like the Huckebein Mk-II's packin'\na special defense system called a \"Gravity Wall.\""}
+{"id": 1600, "en": "$n: Parece que el Huckebein Mk-II también tiene\nun sistema de defensa especial llamado \"Muro de\nGravedad\".", "en_ref": "$n: It also seems the Huckebein Mk-II has a\nspecial defense system called a \"Gravity Wall.\""}
+{"id": 1601, "en": "$n: También parece que el Huckebein Mk-II está\nequipado con una defensa especial llamada \"Muro de\nGravedad\".", "en_ref": "$n: Also, it seems the Huckebein Mk-II\nis equipped with a special defense system\ncalled a \"Gravity Wall.\""}
+{"id": 1602, "en": "$n: Esto, y parece que el Huckebein Mk-II tiene\nun sistema de defensa especial llamado \"Muro de\nGravedad\"...", "en_ref": "$n: Um, it also looks like the Huckebein Mk-II\nhas a special defense system called a \"Gravity Wall\"..."}
+{"id": 1603, "en": "$n: ¡Y encima, parece que el Huckebein Mk-II\ntiene una defensa superespecial llamada \"Muro de\nGravedad\"!", "en_ref": "$n: Plus, it looks like the Huckebein Mk-II has a\nsuper special defense system called a \"Gravity Wall\"!"}
 {"id": 1604, "en": "$n: Se activa solo cuando sube el Ánimo.\n¡Debería bloquear por completo el daño de los ataques\nnormales!", "en_ref": "$n: It kicks in automatically once your Will\ngoes up. It should completely block the damage\nfrom any normal enemy attack!"}
 {"id": 1605, "en": "$n: Se activa automáticamente al aumentar el\nÁnimo. Anula por completo el daño de los ataques\nconvencionales.", "en_ref": "$n: It activates automatically once Will\nincreases. It completely nullifies any damage\ntaken from standard enemy attacks."}
 {"id": 1606, "en": "$n: Se activa solo cuando sube el Ánimo.\nDebería anular el daño de los ataques enemigos\nnormales.", "en_ref": "$n: It activates automatically once your Will\ngoes up. It should nullify the damage from\nnormal enemy attacks."}
@@ -1758,14 +1758,14 @@
 {"id": 1757, "en": "$n: (Capturar el Gundam sin luchar...\nCiertamente, es una operación difícil...)", "en_ref": "$n: (Capture the Gundam without fighting...\nIt is certainly a difficult operation...)"}
 {"id": 1758, "en": "$n: (Robar el Gundam sin luchar... E-Es una\noperación muy difícil...)", "en_ref": "$n: (Stealing the Gundam without fighting...\nTh-That's a really difficult operation...)"}
 {"id": 1759, "en": "$n: (Mangar el Gundam sin pelear... Vaya\noperación más chunga...)", "en_ref": "$n: (Stealin' the Gundam without a fight...\nThat's a pretty tough operation...)"}
-{"id": 1760, "en": "$n: (Pero con el Muro Gravitatorio deberíamos\npoder bloquear del todo algunos ataques...)", "en_ref": "$n: (But with the Gravity Wall, we should\nbe able to completely block a few attacks...)"}
-{"id": 1761, "en": "$n: (Sin embargo, el Muro Gravitatorio debería\nbloquear por completo algunos ataques...)", "en_ref": "$n: (However, the Gravity Wall should be\nable to completely block a few attacks...)"}
-{"id": 1762, "en": "$n: (Aun así, con el Muro Gravitatorio\ndeberíamos bloquear del todo algún que otro ataque...)", "en_ref": "$n: (Still, with the Gravity Wall, we should\nbe able to block a few attacks completely...)"}
-{"id": 1763, "en": "$n: (Bueno, el Muro Gravitatorio debería parar\ndel todo unos cuantos ataques...)", "en_ref": "$n: (But hey, the Gravity Wall should\ncompletely block a few attacks...)"}
-{"id": 1764, "en": "$n: (Pero el Muro Gravitatorio debería poder\nbloquear por completo algunos ataques...)", "en_ref": "$n: (But the Gravity Wall should be able\nto completely block a few attacks...)"}
-{"id": 1765, "en": "$n: (No obstante, el Muro Gravitatorio debería\nbloquear por completo algunos ataques...)", "en_ref": "$n: (However, the Gravity Wall should\ncompletely block a few attacks...)"}
-{"id": 1766, "en": "$n: (Pero el Muro Gravitatorio debería bloquear\ndel todo algunos ataques...)", "en_ref": "$n: (But with the Gravity Wall, it should\ncompletely block a few attacks...)"}
-{"id": 1767, "en": "$n: (Pero con el Muro Gravitatorio podemos\nparar del todo unos cuantos ataques...)", "en_ref": "$n: (But with the Gravity Wall, we can\ncompletely block a few attacks...)"}
+{"id": 1760, "en": "$n: (Pero con el Muro de Gravedad deberíamos\npoder bloquear del todo algunos ataques...)", "en_ref": "$n: (But with the Gravity Wall, we should\nbe able to completely block a few attacks...)"}
+{"id": 1761, "en": "$n: (Sin embargo, el Muro de Gravedad debería\nbloquear por completo algunos ataques...)", "en_ref": "$n: (However, the Gravity Wall should be\nable to completely block a few attacks...)"}
+{"id": 1762, "en": "$n: (Aun así, con el Muro de Gravedad\ndeberíamos bloquear del todo algún que otro ataque...)", "en_ref": "$n: (Still, with the Gravity Wall, we should\nbe able to block a few attacks completely...)"}
+{"id": 1763, "en": "$n: (Bueno, el Muro de Gravedad debería parar\ndel todo unos cuantos ataques...)", "en_ref": "$n: (But hey, the Gravity Wall should\ncompletely block a few attacks...)"}
+{"id": 1764, "en": "$n: (Pero el Muro de Gravedad debería poder\nbloquear por completo algunos ataques...)", "en_ref": "$n: (But the Gravity Wall should be able\nto completely block a few attacks...)"}
+{"id": 1765, "en": "$n: (No obstante, el Muro de Gravedad debería\nbloquear por completo algunos ataques...)", "en_ref": "$n: (However, the Gravity Wall should\ncompletely block a few attacks...)"}
+{"id": 1766, "en": "$n: (Pero el Muro de Gravedad debería bloquear\ndel todo algunos ataques...)", "en_ref": "$n: (But with the Gravity Wall, it should\ncompletely block a few attacks...)"}
+{"id": 1767, "en": "$n: (Pero con el Muro de Gravedad podemos\nparar del todo unos cuantos ataques...)", "en_ref": "$n: (But with the Gravity Wall, we can\ncompletely block a few attacks...)"}
 {"id": 1768, "en": "Jerid: ¿¡Q-Qué!? ¡¡Un ataque enemigo!!", "en_ref": "Jerid: Wh-What!? Enemy attack!!"}
 {"id": 1769, "en": "Kacricon: Ese mobile suit... ¿¡Es de la AEUG!?", "en_ref": "Kacricon: That mobile suit...\nIs it an AEUG unit!?"}
 {"id": 1770, "en": "Kacricon: Y... el de al lado no es un mobile suit... ¿¡No\nserá... un Huckebein!?", "en_ref": "Kacricon: And... the one next to it isn't a mobile\nsuit... Is that... a Huckebein type!?"}
@@ -4943,7 +4943,7 @@
 {"id": 4942, "en": "Misato: ¡I-Increíble!", "en_ref": "Misato: I-Incredible!"}
 {"id": 4943, "en": "Maya: La Unidad 01 despliega su Campo AT. ¡Está\nneutralizando el espacio de fase!", "en_ref": "Maya: Unit-01 is deploying its AT Field. It's neutralizing\nthe phase space!"}
 {"id": 4944, "en": "Ritsuko: No, lo está erosionando.", "en_ref": "Ritsuko: No, it's eroding it."}
-{"id": 4945, "en": "Ritsuko: Esa es... la verdadera forma del Evangelion.", "en_ref": "Ritsuko: That is the Evangelion's...\ntrue form."}
+{"id": 4945, "en": "Ritsuko: Esa es... la verdadera forma de la Evangelion.", "en_ref": "Ritsuko: That is the Evangelion's...\ntrue form."}
 {"id": 4946, "en": "Koji: ¿¡P-Pero qué le pasa a ese robot...!?", "en_ref": "Koji: Wh-What the heck is that robot...?"}
 {"id": 4947, "en": "Hyoma: Q-Qué pasada...", "en_ref": "Hyoma: A-Awesome..."}
 {"id": 4948, "en": "Akira: (¿Q-Qué es esta sensación...? Es como si la fuerza\nde Raideen fluyera al revés...)", "en_ref": "Akira: (Wh-What is this feeling...?\nIt's like power is flowing backward from Raideen...)"}
@@ -4963,7 +4963,7 @@
 {"id": 4962, "en": "Bright: ...Volvemos a la División de Extremo Oriente.", "en_ref": "Bright: ...We're returning to the Far East Branch."}
 {"id": 4963, "en": "Amuro: ¿Seguro?", "en_ref": "Amuro: Are you sure?"}
 {"id": 4964, "en": "Bright: Sí. No parece que tenga sentido seguir aquí.", "en_ref": "Bright: Yes. There seems to be no point in us staying\nhere any longer."}
-{"id": 4965, "en": "Alberto: Hum... Parece que ese Evangelion es el bueno.", "en_ref": "Alberto: Hmph... It seems that Evangelion is the real deal."}
+{"id": 4965, "en": "Alberto: Hum... Parece que esa Evangelion es la buena.", "en_ref": "Alberto: Hmph... It seems that Evangelion is the real deal."}
 {"id": 4966, "en": "Alberto: Ha merecido la pena venir en persona hasta\naquí.", "en_ref": "Alberto: It was worth coming all the way out here myself."}
 {"id": 4967, "en": "Alberto: Bien... Ya me hago una idea de lo que buscan. Y\nademás he visto la verdadera fuerza de Londo Bell.", "en_ref": "Alberto: For now... I've mostly figured out their goal.\nPlus, I got to see Londo Bell's true strength."}
 {"id": 4968, "en": "Hyuga: ¡¡Objetivo totalmente aniquilado!!", "en_ref": "Hyuga: Target completely annihilated!!"}
@@ -5479,7 +5479,7 @@
 {"id": 5478, "en": "Jerid: ¡Es la vergüenza de la élite de los Titanes! ¡La\nenterraré aquí mismo con Londo Bell!", "en_ref": "Jerid: You're a stain on the elite Titans!\nI'll bury you right here along with Londo Bell!"}
 {"id": 5479, "en": "Kacricon: Hum... Hay que tener valor para apuntar a sus\nantiguos compañeros.", "en_ref": "Kacricon: Hmph... You've got some nerve pointing\nyour gun at your old comrades."}
 {"id": 5480, "en": "Emma: ¿¡Y eso lo dice alguien que no ve los crímenes de\nlos Titanes!?", "en_ref": "Emma: Is that what someone who's blind to\nthe Titans' sins would say!?"}
-{"id": 5481, "en": "Quattro: Enviar tropas hasta Extremo Oriente... ¿Vienen\nde verdad a por los Evangelion?", "en_ref": "Quattro: To actually send troops into the Far East...\nAre they after the Evangelions after all?"}
+{"id": 5481, "en": "Quattro: Enviar tropas hasta Extremo Oriente... ¿Vienen\nde verdad a por las Evangelion?", "en_ref": "Quattro: To actually send troops into the Far East...\nAre they after the Evangelions after all?"}
 {"id": 5482, "en": "Jerid: ¡Todas las fuerzas militares de la Tierra deben\nestar en manos de los Titanes!", "en_ref": "Jerid: All military forces on Earth must be managed\nby the Titans!"}
 {"id": 5483, "en": "Amuro: Atacar Tokio-2 una y otra vez... ¿¡De verdad\nquieren los Titanes hacerse con Extremo Oriente!?", "en_ref": "Amuro: Attacking Tokyo-2 in such rapid succession...\nAre the Titans seriously planning to conquer\nthe Far East!?"}
 {"id": 5484, "en": "Jerid: ¡Si controlamos esta región, el poder militar de los\nTitanes crecerá muchísimo!", "en_ref": "Jerid: If we can just secure this region, the Titans'\nmilitary strength will increase dramatically!"}
@@ -5503,7 +5503,7 @@
 {"id": 5502, "en": "Shinji: Estoy bien... Estoy bien.", "en_ref": "Shinji: I'm okay... I'm okay."}
 {"id": 5503, "en": "Relena: ...", "en_ref": "Relena: ..."}
 {"id": 5504, "en": "Shinji: (¿Por qué... por qué hago esto...?)", "en_ref": "Shinji: (Why... why am I doing this...?)"}
-{"id": 5505, "en": "Shinji: (No hace falta que seamos el Evangelion y yo. Los\notros robots también pueden vencer a los Ángeles,\n¿no?)", "en_ref": "Shinji: (It doesn't have to be me and the Evangelion.\nThe other robots can defeat the Angels, can't they?)"}
+{"id": 5505, "en": "Shinji: (No hace falta que seamos la Evangelion y yo. Los\notros robots también pueden vencer a los Ángeles,\n¿no?)", "en_ref": "Shinji: (It doesn't have to be me and the Evangelion.\nThe other robots can defeat the Angels, can't they?)"}
 {"id": 5506, "en": "Shinji: (¿Por qué siempre me toca a mí pasar tanto\nmiedo...?)", "en_ref": "Shinji: (Why do I always have to go through\nsomething so terrifying...?)"}
 {"id": 5507, "en": "Hyuga: ¿Qué órdenes damos a Londo Bell?", "en_ref": "Hyuga: What are your orders for Londo Bell?"}
 {"id": 5508, "en": "Fuyutsuki: Que esperen en Tokio-2.", "en_ref": "Fuyutsuki: Have them stand by in Tokyo-2."}
@@ -6447,7 +6447,7 @@
 {"id": 6446, "en": "Saotome: N-No me digas que... ¿¡Musashi!?", "en_ref": "Saotome: D-Don't tell me... Musashi!?"}
 {"id": 6447, "en": "Musashi: ¡Tranquilo, doctor! ¡No pienso morirme!", "en_ref": "Musashi: Don't worry, Doctor! I don't plan on dying!"}
 {"id": 6448, "en": "Musashi: ¡Aún me quedan montones de cosas por hacer!", "en_ref": "Musashi: 'Cause I've still got a ton of things\nI need to do!"}
-{"id": 6449, "en": "Musashi: También tengo que enseñarle a Benkei el\nDaisetsuzan Oroshi... ¡¡Saltaré cuando llegue el momento!!", "en_ref": "Musashi: I've gotta teach Benkei the Daisetsuzan\nOroshi, too... I'll eject when the time comes!!"}
+{"id": 6449, "en": "Musashi: También tengo que enseñarle a Benkei la\nTormenta Daisetsuzan... ¡¡Saltaré cuando llegue el\nmomento!!", "en_ref": "Musashi: I've gotta teach Benkei the Daisetsuzan\nOroshi, too... I'll eject when the time comes!!"}
 {"id": 6450, "en": "Benkei: ¡V-Veterano Musashi!", "en_ref": "Benkei: M-Musashi!"}
 {"id": 6451, "en": "Hayato: E-Ese idiota... ¡No irá a...!", "en_ref": "Hayato: Th-That idiot... Don't tell me!"}
 {"id": 6452, "en": "Ryoma: ¡Benkei, Hayato, vamos! ¡¡Hay que sacar a Getter\nDragon cuanto antes!!", "en_ref": "Ryoma: Benkei, Hayato, let's go!\nWe need to launch Getter Dragon immediately!!"}
@@ -6817,7 +6817,7 @@
 {"id": 6816, "en": "Misato: ...", "en_ref": "Misato: ..."}
 {"id": 6817, "en": "Shinji: Si Londo Bell no va a salir... solo puedo hacerlo yo,\n¿no?", "en_ref": "Shinji: If Londo Bell isn't going to launch...\nthen I'm the only one who can do this, aren't I?"}
 {"id": 6818, "en": "Misato: ...", "en_ref": "Misato: ..."}
-{"id": 6819, "en": "Misato: ...Eso es. Pero, si pilotas el Evangelion sin\nconvicción... solo serás un estorbo.", "en_ref": "Misato: ...That's right.\nBut having you pilot the Evangelion\nhalf-heartedly... would just be a liability."}
+{"id": 6819, "en": "Misato: ...Eso es. Pero, si pilotas la Evangelion sin\nconvicción... solo serás un estorbo.", "en_ref": "Misato: ...That's right.\nBut having you pilot the Evangelion\nhalf-heartedly... would just be a liability."}
 {"id": 6820, "en": "Ritsuko: ...", "en_ref": "Ritsuko: ..."}
 {"id": 6821, "en": "Shinji: No pasa nada... Estoy aquí porque quiero. Además,\nahora mismo esto es... lo único que puedo hacer.", "en_ref": "Shinji: It's fine... I'm here of my own free will.\nBesides, this is the only thing...\nI can do right now."}
 {"id": 6822, "en": "Misato: Shinji...", "en_ref": "Misato: Shinji..."}
@@ -6846,7 +6846,7 @@
 {"id": 6845, "en": "Ritsuko: Capitana Katsuragi, lo difícil empieza ahora.", "en_ref": "Ritsuko: Captain Katsuragi, the real test begins now."}
 {"id": 6846, "en": "Misato: Lo sé.", "en_ref": "Misato: I know."}
 {"id": 6847, "en": "Shinji: ...", "en_ref": "Shinji: ..."}
-{"id": 6848, "en": "Shinji: Ayanami... ¿Por qué pilotas un EVA?", "en_ref": "Shinji: Ayanami...\nWhy do you pilot an Eva?"}
+{"id": 6848, "en": "Shinji: Ayanami... ¿Por qué pilotas una EVA?", "en_ref": "Shinji: Ayanami...\nWhy do you pilot an Eva?"}
 {"id": 6849, "en": "Rei: ...", "en_ref": "Rei: ..."}
 {"id": 6850, "en": "Rei: ...Por los lazos.", "en_ref": "Rei: ...Because of my bonds."}
 {"id": 6851, "en": "Shinji: ¿Lazos?", "en_ref": "Shinji: Bonds?"}
@@ -6856,8 +6856,8 @@
 {"id": 6855, "en": "Shinji: Qué fuerte eres, Ayanami...", "en_ref": "Shinji: You're strong, Ayanami..."}
 {"id": 6856, "en": "Rei: No tengo nada más.", "en_ref": "Rei: I have nothing else."}
 {"id": 6857, "en": "Shinji: ¿...Nada más...?", "en_ref": "Shinji: ...Nothing else...?"}
-{"id": 6858, "en": "Rei: Es como si hubiera nacido para pilotar un EVA...", "en_ref": "Rei: Because it's like I was born to pilot an Eva..."}
-{"id": 6859, "en": "Rei: Si no piloto un EVA, no tengo razón de existir.", "en_ref": "Rei: If I don't pilot an Eva, I have no reason to exist."}
+{"id": 6858, "en": "Rei: Es como si hubiera nacido para pilotar una EVA...", "en_ref": "Rei: Because it's like I was born to pilot an Eva..."}
+{"id": 6859, "en": "Rei: Si no piloto una EVA, no tengo razón de existir.", "en_ref": "Rei: If I don't pilot an Eva, I have no reason to exist."}
 {"id": 6860, "en": "Shinji: ...", "en_ref": "Shinji: ..."}
 {"id": 6861, "en": "Rei: Es casi la hora.", "en_ref": "Rei: It's almost time."}
 {"id": 6862, "en": "Shinji: S-Sí.", "en_ref": "Shinji: Y-Yeah."}
@@ -6886,10 +6886,10 @@
 {"id": 6885, "en": "Aoba: ¡Tres minutos para que el escudo enemigo llegue al\ncuartel general!", "en_ref": "Aoba: Three minutes until the enemy's shield reaches HQ!"}
 {"id": 6886, "en": "Misato: ¡Capitán Bright!", "en_ref": "Misato: Cmdr. Bright!"}
 {"id": 6887, "en": "Bright: Sí, lo sé.", "en_ref": "Bright: Yes, I know."}
-{"id": 6888, "en": "Misato: Quedan tres minutos para la Operación Yashima.\n¡Hasta entonces, defiendan al EVA y eliminen al enemigo!", "en_ref": "Misato: Three minutes until Operation Yashima\ncommences. Please defend the Eva and eliminate\nthe enemies until then!"}
+{"id": 6888, "en": "Misato: Quedan tres minutos para la Operación Yashima.\n¡Hasta entonces, defiendan a la EVA y eliminen al\nenemigo!", "en_ref": "Misato: Three minutes until Operation Yashima\ncommences. Please defend the Eva and eliminate\nthe enemies until then!"}
 {"id": 6889, "en": "Bright: Recibido.", "en_ref": "Bright: Roger."}
 {"id": 6890, "en": "Misato: Además, la EVA Unidad 01 está en posición de\ntiro y no puede contraatacar.", "en_ref": "Misato: Also, Eva Unit 01 is in firing position,\nso it cannot fight back."}
-{"id": 6891, "en": "Misato: El EVA en sí puede aguantar los ataques con su\nCampo AT, pero...", "en_ref": "Misato: The Eva itself can withstand attacks\nwith its AT Field, but..."}
+{"id": 6891, "en": "Misato: La EVA en sí puede aguantar los ataques con su\nCampo AT, pero...", "en_ref": "Misato: The Eva itself can withstand attacks\nwith its AT Field, but..."}
 {"id": 6892, "en": "Misato: ¡Si atacan a la EVA Unidad 01 y destruyen el\nfusil de precisión de positrones, estamos perdidos!", "en_ref": "Misato: If Eva Unit 01 is attacked and the Positron\nSniper Rifle is destroyed, it'll be a disaster!"}
 {"id": 6893, "en": "Rei: O sea, que no pueden atacar a la EVA Unidad 01 ni\nuna sola vez, ¿verdad?", "en_ref": "Rei: In other words, Eva Unit 01 must not be\nattacked even once, correct?"}
 {"id": 6894, "en": "Bright: Así es. ¡Todas las unidades, a salir!", "en_ref": "Bright: That's right.\nAll units, launch!"}
@@ -10607,7 +10607,7 @@
 {"id": 10606, "en": "Bright: ¿¡Qué!?", "en_ref": "Bright: What!?"}
 {"id": 10607, "en": "Torres: ¡Contacto en un minuto aproximadamente!", "en_ref": "Torres: About one minute until contact!"}
 {"id": 10608, "en": "Bright: ¡Que salgan también las demás máquinas!", "en_ref": "Bright: Launch the units other than the Evangelions too!"}
-{"id": 10609, "en": "Asuka: ¿¡Por qué hacéis salir a otras máquinas, aparte\nde las Evangelions!?", "en_ref": "Asuka: Why are you sending out units other than the\nEvangelions!?"}
+{"id": 10609, "en": "Asuka: ¿¡Por qué hacéis salir a otras máquinas, aparte\nde las Evangelion!?", "en_ref": "Asuka: Why are you sending out units other than the\nEvangelions!?"}
 {"id": 10610, "en": "Shinji: Es que los de Londo Bell ya han derrotado antes a\nlos Ángeles...", "en_ref": "Shinji: Well, the people in Londo Bell have defeated\nAngels before..."}
 {"id": 10611, "en": "Asuka: Yendo todos a una, ¿no? ¡Por eso tenía mérito\nque lo derrotáramos nosotros solos!", "en_ref": "Asuka: By ganging up on them, right? That's why it\nmeant something for us to beat the Angel on our own!"}
 {"id": 10612, "en": "Shinji: (Menudo carácter tiene...)", "en_ref": "Shinji: (She's sure strong-willed...)"}
@@ -10746,7 +10746,7 @@
 {"id": 10745, "en": "Kenichi: Parece un ser vivo... pero no es un Luchador\nBestia de Boazan.", "en_ref": "Kenichi: It looks like an animal... but it's not a Boazan\nBeast Fighter."}
 {"id": 10746, "en": "Shinobu: Es un Ángel. Tiene el mismo aire que los que\nhemos visto antes.", "en_ref": "Shinobu: That's an Angel. It's got the same kind of vibe\nas the ones we've seen before."}
 {"id": 10747, "en": "Amuro: Un Ángel acuático... Un rival complicado.", "en_ref": "Amuro: An aquatic Angel... A troublesome opponent."}
-{"id": 10748, "en": "Benkei: Pues dejádselo a mi Getter Poseidon. Ángel o lo\nque sea, con el Daisetsuzan Oroshi que me enseñó el\nveterano Musashi...", "en_ref": "Benkei: Then leave it to my Getter Poseidon. Angel or\nwhatever, I'll use the Daisetsuzan Oroshi\nMusashi-senpai taught me..."}
+{"id": 10748, "en": "Benkei: Pues dejádselo a mi Getter Poseidon. Ángel o lo\nque sea, con la Tormenta Daisetsuzan que me enseñó el\nveterano Musashi...", "en_ref": "Benkei: Then leave it to my Getter Poseidon. Angel or\nwhatever, I'll use the Daisetsuzan Oroshi\nMusashi-senpai taught me..."}
 {"id": 10749, "en": "Asuka: Un momento. ¡Si es un Ángel, nos toca a nosotros!", "en_ref": "Asuka: Wait. If it's an Angel, then it's our turn!"}
 {"id": 10750, "en": "Misato: ¿¡Nosotros!?", "en_ref": "Misato: Our!?"}
 {"id": 10751, "en": "Asuka: Tercer Niño, ¿estás listo?", "en_ref": "Asuka: Third Child, are you ready?"}
@@ -10771,7 +10771,7 @@
 {"id": 10770, "en": "Misato: Eso es. Para \"Conectar\" el cable, hay que\nponerse junto a la nave nodriza. No lo olvidéis.", "en_ref": "Misato: Right. To 'Connect' the cable, go next to the\nmothership. Don't forget that."}
 {"id": 10771, "en": "Misato: Además, si se corta el cable, la Evangelion pasa\na la batería interna y gasta más EN de lo normal.", "en_ref": "Misato: Also, once the cable is cut, the Evangelion\nswitches to its internal battery, so it uses more EN than\nusual."}
 {"id": 10772, "en": "Misato: Si el EN llega a 0, la Evangelion queda inutilizada\ny se recupera sola. ¡Así que cuidado!", "en_ref": "Misato: If its EN hits 0, the Evangelion will become\ninoperable and be recovered automatically. So be careful!"}
-{"id": 10773, "en": "Asuka: ¿¡Y por qué salen otras máquinas, aparte de las\nEvangelions!?", "en_ref": "Asuka: More importantly, why are units other than the\nEvangelions sortieing!?"}
+{"id": 10773, "en": "Asuka: ¿¡Y por qué salen otras máquinas, aparte de las\nEvangelion!?", "en_ref": "Asuka: More importantly, why are units other than the\nEvangelions sortieing!?"}
 {"id": 10774, "en": "Shinji: Es que los de Londo Bell ya han derrotado antes a\nlos Ángeles...", "en_ref": "Shinji: Well, the people in Londo Bell have defeated\nAngels before..."}
 {"id": 10775, "en": "Asuka: Yendo todos a una, ¿no? ¡Por eso tenía mérito\nque lo derrotáramos nosotros solos!", "en_ref": "Asuka: By ganging up on them, right? That's why it\nmeant something for us to beat the Angel on our own!"}
 {"id": 10776, "en": "Shinji: (Menudo carácter tiene...)", "en_ref": "Shinji: (She's sure strong-willed...)"}
@@ -12717,7 +12717,7 @@
 {"id": 12716, "en": "1. Destruyen la Macross.", "en_ref": "1. The Macross is destroyed."}
 {"id": 12717, "en": "1. Defiende la Macross.\n2. Derrota a todos los enemigos.", "en_ref": "1. Defend the Macross.\n2. Defeat all enemies."}
 {"id": 12718, "en": "1. Un enemigo entra en la zona de la Macross.\n2. Destruyen la Macross.\n3. Derriban a todos los aliados.", "en_ref": "1. An enemy unit breaches the Macross's perimeter.\n2. The Macross is destroyed.\n3. All allies are destroyed."}
-{"id": 12719, "en": "Kim: Todas las Evangelions están en posición.", "en_ref": "Kim: All Evangelion units are in position."}
+{"id": 12719, "en": "Kim: Todas las Evangelion están en posición.", "en_ref": "Kim: All Evangelion units are in position."}
 {"id": 12720, "en": "Vanessa: 300 segundos para el límite que puso Neo\nZeon.", "en_ref": "Vanessa: 300 seconds until the Neo Zeon's time limit."}
 {"id": 12721, "en": "Misato: ¿Cuánta población se ha evacuado?", "en_ref": "Misato: What's the civilian evacuation rate?"}
 {"id": 12722, "en": "Kim: El 60 % está a bordo de esta nave. Los demás se\nhan refugiado en los refugios subterráneos de la isla.", "en_ref": "Kim: 60% are aboard this ship. The rest have\nbeen evacuated to the island's underground shelters."}
@@ -17040,7 +17040,7 @@
 {"id": 17039, "en": "Gendo: ...", "en_ref": "Gendo: ..."}
 {"id": 17040, "en": "Gendo: Fuyutsuki, dejo el resto en tus manos.", "en_ref": "Gendo: Fuyutsuki, I leave the rest to you."}
 {"id": 17041, "en": "Fuyutsuki: ¿Ikari?", "en_ref": "Fuyutsuki: Ikari?"}
-{"id": 17042, "en": "Gendo: Voy al hangar a preparar las Evangelions para\ndespegar.", "en_ref": "Gendo: I'll go to the cage and prepare the Evangelions\nfor launch."}
+{"id": 17042, "en": "Gendo: Voy al hangar a preparar las Evangelion para\ndespegar.", "en_ref": "Gendo: I'll go to the cage and prepare the Evangelions\nfor launch."}
 {"id": 17043, "en": "Fuyutsuki: ¿A mano?", "en_ref": "Fuyutsuki: Manually?"}
 {"id": 17044, "en": "Gendo: Sí. También hay un generador diésel de\nemergencia.", "en_ref": "Gendo: Yes. We have the emergency diesel as well."}
 {"id": 17045, "en": "Misato: (Mover las EVA a mano... ¿Pero esto qué es, una\nmina de D*sler? ¿Servirá de algo semejante método?)", "en_ref": "Misato: (Moving them by hand... What is this, the D*sler\nmines? Will that kind of method really work?)"}
@@ -17092,16 +17092,16 @@
 {"id": 17091, "en": "Asuka: ...Hmpf.", "en_ref": "Asuka: ...Hmph."}
 {"id": 17092, "en": "Rei: Y tampoco me hacen favoritismos.", "en_ref": "Rei: And I'm not favored either."}
 {"id": 17093, "en": "Rei: ...Yo misma me doy cuenta.", "en_ref": "Rei: ...I can tell for myself."}
-{"id": 17094, "en": "Maya: Circuitos de las Evangelions bloqueados. Listas\npara despegar.", "en_ref": "Maya: Evangelion circuits locked. Ready for launch."}
+{"id": 17094, "en": "Maya: Circuitos de las Evangelion bloqueados. Listas\npara despegar.", "en_ref": "Maya: Evangelion circuits locked. Ready for launch."}
 {"id": 17095, "en": "Ritsuko: Ya solo faltan los chicos.", "en_ref": "Ritsuko: All that's left is those kids."}
 {"id": 17096, "en": "Shinji: ¡Ritsuko!", "en_ref": "Shinji: Ritsuko!"}
 {"id": 17097, "en": "Ritsuko: ¡Vosotros tres...!", "en_ref": "Ritsuko: You three...!"}
 {"id": 17098, "en": "Gendo: ¡Preparad la entrada!", "en_ref": "Gendo: Prepare for entry!"}
 {"id": 17099, "en": "Aoba: ¡Recibido, abrimos la compuerta manual!", "en_ref": "Aoba: Roger, opening manual hatch!"}
-{"id": 17100, "en": "Shinji: ¿¡Y las Evangelions!?", "en_ref": "Shinji: What about the Evangelions!?"}
+{"id": 17100, "en": "Shinji: ¿¡Y las Evangelion!?", "en_ref": "Shinji: What about the Evangelions!?"}
 {"id": 17101, "en": "Ritsuko: Están en espera.", "en_ref": "Ritsuko: They're on standby."}
 {"id": 17102, "en": "Shinji: ¿Eh...? Pero con el apagón no debería funcionar\nnada...", "en_ref": "Shinji: Huh... But with the blackout, nothing should be\nworking..."}
-{"id": 17103, "en": "Ritsuko: Lo preparamos para poder sacar las\nEvangelions a mano. Fue idea del comandante.", "en_ref": "Ritsuko: We made it so the Evangelions could launch by\nhand. It was the Commander's idea."}
+{"id": 17103, "en": "Ritsuko: Lo preparamos para poder sacar las Evangelion\na mano. Fue idea del comandante.", "en_ref": "Ritsuko: We made it so the Evangelions could launch by\nhand. It was the Commander's idea."}
 {"id": 17104, "en": "Shinji: ...¿De mi padre?", "en_ref": "Shinji: ...My father's?"}
 {"id": 17105, "en": "Ritsuko: El comandante Ikari lo preparó todo, convencido\nde que vendríais.", "en_ref": "Ritsuko: Commander Ikari prepared all this believing\nyou'd come."}
 {"id": 17106, "en": "Shinji: ...", "en_ref": "Shinji: ..."}
@@ -21560,7 +21560,7 @@
 {"id": 21559, "en": "Ryoma: Asuka, confiar en los amigos no es ninguna\nvergüenza.", "en_ref": "Ryoma: Asuka, there's nothing shameful about relying on\nyour friends."}
 {"id": 21560, "en": "Asuka: .........", "en_ref": "Asuka: ........."}
 {"id": 21561, "en": "Ele: Asuka, defended conmigo la base, os lo ruego.", "en_ref": "Ele: Asuka, please defend the Far East Branch base with\nme."}
-{"id": 21562, "en": "Shinji: Eso, Asuka. Con el Goraon fijo aquí, las\nEvangelions tampoco se pueden mover mucho.", "en_ref": "Shinji: That's right, Asuka. Once the Goraon is fixed in\nplace, the Evangelions can't move around anyway."}
+{"id": 21562, "en": "Shinji: Eso, Asuka. Con el Goraon fijo aquí, las\nEvangelion tampoco se pueden mover mucho.", "en_ref": "Shinji: That's right, Asuka. Once the Goraon is fixed in\nplace, the Evangelions can't move around anyway."}
 {"id": 21563, "en": "Shinji: Centrémonos en defender la base.", "en_ref": "Shinji: Let's focus on defending the base."}
 {"id": 21564, "en": "Asuka: ¡Cállate, vale, ya lo he entendido! ¡Pero, a cambio,\nencargaos bien de las Bestias Mecánicas lejos de la base!", "en_ref": "Asuka: Shut up, fine, I get it! But in exchange, you'd\nbetter take care of the Mechanical Beasts away from the\nbase!"}
 {"id": 21565, "en": "Koji: (Madre mía, le cuesta ser sincera...)", "en_ref": "Koji: (Geez, she's never honest...)"}
@@ -23068,7 +23068,7 @@
 {"id": 23067, "en": "Ryoma: ¡No se dice \"sí\"! ¡Se dice \"recibido\"! ¡¡O\n\"entendido\"!!", "en_ref": "Ryoma: Not \"yes\"! It's \"Roger!\" Or \"Understood!\"!!"}
 {"id": 23068, "en": "Noriko: ¡R-Recibido!", "en_ref": "Noriko: R-Roger!"}
 {"id": 23069, "en": "Hayato: Je... Se nota que es el capitán del equipo de\nfútbol de la Academia Asama. Enseña bien...", "en_ref": "Hayato: Heh... As expected of the captain of the Asama\nAcademy soccer club. He's a good teacher..."}
-{"id": 23070, "en": "Benkei: Sí. Me recuerda a cuando practicaba en secreto\nel Daisetsuzan Oroshi del veterano Musashi hasta\ndominarlo.", "en_ref": "Benkei: Yeah. Reminds me of when I secretly studied\nMusashi-senpai's Daisetsuzan Oroshi until I mastered it."}
+{"id": 23070, "en": "Benkei: Sí. Me recuerda a cuando practicaba en secreto\nla Tormenta Daisetsuzan del veterano Musashi hasta\ndominarla.", "en_ref": "Benkei: Yeah. Reminds me of when I secretly studied\nMusashi-senpai's Daisetsuzan Oroshi until I mastered it."}
 {"id": 23071, "en": "Hayato: Pues aprovecha tu experiencia en el béisbol y\nenséñale tú también un ataque a Noriko.", "en_ref": "Hayato: Then why don't you put your baseball skills to\nuse and teach Noriko a move too?"}
 {"id": 23072, "en": "Benkei: Buena idea. Béisbol es home run... y Gunbuster...", "en_ref": "Benkei: Good idea. Baseball means home runs... and\nGunbuster..."}
 {"id": 23073, "en": "Benkei: Hum... Entonces, ¿qué tal \"Buster Home Run\"?", "en_ref": "Benkei: Hmm... Then how about \"Buster Home Run\"?"}
@@ -26250,9 +26250,9 @@
 {"id": 26249, "en": "Misato: ¿Qué es eso...? No es el Astranagant...", "en_ref": "Misato: What is that...? It's not the Astranagant..."}
 {"id": 26250, "en": "Hyuga: Suponemos que es una máquina de los\nAerogaters, pero no coincide con ningún dato de\nidentificación.", "en_ref": "Hyuga: We presume it's an Aerogater machine, but it\ndoesn't match any of our identification data."}
 {"id": 26251, "en": "Misato: ¿Entonces, un modelo nuevo...? Pero meterse\naquí con una sola máquina...", "en_ref": "Misato: Then a new model...? But to barge in here with\njust one machine..."}
-{"id": 26252, "en": "Misato: (Venir hasta el interior del GeoFront... ¿Buscará\nlas Evangelions? ¿O...?)", "en_ref": "Misato: (Coming all the way into the GeoFront... Is it after\nthe Evangelions? Or...)"}
-{"id": 26253, "en": "Gendo: Comandante Katsuragi, que salgan las\nEvangelions.", "en_ref": "Gendo: Major Katsuragi, launch the Evangelions."}
-{"id": 26254, "en": "Misato: Pero... puede que el enemigo busque las propias\nEvangelions. Atacar a la ligera...", "en_ref": "Misato: But... the enemy might be after the Evangelions\nthemselves. Engaging carelessly..."}
+{"id": 26252, "en": "Misato: (Venir hasta el interior del GeoFront... ¿Buscará\nlas Evangelion? ¿O...?)", "en_ref": "Misato: (Coming all the way into the GeoFront... Is it after\nthe Evangelions? Or...)"}
+{"id": 26253, "en": "Gendo: Comandante Katsuragi, que salgan las Evangelion.", "en_ref": "Gendo: Major Katsuragi, launch the Evangelions."}
+{"id": 26254, "en": "Misato: Pero... puede que el enemigo busque las propias\nEvangelion. Atacar a la ligera...", "en_ref": "Misato: But... the enemy might be after the Evangelions\nthemselves. Engaging carelessly..."}
 {"id": 26255, "en": "Gendo: No importa. No podemos permitir que se infiltre en\nel Dogma Central.", "en_ref": "Gendo: It doesn't matter. We cannot allow it to infiltrate\nCentral Dogma."}
 {"id": 26256, "en": "Misato: ...Entendido.", "en_ref": "Misato: ...Understood."}
 {"id": 26257, "en": "Misato: (¿¡Que los Aerogaters se infiltren en el Dogma\nCentral...!?)", "en_ref": "Misato: (The Aerogaters infiltrating Central Dogma...!?)"}
@@ -26315,7 +26315,7 @@
 {"id": 26314, "en": "Ritsuko: ¡Lo primero es el soporte vital! ¡Evitad el reflujo\nde la Evangelion!", "en_ref": "Ritsuko: Life support is top priority! Prevent backflow\nfrom the Evangelion!"}
 {"id": 26315, "en": "Maya: ¡Sí, doctora!", "en_ref": "Maya: Yes, ma'am!"}
 {"id": 26316, "en": "Ritsuko: (Esta onda psíquica tantea la longitud de onda\nmental de Asuka...)", "en_ref": "Ritsuko: (These psychic waves are probing Asuka's\nmental wavelength...)"}
-{"id": 26317, "en": "Ritsuko: (¿Será... que quiere averiguar el secreto de las\nEvangelions...?)", "en_ref": "Ritsuko: (Could it be... to learn the secret of the\nEvangelions...!?)"}
+{"id": 26317, "en": "Ritsuko: (¿Será... que quiere averiguar el secreto de las\nEvangelion...?)", "en_ref": "Ritsuko: (Could it be... to learn the secret of the\nEvangelions...!?)"}
 {"id": 26318, "en": "Shinji: ¡¡Yo salgo con la Unidad 01!!", "en_ref": "Shinji: I'll go out in Unit-01!!"}
 {"id": 26319, "en": "Fuyutsuki: ¡No! El objetivo quiere invadir la mente del\npiloto.", "en_ref": "Fuyutsuki: No! The target's goal is to erode the pilot's\nmind."}
 {"id": 26320, "en": "Gendo: Ahora hay que evitar que invada la Unidad 01.", "en_ref": "Gendo: We must avoid Unit-01 being eroded right now."}
@@ -26339,10 +26339,10 @@
 {"id": 26338, "en": "Euzeth: Je... je, je, je...", "en_ref": "Euzeth: Heh... Heh heh heh..."}
 {"id": 26339, "en": "Shinji: !?", "en_ref": "Shinji: !?"}
 {"id": 26340, "en": "Euzeth: ...La especie terrícola destaca en espíritu de\nlucha y combate, pero parece aún inmadura de mente.", "en_ref": "Euzeth: ...The Earthling species excels in fighting spirit\nand combat ability, but it seems still immature in spirit."}
-{"id": 26341, "en": "Euzeth: Por muchos Campos AT que tengan las\nEvangelions, si el corazón de su piloto es frágil...", "en_ref": "Euzeth: Even if the Evangelions have AT Fields, if the\npilot's heart is fragile..."}
+{"id": 26341, "en": "Euzeth: Por muchos Campos AT que tengan las\nEvangelion, si el corazón de su piloto es frágil...", "en_ref": "Euzeth: Even if the Evangelions have AT Fields, if the\npilot's heart is fragile..."}
 {"id": 26342, "en": "Euzeth: ...no son ninguna barrera. Tenía esperanzas\npuestas en vosotros, pero no erais gran cosa.", "en_ref": "Euzeth: they are no barrier at all. I had expectations,\nbut you were a trifling opponent."}
 {"id": 26343, "en": "Asuka: ¡Ugh... ah...!", "en_ref": "Asuka: Ugh... ah...!"}
-{"id": 26344, "en": "Euzeth: Aunque, gracias a eso, he conocido la verdadera\nnaturaleza de las Evangelions.", "en_ref": "Euzeth: But thanks to that, I learned the true nature of\nthe Evangelions."}
+{"id": 26344, "en": "Euzeth: Aunque, gracias a eso, he conocido la verdadera\nnaturaleza de las Evangelion.", "en_ref": "Euzeth: But thanks to that, I learned the true nature of\nthe Evangelions."}
 {"id": 26345, "en": "Euzeth: Ha merecido la pena venir en persona con el\nAngel Halo.", "en_ref": "Euzeth: It was worth coming all this way personally with\nthe Angel Halo."}
 {"id": 26346, "en": "Shinji: ¿¡Q-Quién eres...!?", "en_ref": "Shinji: Wh-Who are you...!?"}
 {"id": 26347, "en": "Euzeth: Me llamo Euzeth Gozzo. Subcomandante del\nejército alienígena al que llamáis Aerogaters...", "en_ref": "Euzeth: My name is Euzeth Gozzo. Vice commander of the\nalien army you call the Aerogaters..."}
@@ -26372,13 +26372,13 @@
 {"id": 26371, "en": "Fuyutsuki: Hay riesgo de contaminación mental. La 00 y\nla 03, bueno, pero la Unidad 01...", "en_ref": "Fuyutsuki: There's a risk of mental contamination. Units\n00 and 03 aside, Unit-01..."}
 {"id": 26372, "en": "Gendo: No podemos permitir que ese hombre se infiltre en\nel Dogma Central.", "en_ref": "Gendo: We cannot allow that man to infiltrate\nCentral Dogma."}
 {"id": 26373, "en": "Fuyutsuki: Pero...", "en_ref": "Fuyutsuki: But..."}
-{"id": 26374, "en": "Gendo: El Comité ha empezado a fabricar en serie las\nEvangelions. No conviene perder aquí nuestra mejor\ncarta...", "en_ref": "Gendo: The Committee has begun mass-producing the\nEvangelion series. Losing our trump card here and now\nwould be unwise..."}
+{"id": 26374, "en": "Gendo: El Comité ha empezado a fabricar en serie las\nEvangelion. No conviene perder aquí nuestra mejor\ncarta...", "en_ref": "Gendo: The Committee has begun mass-producing the\nEvangelion series. Losing our trump card here and now\nwould be unwise..."}
 {"id": 26375, "en": "Fuyutsuki: .........", "en_ref": "Fuyutsuki: ........."}
 {"id": 26376, "en": "Gendo: Las agujas del reloj no se pueden atrasar. Pero\nsí podemos adelantarlas con nuestras manos.", "en_ref": "Gendo: The hands of the clock cannot be turned back.\nBut we can advance them with our own hands."}
 {"id": 26377, "en": "Fuyutsuki: Ya hubo la otra vez aquel despertar y\nliberación. Los viejos no se quedarán callados.", "en_ref": "Fuyutsuki: There was the awakening and release last\ntime too. The old men won't keep quiet."}
 {"id": 26378, "en": "Gendo: Tenemos que acabar todos los preparativos\nantes de que actúe SEELE.", "en_ref": "Gendo: We must complete all preparations before SEELE\nmoves."}
 {"id": 26379, "en": "Misato: Shinji... cuento contigo. Si cae uno solo de\nvosotros, se acabó todo.", "en_ref": "Misato: Shinji... I'm counting on you. If even one of you\ngoes down, it's all over."}
-{"id": 26380, "en": "Euzeth: Aunque una ha desaparecido, ya están reunidas\ntodas las Evangelions en activo...", "en_ref": "Euzeth: Though one has vanished, the Evangelion series\nin operation are now all assembled..."}
+{"id": 26380, "en": "Euzeth: Aunque una ha desaparecido, ya están reunidas\ntodas las Evangelion en activo...", "en_ref": "Euzeth: Though one has vanished, the Evangelion series\nin operation are now all assembled..."}
 {"id": 26381, "en": "Euzeth: ¿Hum...?", "en_ref": "Euzeth: Hm...?"}
 {"id": 26382, "en": "Rei: !", "en_ref": "Rei: !"}
 {"id": 26383, "en": "Euzeth: Vaya... ¿Qué es esto?", "en_ref": "Euzeth: Oh... What's this?"}
@@ -26389,13 +26389,13 @@
 {"id": 26388, "en": "Fuyutsuki: Hay riesgo de contaminación mental. La 00,\nbueno, pero la Unidad 01...", "en_ref": "Fuyutsuki: There's a risk of mental contamination.\nUnit-00 aside, Unit-01..."}
 {"id": 26389, "en": "Gendo: No podemos permitir que ese hombre se infiltre en\nel Dogma Central.", "en_ref": "Gendo: We cannot allow that man to infiltrate\nCentral Dogma."}
 {"id": 26390, "en": "Fuyutsuki: Pero...", "en_ref": "Fuyutsuki: But..."}
-{"id": 26391, "en": "Gendo: El Comité ha empezado a fabricar en serie las\nEvangelions. No conviene perder aquí nuestra mejor\ncarta...", "en_ref": "Gendo: The Committee has begun mass-producing the\nEvangelion series. Losing our trump card here and now\nwould be unwise..."}
+{"id": 26391, "en": "Gendo: El Comité ha empezado a fabricar en serie las\nEvangelion. No conviene perder aquí nuestra mejor\ncarta...", "en_ref": "Gendo: The Committee has begun mass-producing the\nEvangelion series. Losing our trump card here and now\nwould be unwise..."}
 {"id": 26392, "en": "Fuyutsuki: .........", "en_ref": "Fuyutsuki: ........."}
 {"id": 26393, "en": "Gendo: Las agujas del reloj no se pueden atrasar. Pero\nsí podemos adelantarlas con nuestras manos.", "en_ref": "Gendo: The hands of the clock cannot be turned back.\nBut we can advance them with our own hands."}
 {"id": 26394, "en": "Fuyutsuki: Ya hubo la otra vez aquel despertar y\nliberación. Los viejos no se quedarán callados.", "en_ref": "Fuyutsuki: There was the awakening and release last\ntime too. The old men won't keep quiet."}
 {"id": 26395, "en": "Gendo: Tenemos que acabar todos los preparativos\nantes de que actúe SEELE.", "en_ref": "Gendo: We must complete all preparations before SEELE\nmoves."}
 {"id": 26396, "en": "Misato: Shinji... cuento contigo. Si cae uno solo de\nvosotros... se acabó todo.", "en_ref": "Misato: Shinji... I'm counting on you. If even one of you\ngoes down... it's all over."}
-{"id": 26397, "en": "Euzeth: Aunque una ha desaparecido, ya están reunidas\ntodas las Evangelions en activo...", "en_ref": "Euzeth: Though one has vanished, the Evangelion series\nin operation are now all assembled..."}
+{"id": 26397, "en": "Euzeth: Aunque una ha desaparecido, ya están reunidas\ntodas las Evangelion en activo...", "en_ref": "Euzeth: Though one has vanished, the Evangelion series\nin operation are now all assembled..."}
 {"id": 26398, "en": "Euzeth: ¿Hum...?", "en_ref": "Euzeth: Hm...?"}
 {"id": 26399, "en": "Rei: !", "en_ref": "Rei: !"}
 {"id": 26400, "en": "Euzeth: Vaya... ¿Qué es esto?", "en_ref": "Euzeth: Oh... What's this?"}
@@ -26404,7 +26404,7 @@
 {"id": 26403, "en": "Misato: No... ¿¡Es el fin!?", "en_ref": "Misato: No... Is this the end!?"}
 {"id": 26404, "en": "Maya: ¡La Unidad 01 se ha descontrolado!", "en_ref": "Maya: Unit-01 has gone berserk!"}
 {"id": 26405, "en": "Misato: No... ¿¡Es el fin!?", "en_ref": "Misato: No... Is this the end!?"}
-{"id": 26406, "en": "Euzeth: Alguien con el alma vacía... Qué extraño... Pero\npor eso nacieron las Evangelions...", "en_ref": "Euzeth: One with an empty soul... Strangeness... But that\nis why the Evangelions were born..."}
+{"id": 26406, "en": "Euzeth: Alguien con el alma vacía... Qué extraño... Pero\npor eso nacieron las Evangelion...", "en_ref": "Euzeth: One with an empty soul... Strangeness... But that\nis why the Evangelions were born..."}
 {"id": 26407, "en": "Rei: (Me está... mirando a mí. ¿Quién es?)", "en_ref": "Rei: (It's... looking at me. Who is it?)"}
 {"id": 26408, "en": "Rei: !", "en_ref": "Rei: !"}
 {"id": 26409, "en": "Aoba: ¡El objetivo ha entrado en contacto físico con la\nUnidad 00!", "en_ref": "Aoba: The target has made physical contact with\nUnit-00!"}
@@ -26566,11 +26566,11 @@
 {"id": 26565, "en": "$n: !", "en_ref": "$n: !"}
 {"id": 26566, "en": "$n: !", "en_ref": "$n: !"}
 {"id": 26567, "en": "Euzeth: ...La especie terrícola destaca en espíritu de\nlucha y combate, pero parece aún inmadura de mente.", "en_ref": "Euzeth: ...The Earthling species excels in fighting spirit\nand combat ability, but it seems still immature in spirit."}
-{"id": 26568, "en": "Euzeth: Por muchos Campos AT que tengan las\nEvangelions, si el corazón de su piloto es frágil...", "en_ref": "Euzeth: Even if the Evangelions have AT Fields, if the\npilot's heart is fragile..."}
+{"id": 26568, "en": "Euzeth: Por muchos Campos AT que tengan las\nEvangelion, si el corazón de su piloto es frágil...", "en_ref": "Euzeth: Even if the Evangelions have AT Fields, if the\npilot's heart is fragile..."}
 {"id": 26569, "en": "Euzeth: ...no son ninguna barrera. Tenía esperanzas\npuestas en vosotros, pero no erais gran cosa.", "en_ref": "Euzeth: they are no barrier at all. I had expectations,\nbut you were a trifling opponent."}
 {"id": 26570, "en": "Asuka: ¡Ugh... ah...!", "en_ref": "Asuka: Ugh... ah...!"}
 {"id": 26571, "en": "Koji: ¡¡D-Desgraciado!! ¿¡Qué le has hecho a Asuka!?", "en_ref": "Koji: Y-You bastard!! What did you do to Asuka!?"}
-{"id": 26572, "en": "Euzeth: Aunque, gracias a eso, he conocido la verdadera\nnaturaleza de las Evangelions.", "en_ref": "Euzeth: But thanks to that, I learned the true nature of\nthe Evangelions."}
+{"id": 26572, "en": "Euzeth: Aunque, gracias a eso, he conocido la verdadera\nnaturaleza de las Evangelion.", "en_ref": "Euzeth: But thanks to that, I learned the true nature of\nthe Evangelions."}
 {"id": 26573, "en": "Euzeth: Ha merecido la pena venir en persona con el\nAngel Halo.", "en_ref": "Euzeth: It was worth coming all this way personally with\nthe Angel Halo."}
 {"id": 26574, "en": "Ele: ¿¡Quién sois!?", "en_ref": "Ele: Who are you!?"}
 {"id": 26575, "en": "Euzeth: Me llamo Euzeth Gozzo. Subcomandante del\nejército alienígena al que llamáis Aerogaters...", "en_ref": "Euzeth: My name is Euzeth Gozzo. Vice commander of the\nalien army you call the Aerogaters..."}
@@ -26643,7 +26643,7 @@
 {"id": 26642, "en": "Kaworu: La serie Evangelion... Seres aborrecibles para\nlos humanos nacidos de Adán...", "en_ref": "Kaworu: The Evangelion series... beings abhorrent to the\nhumans born of Adam..."}
 {"id": 26643, "en": "Kaworu: Los Lilin los usarían hasta para sobrevivir. No\nlo entiendo.", "en_ref": "Kaworu: The Lilin would even use them to survive. I\ndon't understand it."}
 {"id": 26644, "en": "Shinji: ¡Kaworu! ¡Para! ¿¡Por qué!?", "en_ref": "Shinji: Kaworu! Stop it! Why!?"}
-{"id": 26645, "en": "Kaworu: Las Evangelions están hechas del mismo cuerpo\nque yo. Yo también nací de Adán. Si no tienen alma,\npuedo asimilarme con ellas.", "en_ref": "Kaworu: The Evangelions are made of the same body as\nme. I was born of Adam too, after all. Without a soul, I\ncan assimilate with it."}
+{"id": 26645, "en": "Kaworu: Las Evangelion están hechas del mismo cuerpo\nque yo. Yo también nací de Adán. Si no tienen alma,\npuedo asimilarme con ellas.", "en_ref": "Kaworu: The Evangelions are made of the same body as\nme. I was born of Adam too, after all. Without a soul, I\ncan assimilate with it."}
 {"id": 26646, "en": "Kaworu: El alma de esta Unidad 02 se ha encerrado en\nsí misma...", "en_ref": "Kaworu: This Unit-02's soul has shut itself away right\nnow..."}
 {"id": 26647, "en": "Shinji: Ngh... ¡¡Lo siento, Asuka!!", "en_ref": "Shinji: Ngh... Asuka, I'm sorry!!"}
 {"id": 26648, "en": "Shinji: ¿¡Un Campo AT!?", "en_ref": "Shinji: An AT Field!?"}
@@ -27882,7 +27882,7 @@
 {"id": 27881, "en": "Euzeth: ...Aunque habéis alcanzado cierto nivel de\ncivilización, seguís contaminando vuestro propio\nplaneta...", "en_ref": "Euzeth: ...Though you have reached a certain level of\ncivilization, you still continue to pollute your homeworld..."}
 {"id": 27882, "en": "Euzeth: Muchas facciones guerrean entre sí, sin la\nmenor señal de que lleguen a unirse.", "en_ref": "Euzeth: Numerous factions wage war on one another,\nwith no sign of them ever being unified."}
 {"id": 27883, "en": "Quattro: ...", "en_ref": "Quattro: ..."}
-{"id": 27884, "en": "Euzeth: Es más, aunque tenéis poderes peligrosos como\nlos Rayos Getter, el poder del aura, las Evangelions, el\nMotor Tronium y el Psycho Driver...", "en_ref": "Euzeth: What's more, though you possess dangerous\npowers such as Getter Rays, aura power, Evangelions,\nthe Tronium Engine and the Psycho Driver..."}
+{"id": 27884, "en": "Euzeth: Es más, aunque tenéis poderes peligrosos como\nlos Rayos Getter, el poder del aura, las Evangelion, el\nMotor Tronium y el Psycho Driver...", "en_ref": "Euzeth: What's more, though you possess dangerous\npowers such as Getter Rays, aura power, Evangelions,\nthe Tronium Engine and the Psycho Driver..."}
 {"id": 27885, "en": "Euzeth: ...no sabéis controlarlos con vuestras propias\nmanos.", "en_ref": "Euzeth: you cannot control them with your own hands."}
 {"id": 27886, "en": "Euzeth: Como armas sois excelentes, pero como vida\ninteligente vuestro nivel es bajo.", "en_ref": "Euzeth: As weapons, you are excellent, but as intelligent\nlife, your level is low."}
 {"id": 27887, "en": "Banjo: .........", "en_ref": "Banjo: ........."}
@@ -28469,7 +28469,7 @@
 {"id": 28468, "en": "Tashiro: ¡Aoba e Ibuki también! ¿¡Qué hacen todos aquí!?", "en_ref": "Tashiro: Aoba and Ibuki too! Why are you all here!?"}
 {"id": 28469, "en": "Segundo: ...Capitán, es imposible que gobierne usted solo\nesta nave.", "en_ref": "Vice Captain: ...It's impossible for you to control this ship\nby yourself, Captain."}
 {"id": 28470, "en": "Tashiro: ¡P-Pero... entonces, ustedes...!", "en_ref": "Tashiro: B-But... then you'll all...!"}
-{"id": 28471, "en": "Hyuga: Bah, nosotros dimos la vida por perdida cuando\naparecieron las Evangelions en serie en el cuartel\ngeneral de Nerv.", "en_ref": "Hyuga: Ah, we threw away our lives the moment the\nmass-produced Evangelions showed up at Nerv HQ."}
+{"id": 28471, "en": "Hyuga: Bah, nosotros dimos la vida por perdida cuando\naparecieron las Evangelion en serie en el cuartel general\nde Nerv.", "en_ref": "Hyuga: Ah, we threw away our lives the moment the\nmass-produced Evangelions showed up at Nerv HQ."}
 {"id": 28472, "en": "Aoba: Además, somos miembros de Londo Bell... y también\nde las SDF. Por el futuro de la humanidad, la vida es un\nprecio pequeño.", "en_ref": "Aoba: Besides, we're members of Londo Bell... and the\nSDF too. For mankind's future, our lives are a small price."}
 {"id": 28473, "en": "Maya: Así que no se preocupe por nosotros, por favor.", "en_ref": "Maya: So please don't worry about us."}
 {"id": 28474, "en": "Tashiro: ...", "en_ref": "Tashiro: ..."}
@@ -29747,7 +29747,7 @@
 {"id": 29746, "en": "Euzeth: ...Aunque habéis alcanzado cierto nivel de\ncivilización, seguís contaminando vuestro propio\nplaneta...", "en_ref": "Euzeth: ...Though you have reached a certain level of\ncivilization, you still continue to pollute your homeworld..."}
 {"id": 29747, "en": "Euzeth: Muchas facciones guerrean entre sí, sin la\nmenor señal de que lleguen a unirse.", "en_ref": "Euzeth: Numerous factions wage war on one another,\nwith no sign of them ever being unified."}
 {"id": 29748, "en": "Quattro: ...", "en_ref": "Quattro: ..."}
-{"id": 29749, "en": "Euzeth: Es más, aunque tenéis poderes peligrosos como\nlos Rayos Getter, el poder del aura, las Evangelions, el\nMotor Tronium y el Psycho Driver...", "en_ref": "Euzeth: What's more, though you possess dangerous\npowers such as Getter Rays, aura power, Evangelions,\nthe Tronium Engine and the Psycho Driver..."}
+{"id": 29749, "en": "Euzeth: Es más, aunque tenéis poderes peligrosos como\nlos Rayos Getter, el poder del aura, las Evangelion, el\nMotor Tronium y el Psycho Driver...", "en_ref": "Euzeth: What's more, though you possess dangerous\npowers such as Getter Rays, aura power, Evangelions,\nthe Tronium Engine and the Psycho Driver..."}
 {"id": 29750, "en": "Euzeth: ...no sabéis controlarlos con vuestras propias\nmanos.", "en_ref": "Euzeth: you cannot control them with your own hands."}
 {"id": 29751, "en": "Euzeth: Como armas sois excelentes, pero como vida\ninteligente vuestro nivel es bajo.", "en_ref": "Euzeth: As weapons, you are excellent, but as intelligent\nlife, your level is low."}
 {"id": 29752, "en": "Banjo: .........", "en_ref": "Banjo: ........."}
@@ -29860,7 +29860,7 @@
 {"id": 29859, "en": "Tashiro: ¡Aoba e Ibuki también! ¿¡Qué hacen todos aquí!?", "en_ref": "Tashiro: Aoba and Ibuki too! Why are you all here!?"}
 {"id": 29860, "en": "Segundo: ...Capitán, es imposible que gobierne usted solo\nesta nave.", "en_ref": "Vice Captain: ...It's impossible for you to control this ship\nby yourself, Captain."}
 {"id": 29861, "en": "Tashiro: ¡P-Pero... entonces, ustedes...!", "en_ref": "Tashiro: B-But... then you'll all...!"}
-{"id": 29862, "en": "Hyuga: Bah, nosotros dimos la vida por perdida cuando\naparecieron las Evangelions en serie en el cuartel\ngeneral de Nerv.", "en_ref": "Hyuga: Ah, we threw away our lives the moment the\nmass-produced Evangelions showed up at Nerv HQ."}
+{"id": 29862, "en": "Hyuga: Bah, nosotros dimos la vida por perdida cuando\naparecieron las Evangelion en serie en el cuartel general\nde Nerv.", "en_ref": "Hyuga: Ah, we threw away our lives the moment the\nmass-produced Evangelions showed up at Nerv HQ."}
 {"id": 29863, "en": "Aoba: Además, somos miembros de Londo Bell... y también\nde las SDF. Por el futuro de la humanidad, la vida es un\nprecio pequeño.", "en_ref": "Aoba: Besides, we're members of Londo Bell... and the\nSDF too. For mankind's future, our lives are a small price."}
 {"id": 29864, "en": "Maya: Así que no se preocupe por nosotros, por favor.", "en_ref": "Maya: So please don't worry about us."}
 {"id": 29865, "en": "Tashiro: ...", "en_ref": "Tashiro: ..."}
@@ -30650,7 +30650,7 @@
 {"id": 30649, "en": "Shinji: Q-Qué...", "en_ref": "Shinji: Wh-What..."}
 {"id": 30650, "en": "Asuka: ¡Eso, que venga! ¡Les enseñaré a todos que yo\nsola me basto y me sobro contra un Ángel!", "en_ref": "Asuka: Oh, bring it on! I'll show everyone else that I'm\nenough to handle an Angel all by myself!"}
 {"id": 30651, "en": "Shinji: Pero sería mejor que nos ayudaran todos...", "en_ref": "Shinji: But it'd be better to have everyone help..."}
-{"id": 30652, "en": "Asuka: ¿¡Eres idiota!? ¿¡Para qué te crees que se\nhicieron las Evangelions!?", "en_ref": "Asuka: Are you stupid!? What do you think the\nEvangelions were built for!!"}
+{"id": 30652, "en": "Asuka: ¿¡Eres idiota!? ¿¡Para qué te crees que se\nhicieron las Evangelion!?", "en_ref": "Asuka: Are you stupid!? What do you think the\nEvangelions were built for!!"}
 {"id": 30653, "en": "Misato: Esto no es Tokio-2, construida para luchar\ncontra los Ángeles. Y aquí están la Macross y las\ninstalaciones clave del DC...", "en_ref": "Misato: This isn't Tokyo-2, which was built with Angel\nbattles in mind. And the Macross and important DC\nfacilities are here..."}
 {"id": 30654, "en": "Misato: Así que esta vez golpearemos al objetivo en la\nmisma orilla, antes de que toque tierra. Las Unidades\n01 y 02 atacarán de cerca...", "en_ref": "Misato: So this time, we'll hit the target hard at the\nwater's edge right before it lands. Unit-01 and Unit-02\nattack the target at close range..."}
 {"id": 30655, "en": "Misato: La Unidad 00 apoyará y protegerá la Reinforce\nJr. Que el Ángel no pise la isla. ¿Entendido?", "en_ref": "Misato: Unit-00 provides backup and guards the\nReinforce Jr. Don't let the Angel land on the island. Got\nit?"}

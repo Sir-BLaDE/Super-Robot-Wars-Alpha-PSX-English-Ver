@@ -1,75 +1,75 @@
 #95 Gaza D (MA)
-The Gaza D's mobile armor form.
-In this form it can also fly in the atmosphere.
+Forma mobile armor del Gaza D.
+Así también vuela en la atmósfera.
 #96 Galluss-J
-A ground-type MS built by Neo Zeon for the Earth campaign. Made for melee, its signature weapon is the Arm Punch, which extends its arm.
+MS terrestre de Neo Zeon para la campaña de la Tierra. Hecho para luchar de cerca, destaca el puñetazo Arm Punch, que alarga el brazo.
 #97 Zssa
-A rear support MS built by Neo Zeon. Meant to fight alongside the melee-oriented Galluss-J, it gives covering fire with missiles all over its body. With a booster that even lets it fly in the atmosphere, it can also raid enemy lines, fire its missiles and pull out. It also carries a beam saber for close combat once the booster and missile pods are dropped.
+MS de apoyo de Neo Zeon. Acompaña al Galluss-J, que lucha de cerca, y lo cubre con misiles por todo el cuerpo. Con un propulsor que hasta lo hace volar en la atmósfera, puede entrar entre el enemigo, soltar los misiles y salir. Sin propulsor ni misiles, usa un sable de rayos.
 #98 R-Jarja
-A Neo Zeon MS for melee and for knights (commanders). Its concept follows the YMS-15 Gyan, a Zeon MS of the One Year War. Its signature weapon is a beam rifle with a bayonet.
+MS de Neo Zeon para luchar de cerca y para caballeros (comandantes). Sigue la idea del YMS-15 Gyan de Zeon. Destaca su rifle de rayos con bayoneta.
 #99 Dreissen
-Neo Zeon's final Dom-type MS. Built for the Earth landing, it also performs well in space. Mostly armed for melee, its signature weapon is the Tri-Blade cutter.
+Último MS tipo Dom, de Neo Zeon. Hecho para la Tierra, rinde también en el espacio. Lucha de cerca, y destaca su cuchilla Triple Cuchilla.
 #100 Hamma Hamma
-A prototype MS built by Neo Zeon. Thrusters all over its body give it high mobility. The triple beam guns on its arms are wired psycommu weapons for all-range attacks. A strong unit, but it suits only certain pilots, so it was never mass-produced. Mashymre flew it and wrecked Judau's Zeta.
+Prototipo de MS de Neo Zeon. Muy móvil gracias a sus propulsores. Los triples cañones de los brazos son armas psycommu con cable. Es bueno, pero pocos pueden llevarlo y no se hizo en serie. Con él, Mashymre destrozó el Zeta de Judau.
 #101 Bawoo
-A transformable MS built by Neo Zeon. Its upper and lower halves split into the Bawoo Attacker and Bawoo Nutter, the Nutter being radio-guided by the Attacker. Glemy's prototype is all orange, with the kanji for "Flying Dragon" on its skirt. Mass-produced units are green.
+MS transformable de Neo Zeon. Se parte en dos, el Bawoo Attacker y el Bawoo Nutter, que el Attacker guía por radio. El prototipo de Glemy es naranja y lleva "Dragón Volador" en kanji en la falda. Los de serie son verdes.
 #102 Zaku III
-A prototype Neo Zeon MS, the final Zaku type. A versatile unit that swaps weapons as needed. But it lost to the Doven Wolf in firepower and thrust, so few were made.
+Prototipo de Neo Zeon, el último tipo Zaku. Versátil, cambia de armas según la misión. Pero el Doven Wolf lo superó en potencia, y se hicieron pocos.
 #103 Zaku III Kai
-A custom Zaku III. Based on its assault loadout, with more thrust and some new weapons. Mashymre, loyal to Haman, flew it against Rakan's Space Wolf unit, which sided with Glemy.
+Zaku III a medida, sobre su versión de asalto, con más empuje y armas nuevas. Mashymre, leal a Haman, luchó con él contra la unidad de Rakan, que apoyaba a Glemy.
 #104 Doven Wolf
-A heavy MS built by Neo Zeon. Its design drew on the Psyco Gundam Mk-II, and it carries wired incoms, quasi-psycommu weapons that anyone can use. Weapons all over its body give it great firepower. A few were mass-produced for Rakan's Space Wolf unit, which served Glemy. Rakan's unit has hidden arms in its forearms that normal units lack.
+MS pesado de Neo Zeon. Se inspira en el Psyco Gundam Mk-II y lleva incoms con cable, casi psycommu, que cualquiera puede usar. Con armas por todo el cuerpo, pega muy fuerte. Se hicieron unos pocos para la unidad Lobo Espacial de Rakan, al servicio de Glemy. Los suyos llevan brazos ocultos que los normales no tienen.
 #105 Geymalk
-A Neo Zeon Newtype MS, armed all over with heavy weapons like its hyper mega particle cannon. Its child funnels launch from mother funnels in two stages, so they can strike from farther than other models' funnels. Chara, loyal to Haman to the end, flew it against Glemy's mass-produced Qubeleys.
+MS para Newtypes de Neo Zeon, lleno de armas pesadas, como su cañón de hipermegapartículas. Sus funnels hijos salen de funnels madre, y llegan más lejos que otros. Chara, leal a Haman, luchó con él contra los Qubeley de serie de Glemy.
 #106 Qubeley Mk-II
-A prototype Neo Zeon Newtype MS, improved from Haman's prototype Unit 1. The black prototype Unit 2 is flown by Ple. The main change is a three-pronged beam saber that doubles as a beam gun, slightly raising its power; otherwise it matches Unit 1.
+Prototipo para Newtypes de Neo Zeon, mejora del de Haman. El prototipo 2, negro, es de Ple. Cambia el sable de rayos, de tres puntas, que también dispara y sube un poco la potencia. En lo demás es igual.
 #107 Qubeley Mk-II
-A prototype Neo Zeon Newtype MS, improved from Haman's prototype Unit 1. The red prototype Unit 3 is flown by Ple Two. Unlike Unit 2, it has a psycommu controller that allows remote control; otherwise it matches Units 1 and 2.
+Prototipo para Newtypes de Neo Zeon, mejora del de Haman. El prototipo 3, rojo, es de Ple Dos. A diferencia del 2, lleva un control psycommu a distancia. En lo demás es igual que los otros dos.
 #108 Quin Mantha
-A giant Neo Zeon Newtype MS. Besides psycommu funnels, it has mega particle cannons and beam sabers for close combat. Its head doubles as an escape pod and can fly alone. Neo Zeon's strongest MS, Glemy's trump card, flown by Ple Two to crush the Gundam Team.
+Enorme MS para Newtypes de Neo Zeon. Además de funnels, lleva cañones de megapartículas y sables de rayos. Su cabeza es cápsula de escape y vuela sola. Es el más fuerte de Neo Zeon, la baza de Glemy: Ple Dos aplastó con él al Equipo Gundam.
 #109 Endra
-A cruiser used by Neo Zeon.
-Several sister ships in other colors exist, like the yellow Mindora and navy Sandra.
+Crucero de Neo Zeon.
+Tiene hermanos de otros colores, como el Mindora, amarillo, y el Sandra, azul.
 #110 Nu Gundam
-A Newtype MS built by Anaheim Electronics with all its might at the request of the Federation's Londo Bell. Its pilot Amuro helped design it; a super high-performance unit, the culmination of all Gundams. The psycoframe, a new material supplied by Neo Zeon leader Char Aznable, is used around its cockpit and drive system, giving it superb response and agility. The psycoframe also controls its signature weapon, fin funnels, the first psycommu weapons on a Gundam.
-Fin funnels are bigger and stronger than normal funnels; besides firing as mega particle guns, several can combine to make a magnetic field and deploy a beam barrier. It also carries a balanced set of beam, solid and melee weapons.
-It fought Char's Sazabi to the death on the falling Axis, then, to stop Axis's fall, formed a mysterious force field through psycoframe resonance. With its arms, performance and Amuro's skill, it is no stretch to call it the strongest Gundam.
+MS para Newtypes en el que Anaheim Electronics puso todo, a petición de Londo Bell, de la Federación. Amuro, su piloto, ayudó a diseñarlo; es la culminación de todos los Gundam. Lleva alrededor de la cabina psycoframe, un material nuevo que cedió Char Aznable, líder de Neo Zeon, y por eso responde y se mueve de maravilla. La psycoframe controla también su arma más famosa, los fin funnels, las primeras armas psycommu de un Gundam.
+Son mayores y más fuertes que los normales; además de disparar, varios juntos crean un campo magnético y una barrera de rayos. Lleva también un buen surtido de armas de rayos, de munición y de cerca.
+Luchó a muerte con el Sazabi de Char en Axis, que caía, y para frenarlo creó un campo de fuerza misterioso por resonancia de la psycoframe. Por armas, rendimiento y la destreza de Amuro, no es exagerado llamarlo el Gundam más fuerte.
 #111 Nu Gundam HWS
-The full armor concept of past Gundam plans applied to the Nu Gundam. Fitted with the Heavy Weapon System, its added boosters keep it mobile despite the weight of armor like its enlarged shield. It also carries a hyper mega rifle for more firepower.
+La idea del Full Armor llevada al Nu Gundam. Con el Heavy Weapon System lleva propulsores extra que compensan el peso del blindaje y del gran escudo. También tiene un Hipermegarrifle.
 #112 Re-GZ (BWS)
-The Re-GZ's mobile armor form, fitted with its Back Weapon System. Its agility, long-range cruising and firepower rise sharply. But the BWS is nearly disposable; once it splits off into MS form, it cannot be refitted (in the field).
+Forma mobile armor del Re-GZ, con el Back Weapon System. Gana mucha agilidad, autonomía y potencia. Pero el BWS es casi de usar y tirar: si se suelta para ser MS, no se puede volver a montar en combate.
 #113 Re-GZ
-A prototype MS built by Anaheim Electronics and used by Londo Bell. A simplified mass-production prototype of the Zeta Gundam, it becomes a mobile armor by wearing its Back Weapon System. This keeps performance high while easing production. But it was still far costlier than other mass-produced units, and only Londo Bell's single unit saw service. "Re-GZ" stands for "Refined Gundam Zeta."
+Prototipo de MS de Anaheim Electronics que usa Londo Bell. Zeta Gundam simplificado para hacerlo en serie, se vuelve mobile armor con el Back Weapon System. Así es fácil de hacer sin perder mucho. Pero seguía siendo mucho más caro que otros, y solo se usó el de Londo Bell. "Re-GZ" viene de "Refined Gundam Zeta".
 #114 Jegan
-A mass-produced Federation MS, built by Anaheim Electronics with all its GM series know-how. Thrusters across its body make it mobile, and it carries a wide range of weapons. Londo Bell's mainstay, it was still in use in the U.C. 0120s of Gundam F91.
+MS de serie de la Federación, en el que Anaheim Electronics puso todo lo aprendido con los GM. Muy móvil y con muchas armas. Es el principal de Londo Bell, y aún se usa en la época de Gundam F91.
 #115 Ra Cailum
-Flagship of the Federation's Londo Bell. Besides its launch catapults, it has a landing deck at its stern. It also has a well-armored battle bridge apart from its normal bridge. The Jeanne d'Arc seen in Victory Gundam is its sister ship.
+Buque insignia de Londo Bell, de la Federación. Además de catapultas, tiene cubierta de aterrizaje a popa, y un puente de combate blindado aparte del normal. La Jeanne d'Arc de Victory Gundam es su hermana.
 #116 Geara Doga
-A mass-produced MS of Char Aznable's Neo Zeon. The culmination of Zeon tech so far, it swaps gear to suit the mission for high versatility. Easy to produce, it is Neo Zeon's mainstay. As per Zeon tradition, units of platoon leaders and up have head horns.
+MS de serie del Neo Zeon de Char Aznable. Culmina la técnica de Zeon y, cambiando de equipo, sirve para todo. Fácil de fabricar, es su MS principal. Como es tradición en Zeon, los jefes llevan cuerno.
 #117 Geara Doga
-Rezin's Geara Doga, custom-tuned as her personal unit and repainted mainly blue.
+Geara Doga de Rezin, ajustado para ella y pintado sobre todo de azul.
 #118 Jagd Doga
-A Newtype MS of Char Aznable's Neo Zeon. It reuses the Geara Doga's movable frame, but has a higher-output generator. Added apogee motors and more greatly boost its mobility and agility. Besides many weapons it carries funnels, but it is a rush job, not quite enough as a Newtype unit. Two saw combat; Gyunei's is blue, with a long head antenna.
+MS para Newtypes del Neo Zeon de Char Aznable. Usa el armazón móvil del Geara Doga con más generador, y más propulsores lo hacen mucho más móvil y ágil. Además de muchas armas lleva funnels, pero está hecho deprisa y no acaba de bastar para un Newtype. Se usaron dos; el de Gyunei es azul, con la antena larga.
 #119 Jagd Doga
-A Newtype MS of Char Aznable's Neo Zeon. Quess's unit of the two used in combat, known for its reddish colors and a head antenna shorter than Gyunei's. Instead of Gyunei's beam assault rifle, it wields a mega gatling gun.
+MS para Newtypes del Neo Zeon de Char Aznable. Es el de Quess, rojizo y con la antena más corta que el de Gyunei. En lugar del rifle de asalto de rayos de este lleva una megagatling.
 #120 Alpha Azieru
-A giant Newtype mobile armor of Char Aznable's Neo Zeon, the trump card of the plan to freeze Earth by dropping Axis. A giant Sturm thruster unit where legs would be makes it quite agile for its size. Quess Paraya flew it, tormenting Londo Bell with funnels and overwhelming firepower.
+Enorme mobile armor para Newtypes del Neo Zeon de Char Aznable, la baza del plan de congelar la Tierra con Axis. Un gran propulsor en lugar de piernas lo hace ágil para su tamaño. Quess Paraya atormentó a Londo Bell con sus funnels y su potencia.
 #121 Sazabi
-A Newtype MS of Char Aznable's Neo Zeon. Its built-in psycoframe gives it response far beyond older units. Heavily armored, yet thrusters all over make it agile and fast, a mighty unit fit for Neo Zeon's leader Char. Besides funnels it carries mega particle guns and more for great firepower.
+MS para Newtypes del Neo Zeon de Char Aznable. Con psycoframe, responde mucho mejor que los anteriores. Muy blindado, pero ágil y rápido por sus propulsores, es digno de Char, el líder de Neo Zeon. Además de funnels lleva cañones de megapartículas y mucho más.
 #122 Rewloola
-Flagship of Char Aznable's Neo Zeon, developed from Zeon's Gwazine-class of the One Year War. A large ship with top-class MS capacity and firepower.
+Buque insignia del Neo Zeon de Char Aznable, derivado de la clase Gwazine. Es grande, y de lo mejor en MS y potencia.
 #123 Gundam F90V
-A high-performance small MS built in the Formula Project of SNRI, the Federation's Strategic Naval Research Institute. The F90 itself is made for melee, but by adding weapons to hardpoints all over, it can handle any battle. The VSBR type aims to raise overall combat power, with the latest beam weapon, the V.S.B.R. (Variable Speed Beam Rifle), and a beam shield. So it looks like the Gundam F91.
+MS pequeño de alto rendimiento del Proyecto Formula del SNRI, el instituto naval de la Federación. El F90 está hecho para luchar de cerca, pero poniéndole armas en los anclajes sirve para todo. El tipo VSBR busca más poder con el V.S.B.R., un rifle de rayos de velocidad variable, y un escudo de rayos. Por eso se parece al Gundam F91.
 #124 Gundam F91
-A high-performance small MS built in the Formula Project of SNRI, the Federation's Strategic Naval Research Institute. Officially read "Formula Ninety-One." Based on data from the earlier F90, it adopts new tech like a beam shield, a high-output generator and a bio-computer that grows stronger in sync with the pilot's mind. It also has more fixed weapons, like its mega machine cannons.
-When the Crossbone Vanguard attacked Side 4, Seabook, a pilot by chance, managed to link the unfinished bio-computer and took it into battle. When it reaches its limit, parts open to vent heat, and paint peeling off in the heat leaves trails like afterimages. These are the "afterimages with mass" that fool enemy sensors and eyes.
+MS pequeño de alto rendimiento del Proyecto Formula del SNRI, el instituto naval de la Federación. Se lee "Formula Ninety-One". Parte de datos del F90 y añade técnicas nuevas, como el escudo de rayos, un gran generador y un bioordenador que se hace más fuerte al compás de la mente del piloto. También tiene más armas fijas, como sus megaametralladoras.
+Cuando Crossbone Vanguard atacó Side 4, Seabook, piloto por casualidad, logró conectar el bioordenador, aún sin acabar, y luchó con él. Al límite, abre piezas para soltar calor, y la pintura que se desprende deja como imágenes residuales. Son las "imágenes residuales con masa", que engañan a sensores y ojos.
 #125 Vigna Ghina
-A prototype Crossbone Vanguard commander's MS. Fin nozzles, evolved from the Berga Dalas's shelf nozzles, make it highly mobile.
+Prototipo de MS de comandante de Crossbone Vanguard. Muy móvil por sus toberas de aleta, evolución de las del Berga Dalas.
 #126 Rafflesia
-A giant space mobile armor built in the Rafflesia Project of Crossbone Vanguard leader Carozzo. Shaped like five petals, it carries weapons for every direction and range. It is controlled through cables linked to Carozzo's iron mask.
+Enorme mobile armor espacial del Proyecto Rafflesia de Carozzo, líder de Crossbone Vanguard. Como una flor de cinco pétalos, tiene armas para toda dirección y distancia. Se maneja con cables unidos a la máscara de hierro.
 #127 Berga Giros
-A commander's MS built by the Buch Concern, parent of the Crossbone Vanguard. Its movable shelf nozzle thrusters give it mobility no earlier unit had. Its sensors and thrusters are better than those of its cousin, the Berga Dalas.
+MS de comandante del consorcio Buch, matriz de Crossbone Vanguard. Sus propulsores móviles le dan una agilidad nunca vista. Tiene mejores sensores y propulsores que su primo, el Berga Dalas.
 #128 Berga Giros
-A commander's MS built by the Buch Concern, parent of the Crossbone Vanguard. These colors mark Zabine's unit, leader of the elite Black Vanguard.
+MS de comandante del consorcio Buch, matriz de Crossbone Vanguard. Es el de Zabine, jefe de la élite, la Black Vanguard.
 #129 Berga Dalas
-A commander's MS built by the Buch Concern, parent of the Crossbone Vanguard. Specced for close combat. A little weaker than the Berga Giros, but armed nearly the same.
+MS de comandante del consorcio Buch, matriz de Crossbone Vanguard. Hecho para luchar de cerca. Rinde algo menos que el Berga Giros, con casi las mismas armas.

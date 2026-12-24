@@ -1,92 +1,91 @@
 #130 Victory Gundam
-Formally the "Victory Gundam."
-A multiple mobile suit built by the League Militaire, seeking the image of past Gundams.
-Its structure seems modeled on the first Gundam: a Core Fighter, Top Limb (hanger) and Bottom Limb (boots). High performance and versatility, plus ease of production, make it the League's mainstay. All parts but the Core Fighter are mass-produced as expendables, and Uso even used this to ram enemies with the Bottom Limb.
+Su nombre oficial es "Victory Gundam".
+Mobile suit múltiple de la Liga Militar, que busca la imagen de los Gundam del pasado.
+Su estructura parece inspirada en el primer Gundam: Core Fighter, Top Limb (hangar) y Bottom Limb (botas). Rinde mucho, es versátil y fácil de fabricar: es el MS principal de la Liga. Todo menos el Core Fighter se hace en serie como material fungible, y Uso hasta lanzaba el Bottom Limb contra el enemigo.
 #131 Top Fighter (V)
-A fighter formed by the Core Fighter and the Top Limb, the Victory's upper body. Its arms still move in this form, so it can use not only its beam rifle but its beam saber and beam shield. It takes this form after a Bottom Limb attack, so it is used often.
+Caza que forman el Core Fighter y el Top Limb, el torso del Victory. Así aún mueve los brazos, y puede usar el rifle, el sable y el escudo de rayos. Queda así tras atacar con el Bottom Limb, por lo que se usa a menudo.
 #132 Core Fighter (V)
-A small fighter and escape pod that forms the Victory Gundam's cockpit block.
-Unlike other Gundams' Core Fighters, it forms the head and chest, not the belly. It can also dock with the Top Limb (upper body) as the Top Fighter, or with the Bottom Limb (lower body) as the Bottom Fighter. With a Minovsky flight system, it can hover at low altitude.
+Pequeño caza y cápsula de escape, la cabina del Victory Gundam.
+A diferencia de otros Core Fighter, forma la cabeza y el pecho, no el vientre. También se une solo al Top Limb (torso) como Top Fighter o al Bottom Limb (piernas) como Bottom Fighter. Con su sistema de vuelo Minovsky puede flotar a baja altura.
 #133 V-Dash Gundam
-Formally the "Victory Dash Gundam." The Victory Gundam fitted with the optional Overhang Pack, a large beam cannon that doubles as a booster, sharply raising its arms and thrust.
-When it separates in this state, the Overhang Pack attaches to the Core Fighter to form the Core Booster (not in the game).
+Su nombre oficial es "Victory Dash Gundam". Es el Victory Gundam con el Overhang Pack, un gran cañón de rayos que también es propulsor, y que le da mucha más potencia y empuje.
+Si se separa así, el Overhang Pack se une al Core Fighter y forma el Core Booster (no sale en el juego).
 #134 Top Fighter (VD)
-The V-Dash Gundam after shedding its Bottom Parts and Overhang Pack. Same shape and performance as the Victory's Top Fighter.
+V-Dash Gundam sin las piernas ni el Overhang Pack. Es igual en todo al Top Fighter del Victory.
 #135 Core Fighter (VD)
-A small fighter and escape pod that forms the V-Dash Gundam's cockpit block. Unlike other Gundams' Core Fighters, it forms the head and chest, not the belly. The Victory and V-Dash share the same head and chest, so the Core Fighter is identical.
+Pequeño caza y cápsula de escape, la cabina del V-Dash Gundam. A diferencia de otros, forma la cabeza y el pecho, no el vientre. El Victory y el V-Dash los tienen iguales, así que el Core Fighter es idéntico.
 #136 V2 Gundam
-Formally the "Victory Two Gundam." As the name says, the Victory's successor, built with the latest tech as the League Militaire's symbol. It becomes Uso's second machine.
-Like the Victory, it consists of a Core Fighter, Top Limb and Bottom Limb. Its key feature is the Minovsky Drive System. This gives it thrust far beyond fusion engines, and emits charged particle beams from V-shaped wings on its back for attack and defense (the "Wings of Light").
-But it loses the Victory's ease of production; only two Core Fighters, which house the Minovsky Drive, seem to have been built (one was lost when Oliver rammed the Adrastea). So the Top and Bottom Limbs seem not to have been mass-produced either, and it never used the Victory's trick of ramming with the Bottom Limb.
-The League is also said to have built the "Second V" (or "V Second"), a Victory with V2-level performance.
+Su nombre oficial es "Victory Two Gundam". Es el sucesor del Victory, hecho con la última técnica como símbolo de la Liga Militar. Es la segunda máquina de Uso.
+Como el Victory, lo forman Core Fighter, Top Limb y Bottom Limb. Su clave es el Minovsky Drive, que le da un empuje muy superior al de un motor de fusión y suelta por las alas en V de la espalda haces de partículas para atacar y defender: las "Alas de Luz".
+Pero ya no es fácil de fabricar: parece que solo se hicieron dos Core Fighter, que llevan el Minovsky Drive (uno se perdió cuando Oliver embistió la Adrastea). Por eso el Top y el Bottom Limb tampoco se harían en serie, y nunca lanzó el Bottom Limb como el Victory.
+Dicen que la Liga hizo también el "Second V" (o "V Second"), un Victory a la altura del V2.
 #137 V2 Assault Gundam
-One of the add-on forms using the hardpoints all over the body, which the Victory used only for the Overhang Pack; suited to short and mid range.
-With an I-field generator, anti-beam armor, VSBRs, a mega beam rifle and a mega beam shield, this assault form stresses defense as much as offense. In the anime, Uso deployed the Wings of Light and the Mega Beam Shield's barrier bits to shield units behind him.
+Una de las formas que aprovecha los anclajes de todo el cuerpo, que el Victory solo usaba para el Overhang Pack. Es para corta y media distancia.
+Con Campo I, blindaje contra rayos, VSBR, megarrifle y megaescudo de rayos, cuida la defensa tanto como el ataque. En el anime, Uso protegió a los de detrás con las Alas de Luz y los bits de barrera del megaescudo de rayos.
 #138 V2 Buster Gundam
-One of the add-on forms using the hardpoints all over the body, which the Victory used only for the Overhang Pack.
-It carries a long range cannon, spray beam pods and micro-missile pods. Made for long-range fire, it stresses firepower.
-Its long range cannon is devastating, sinking enemy battleships in one shot.
+Una de las formas que aprovecha los anclajes de todo el cuerpo, que el Victory solo usaba para el Overhang Pack.
+Lleva un cañón de largo alcance, el Rociador de Rayos y micromisiles. Es para disparar de lejos y prima la potencia.
+Su cañón es demoledor: hunde un acorazado de un disparo.
 #139 V2 Assault Buster Gundam
-The Assault and Buster options are designed not to interfere when worn together. With both on at once, it is called the V2 Assault Buster Gundam. It is a mass of weapons, but the Minovsky Drive's immense output means thrust barely suffers. A phantom form seen only once in the anime. In overall performance and length of name, it ranks near the top of Universal Century Gundams.
+Los equipos Assault y Buster no se estorban, y con los dos a la vez se llama V2 Assault Buster Gundam. Es un montón de armas, pero el Minovsky Drive es tan fuerte que apenas pierde empuje. Es una forma fantasma: en el anime salió solo una vez. En rendimiento y en largo del nombre, está entre los primeros Gundam del Siglo Universal.
 #140 Core Fighter (V2)
-An ultra-fast fighter and escape pod that forms the V2 Gundam's cockpit block. Like the Victory's, it forms the head and chest, not the belly. It houses the Minovsky Drive unit, so even alone it is amazingly fast.
+Caza rapidísimo y cápsula de escape, la cabina del V2 Gundam. Como el del Victory, forma la cabeza y el pecho, no el vientre. Lleva el Minovsky Drive, así que hasta solo es asombrosamente rápido.
 #141 Victory Gundam Hexa
-Formally the "Victory Gundam Hexa." A Victory with stronger comms for commanders. Outwardly, the V-shaped head antenna is gone, and high-performance sensors sit where its ears would be. Apart from the head, it is identical to the Victory Gundam.
+Su nombre oficial es "Victory Gundam Hexa". Es un Victory con mejores comunicaciones, para comandantes. Por fuera no tiene la antena en V, y lleva buenos sensores donde irían las orejas. Salvo la cabeza, es idéntico al Victory Gundam.
 #142 Top Fighter (VH)
-The Top Limb docked with the Hexa's Core Fighter. Save for head and comms, it equals the Victory's.
+El Top Limb unido al Core Fighter del Hexa. Salvo cabeza y comunicaciones, es como el del Victory.
 #143 Core Fighter (VH)
-A small fighter and escape pod that forms the Victory Gundam Hexa's cockpit block. Since the Victory's Core Fighter houses the head, the Hexa's differs slightly in shape. It can also serve as a Top Fighter or Bottom Fighter.
+Pequeño caza y cápsula de escape, la cabina del Victory Gundam Hexa. Como el Core Fighter guarda la cabeza, el del Hexa cambia un poco de forma. También puede ser Top Fighter o Bottom Fighter.
 #144 Gun-EZ
-A mass-produced MS built by the League Militaire alongside the Victory Gundam. It lacks the Victory's transformation and separation, but its base performance is far above Federation mass-produced units. In the anime it was mainly used by the Shrike Team.
+MS de serie que la Liga Militar hizo a la vez que el Victory Gundam. No se transforma ni se separa como él, pero rinde muy por encima de los MS de serie de la Federación. En el anime lo usaba sobre todo el Equipo Shrike.
 #145 Gunblaster
-A Gun-EZ with a booster pack for more mobility. Like the Gun-EZ, many were built and sent to the front. Its backpack's shape gives it the nickname "Twin Tail."
+Gun-EZ con una mochila propulsora que lo hace más ágil. También se hicieron muchos. Por la forma de la mochila lo llaman "Twin Tail".
 #146 White Ark
-A small League Militaire ship for air and space, carrying four MS on its wings. Crewed by Marbet and the children, it served as the mothership of Uso's group when apart from the Reinforce Jr. It can enter the atmosphere alone.
+Pequeña nave de la Liga Militar para aire y espacio, con cuatro MS sobre las alas. Con Marbet y los niños, fue la nave de Uso y los suyos lejos de la Reinforce Jr. Entra sola en la atmósfera.
 #147 Reinforce Jr.
-A League Militaire space cruiser and flagship of its fleet. It was hastily built from the old Federation ship Reinforce (likely the Space Ark's class from Gundam F91) and parts of the captured Zanscare battleship Squid. In the anime, its beam ram was used as a weapon only once. In the end, Gomez, Jin Jahanam and others rammed it into the Zugan fleet to open a path, and it sank.
+Crucero espacial y buque insignia de la Liga Militar. Se hizo deprisa con la vieja nave federal Reinforce (parece de la clase de la Space Ark de Gundam F91) y partes del acorazado Squid, capturado a Zanscare. En el anime usó su espolón de rayos solo una vez. Al final, Gomez, Jin Jahanam y otros embistieron con ella a la flota de Zugan para abrir paso, y se hundió.
 #148 Zoloat
-Zanscare's first mass-produced MS. A well-balanced unit that became the basis of later Zanscare MS. Its signature weapon is the five-barreled beam strings on its shoulders, used in combat and to capture enemies.
+Primer MS de serie de Zanscare. Muy equilibrado, fue la base de los siguientes. Destacan los hilos de rayos de los hombros, cinco hilos de rayos para luchar y para capturar al enemigo.
 #149 Shokew
-A prototype ground MS built by Zanscare's BESPA. Like other BESPA units, it flies with a beam rotor. It was also the first MS Uso piloted. Its trials led to its official adoption, and it became the base of the Rig Shokew.
+Prototipo de MS terrestre de BESPA, de Zanscare. Como otros de BESPA, vuela con un rotor de rayos. Fue el primer MS que pilotó Uso. Tras las pruebas se adoptó, y fue la base del Rig Shokew.
 #150 Contio
-A BESPA space MS. The wired shot claws on its shoulders strike enemies from blind spots. An excellent unit, but its controls are complex, demanding great skill to master. Prototype and mass-produced types exist.
+MS espacial de BESPA. Las garras con cable de sus hombros atacan desde ángulos muertos. Es excelente, pero de mandos complejos, y pide mucha destreza. Hay prototipos y unidades de serie.
 #151 Ricarl
-A large mobile armor used by BESPA in the atmosphere. Fast, well armed and long-ranged. Besides combat, officers ride it to command and travel. The League Militaire seems to have called it the "Frying Pan."
+Gran mobile armor de BESPA para la atmósfera. Rápido, bien armado y con autonomía. Además de luchar, lleva a oficiales para mandar o viajar. La Liga Militar parece que lo llamaba "la Sartén".
 #152 Gedlav
-A mass-produced Zanscare MS. Built for ground combat, it rides the Einrad, a tire-shaped support machine for offense and defense. With its arm beam shields out, the Einrad has no blind spots, troubling the League. Nicknamed "Tire."
+MS de serie de Zanscare. Terrestre, va montado en el Einrad, una máquina con forma de neumático para atacar y defender. Con los escudos de los brazos no tiene ángulos muertos, y dio guerra a la Liga. Lo llaman "Neumático".
 #153 Rig Shokew
-A mass-produced BESPA MS, the production model of the Shokew that Chronicle tested on Earth. The Imperial Guard in Zanscare's homeland uses a custom version.
+MS de serie de BESPA, salido del Shokew que Chronicle probó en la Tierra. La Guardia Imperial de Zanscare usa uno especial.
 #154 Doggorla
-A giant BESPA mobile armor. Its long body, the Tail Rad, consists of containers that can each move. It can shed damaged containers and rejoin the rest, avoiding loss of function from partial damage. There is a green space unit flown by Broho and an orange unit for gravity flown by Lupe Cineau. In the anime, it used cloud-shaped dummy balloons in battle, looking just like the opening of a certain classic anime of old folk tales.
+Enorme mobile armor de BESPA. Su largo cuerpo, el Tail Rad, son contenedores que se mueven solos. Suelta los dañados y une el resto, y así no pierde funciones. Hay uno verde para el espacio, de Broho, y otro naranja para la gravedad, de Lupe Cineau. En el anime luchó entre globos con forma de nube, y parecía el principio de cierto clásico del anime de cuentos tradicionales.
 #155 Zanneck
-A prototype BESPA MS. Known for the powerful long-range particle cannon Zanneck Cannon and the two huge particle accelerators on its back that power it. Fuala, back from exile in space, flew it, tormenting the League Militaire with shots from high altitude on its sub-flight system, the Zanneck Base.
-To track enemies, it carries a psycommu-like system that syncs with Fuala's bells, letting her sense the foe directly.
-In the novels, the League called it "Crescent Moon Boofoo."
+Prototipo de MS de BESPA. Destaca por su potente cañón de partículas de largo alcance, el Cañón Zanneck, y por los dos enormes aceleradores de la espalda que lo alimentan. Fuala, que volvió del destierro en el espacio, atormentó a la Liga Militar disparando desde gran altura sobre el Zanneck Base.
+Para rastrear al enemigo lleva una especie de psycommu que va con los cascabeles de Fuala, y ella lo siente directamente.
+En las novelas, la Liga lo llamaba "Boofoo Media Luna".
 #156 Rig Contio
-A BESPA space MS, an upgraded Contio. Its output is far higher, and besides shot claws it carries a folding variable mega beam launcher. Chronicle flew it in a death match with Uso's V2 Gundam on the falling Angel Halo.
+MS espacial de BESPA, un Contio mejorado. Tiene mucha más potencia, y además de las garras lleva un megalanzador de rayos variable y plegable. Chronicle luchó a muerte con él contra el V2 Gundam de Uso en el Angel Halo, que caía.
 #157 Gottrlatan
-A prototype BESPA MS, Katejina's last unit. It carries a huge beam cannon with its own built-in generator. It also has strong melee weapons, able to fight at any range. The beam cannon folds onto its back in close combat.
-In the anime, it had a fierce shootout with the V2 Buster Gundam and its long range cannon.
+Prototipo de MS de BESPA, la última máquina de Katejina. Lleva un cañón de rayos enorme con generador propio. También tiene buenas armas de cerca y lucha a cualquier distancia. De cerca, pliega el cañón a la espalda.
+En el anime tuvo un duro tiroteo con el V2 Buster Gundam y su cañón de largo alcance.
 #158 Adrastea
-A landing battleship of Zanscare's Motorad fleet, known as the bike battleship. Devised by Duker Iq for Operation Earth Clean, it was mass-produced with the smaller Lysithea. On Earth its two giant wheels "leveled the ground," terrifying the League Militaire and the people of Earth. When flying, it swings its wheels out to the sides.
+Acorazado de desembarco de la flota Motorad de Zanscare, la nave moto. Lo ideó Duker Iq para la Operación Limpieza de la Tierra, y se hizo en serie con el Lysithea, más pequeño. En la Tierra "allanaba el suelo" con sus dos ruedas gigantes, para terror de la Liga y de la gente. Al volar, las abre a los lados.
 #159 Wing Gundam
-One of the five colony-made Gundams that descended to Earth in Operation Meteor. Built in the L1 colonies by Doctor J.
-As its name says, it is known for its wings, and is armored in gundanium alloy. It alone of the five Gundams can transform, into Bird Mode. This lets it fly in the atmosphere, giving it great versatility and range. Its main weapon is the Buster Rifle, which can kill in one shot. But at full power the rifle fires only three times, so it often fights up close with its beam saber. Its pilot Heero once blew it up, but Zechs, eager to fight Heero, had it rebuilt.
-#160 Wing Gundam (Bird Mode)
-The Wing Gundam's flight mode.
-Powerful and fast, in the anime it even flew carrying other mobile suits.
+Uno de los cinco Gundam de las colonias que bajaron a la Tierra en la Operación Meteor. Lo hizo el Doctor J en las colonias de L1.
+Como dice su nombre, destacan sus alas, y es de aleación gundanium. Es el único de los cinco que se transforma, en Bird Mode. Así vuela en la atmósfera, y es muy versátil y con autonomía. Su arma principal es el Rifle Buster, que mata de un disparo. Pero a plena potencia solo dispara tres veces, y a menudo lucha de cerca con el sable de rayos. Heero, su piloto, lo hizo explotar, pero Zechs lo mandó reconstruir para luchar con él.
+#160 Wing Gundam (Ave)
+Modo de vuelo del Wing Gundam.
+Potente y rápido, en el anime hasta voló cargando con otros mobile suits.
 #161 Wing Gundam Zero
-The first and strongest Gundam, built by the five scientists who designed the Gundams, after the Tallgeese. It can transform into Neo-Bird Mode, and the Wing Gundam seems to have been modeled on it.
-Its main weapon is the Twin Buster Rifle, powerful enough to destroy a colony in one shot. Its key feature is the ZERO System, which predicts enemy moves and attacks from vast past data and feeds the results straight into the pilot's brain.
-The ZERO System gives a huge edge in battle, but puts terrible strain on the pilot's brain, at times even showing visions of futures beyond the battle. It showed various futures to those who rode it, greatly shaping the Gundam pilots' actions, and in the end became Heero's unit.
-#162 Wing Zero (Neo-Bird Mode)
-Formally "Wing Gundam Zero, Neo-Bird Mode."
-The Wing Gundam Zero's flight mode, with even more thrust than the Wing Gundam's Bird Mode.
+El primer Gundam y el más fuerte, que los cinco científicos hicieron después del Tallgeese. Se transforma en Neo-Bird Mode, y parece que el Wing Gundam se inspiró en él.
+Su arma principal es el Rifle Buster Doble, capaz de destruir una colonia de un disparo. Su clave es el Sistema Zero, que con enormes datos del pasado predice al enemigo y manda el resultado al cerebro del piloto.
+Da una gran ventaja en combate, pero castiga terriblemente el cerebro, y a veces enseña futuros más allá de la batalla. Mostró varios a quienes lo pilotaron, marcó mucho a los pilotos de los Gundam, y al final fue la máquina de Heero.
+#162 Wing Zero (Neoave)
+Su nombre oficial es "Wing Gundam Zero, Neo-Bird Mode". Es su modo de vuelo, con más empuje aún que el Bird Mode del Wing Gundam.
 #163 Wing Gundam Zero Custom
-Another form of the Wing Gundam Zero.
-It cannot transform, but its larger wings let it fly in MS form. The wings also serve as heat shields for atmospheric entry and as defense against attacks. In the anime the wings not only flap but shed feathers (the movie reveals verniers between them). Its weapon is the Twin Buster Rifle, which it suddenly held when it rose from the sea. So one might think the rifle was lying in the sea, but it was likely hidden in the wings or on its back.
-Near the end, it fires the Twin Buster Rifle at full power to break the shelter of the Brussels presidential palace, held by the Mariemaia Army, and is wrecked in the process...
+Otra forma del Wing Gundam Zero.
+No se transforma, pero sus alas, más grandes, lo hacen volar como MS. También lo protegen al entrar en la atmósfera y de los ataques. En el anime, además de batirlas, suelta plumas (en la película se ven propulsores entre ellas). Su arma es el Rifle Buster Doble, que de pronto tenía en la mano al salir del mar. Parece que estuviera en el fondo, pero lo llevaría oculto en las alas o la espalda.
+Casi al final lo dispara a plena potencia para romper el refugio del palacio presidencial de Bruselas, en manos del Ejército de Mariemaia, y queda destrozado...
 #164 Gundam Deathscythe
-One of the five colony-made Gundams that descended to Earth in Operation Meteor. Built in the L2 colonies by Professor G. Armored in gundanium alloy.
-Its hyper jammer gives it high stealth, suited to covert ops. Its pilot Duo calls it the God of Death, and it has surely buried every foe it met.
-Its main weapon, the giant beam scythe it is named for, can cut enemy MS in two. It also carries a buster shield for offense and defense.
+Uno de los cinco Gundam de las colonias que bajaron a la Tierra en la Operación Meteor. Lo hizo el Profesor G en las colonias de L2, de aleación gundanium.
+Su hyper jammer lo oculta muy bien, y es ideal para misiones secretas. Duo, su piloto, lo llama el Dios de la Muerte, y seguro que ha enterrado a todo el que se cruzó con él.
+Su arma principal, la gran guadaña de rayos que le da nombre, parte en dos a un MS. También lleva el Escudo Buster.
