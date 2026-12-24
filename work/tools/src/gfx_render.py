@@ -253,11 +253,14 @@ def game_glyphs():
 def game_mask(text, track=0):
     """Máscara del texto con la fuente del juego: alto 11 (fila 8 = línea de base), avance VWF."""
     gl = game_glyphs()
-    cells = [gl.get(0xA0 if ch == ' ' else ord(ch), gl[ord('?')]) for ch in text]
-    out = np.zeros((11, max(sum(adv + track for _, adv in cells), 1)), bool)
+    cells = [gl.get(0xA0 if ch == ' ' else ch.encode('cp932')[0], gl[ord('?')]) for ch in text]
+    top = max(a.shape[0] for a, _ in cells) - 11 if cells else 0
+    top = max(top, 0)
+    out = np.zeros((11 + top, max(sum(adv + track for _, adv in cells), 1)), bool)
     x = 0
     for a, adv in cells:
-        out[:a.shape[0], x:x + a.shape[1]] |= a
+        y = top + 11 - max(a.shape[0], 11)
+        out[y:y + a.shape[0], x:x + a.shape[1]] |= a
         x += adv + track
     return out
 

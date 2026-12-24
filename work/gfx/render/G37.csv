@@ -1,13 +1,13 @@
 caja,jp,en,nota
-A1,イナーシャルキャンセラー,Inertial Canceller,
-A2,ビームコート,Beam Coat,
-A3,オーラバリア,Aura Barrier,
-A4,ピンポイントバリア,Pinpoint Barrier,
-B1,Ｉ・フィールド,I-Field,
-B2,ATフィールド,AT Field,
-B3,念動フィールド,TK Field,"Telekinesis Field no entra en 50 px (celda del japonés); abreviado"
-C1,グラビティ・テリトリー,Gravity Territory,
-C2,グラビティ・ウォール,Gravity Wall,
-D1,斬り払い,Sword Cut,glosario (pilot_skill)
-D2,分身,Mirage,igual que G22
-E1,クリティカル,Critical!,
+A1,イナーシャルキャンセラー,Cancela inercia,
+A2,ビームコート,Antirrayos,
+A3,オーラバリア,Barrera Aura,
+A4,ピンポイントバリア,Barrera Puntual,
+B1,Ｉ・フィールド,Campo I,
+B2,ATフィールド,Campo AT,
+B3,念動フィールド,Telequinesis,Telekinesis Field no entra en 50 px (celda del japonés); abreviado
+C1,グラビティ・テリトリー,Territorio G,
+C2,グラビティ・ウォール,Muro gravedad,
+D1,斬り払い,Cortar,glosario (pilot_skill)
+D2,分身,Doble,igual que G22
+E1,クリティカル,Critico!,

@@ -28,7 +28,7 @@ UNAME_MAX, UNAME_FIELD = 21, 0x16        # +0x00..+0x15
 WNAME, WNAME_MAX = 0x08, 19              # +0x08..+0x1B
 EN_SPACE = b'\xa0'                       # espacio angosto del inglés (notes/fuente_en.md)
 # casilleros de relleno (potencia 0; Gundam, Core Fighter…): no están en el glosario
-EXTRA_WEAPONS = {'ﾀﾞﾐ-': 'Dummy'}
+EXTRA_WEAPONS = {'ﾀﾞﾐ-': 'Vacío'}
 
 
 def lzss(src, size):

@@ -80,8 +80,8 @@ EXE_WINDOWS = {
 # Títulos de la partida guardada (los muestra la BIOS con su fuente SJIS, sin VWF): SJIS de ancho completo, in situ
 # (47 B de lugar c/u). Ver notes/exe_strings.md. El nombre del archivo de la card (SRWAx/SRSYS) no se toca.
 EXE_STRINGS = [
-    (0x800100F0, 'スーパーロボット大戦アルファ　システムデータ', 'ＳＲＷ　Ａｌｐｈａ　Ｓｙｓｔｅｍ', 47),
-    (0x80010120, 'スーパーロボット大戦アルファ　シナリオデータ%s', 'ＳＲＷ　Ａｌｐｈａ　Ｓｃｅｎａｒｉｏ%s', 47),
+    (0x800100F0, 'スーパーロボット大戦アルファ　システムデータ', 'ＳＲＷ　Ａｌｐｈａ　Ｓｉｓｔｅｍａ', 47),
+    (0x80010120, 'スーパーロボット大戦アルファ　シナリオデータ%s', 'ＳＲＷ　Ａｌｐｈａ　Ｐａｒｔｉｄａ%s', 47),
 ]
 VWF_TABLE_ADDR = 0x80059480
 

@@ -180,7 +180,7 @@ CONFIRM_X = 221     # "Confirm" (31 px) centrado en el recuadro del cursor (japo
 # japonés deja un "　" (12 px) entre ícono y palabra. Con VWF, "　" = 12 px pero el espacio inglés 0xA0 = 3: las
 # palabras se corrían a la izquierda bajo el ícono. Relleno con 0x20 (8 px) → palabras en x 3 / 58 / 116 / 172.
 BUTTONS_ADDR = 0x80114D24
-BUTTONS = EN_SPACE + b'Enter' + b' ' * 4 + b'Delete' + b' ' * 4 + b'Space' + b' ' * 4 + b'Back'
+BUTTONS = EN_SPACE + b'Meter' + b' ' * 4 + b'Borrar' + b' ' * 4 + b'Hueco' + b' ' * 4 + 'Atrás'.encode('cp932')
 BUTTONS_ROOM = 36                    # 35 B del japonés + NUL
 
 

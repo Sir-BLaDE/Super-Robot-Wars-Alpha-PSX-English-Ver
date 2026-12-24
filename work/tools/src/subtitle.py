@@ -49,7 +49,7 @@ LINE_Y = {1: [104], 2: [93, 120]}                             # y de los renglon
 FONT, SIZE = 'LiberationSerif-Bold', 20
 FONT_DIRS = ['/usr/share/fonts', os.path.join(WORK, 'gfx', 'fonts'), os.path.expanduser('~/.local/share/fonts')]
 
-STAGE_WORD = 'Stage'
+STAGE_WORD = 'Fase'
 STAGE_CELL = (160, 48)                 # x y ancho de 第+話 en el TIM #1
 STAGE_GAP = 5                          # espacio entre "Stage" y el primer dígito
 # (dirección, instrucción japonesa, instrucción nueva): x de 話 y de los dígitos en el encabezado

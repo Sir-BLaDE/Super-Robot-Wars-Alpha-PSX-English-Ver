@@ -1,30 +1,30 @@
 campo,jp,en,motivo
 full,ｶﾄﾙ=ﾗﾊﾞ-ﾊﾞ=ｳｨﾅ-,Quatre R. Winner,Quatre Raberba Winner = 21 B (campo de 20)
-full,暗黒大将軍,Dark Great General,"Great General of Darkness = 25 B; decisión del mantenedor 2026-09-28 (INVESTIGACION_NOMBRES), D13; en diálogos sigue el nombre largo"
+full,暗黒大将軍,General Negro,castellano
 full,ﾗｲﾃﾞｨ-ｽ=F=ﾌﾞﾗﾝｼｭﾀｲﾝ,Raidiese Branstein,Raidiese F. Branstein = 21 B
 full,ﾗｵﾃﾞｷﾔ=ｼﾞｭﾃﾞｯｶ=ｺﾞｯﾂｫ,Laodicea J. Gozzo,Laodicea Judecca Gozzo = 22 B
 full,素晴らしきﾋｨｯﾂｶﾗﾙﾄﾞ,Fab. Fitzcarraldo,"Fabulous Fitzcarraldo = 21 B; decisión del mantenedor 2026-09-28 (INVESTIGACION_NOMBRES), D06/L04"
-full,眩惑のｾﾙﾊﾞﾝﾃｽ,Dazzling Cervantes,Cervantes the Dazzler = 21 B
-full,ﾈｵ･ｼﾞｵﾝ強化兵,Neo Zeon Cyber Sldr,Neo Zeon Cyber Soldier = 22 B (glosario_revision.md punto 7)
-full,ｻﾞﾝｽｶ-ﾙ強化兵,Zanscare Cyber Sldr,Zanscare Cyber Soldier = 22 B (glosario_revision.md punto 7)
+full,眩惑のｾﾙﾊﾞﾝﾃｽ,Deslumbr. Cervantes,castellano
+full,ﾈｵ･ｼﾞｵﾝ強化兵,Cibersold. Neo Zeon,castellano
+full,ｻﾞﾝｽｶ-ﾙ強化兵,Cibersold. Zanscare,castellano
 full,東山大三郎,D. Higashiyama,Daizaburo Higashiyama (correcciones.csv) = 21 B
-full,混世魔王樊瑞,Chaos Lord Hanzui,Hanzui the Chaos Lord = 21 B
-full,激動たるｶﾜﾗｻﾞｷ,Stormy Kawarazaki,Kawarazaki The Stormy = 21 B
-short,暗黒大将軍,Dark General,campo corto de 12 B
-short,連邦軍兵,Fed Soldier,Federation Soldier = 18 B
-short,ﾃｨﾀ-ﾝｽﾞ兵,Titans Troop,Titans Soldier = 14 B
-short,強化兵,Cyber Troop,Cyber Soldier = 13 B
+full,混世魔王樊瑞,Rey Demonio Hanzui,castellano
+full,激動たるｶﾜﾗｻﾞｷ,Kawarazaki el Feroz,castellano
+short,暗黒大将軍,Gral. Negro,castellano
+short,連邦軍兵,Sold. Fed.,castellano
+short,ﾃｨﾀ-ﾝｽﾞ兵,Sold.Titanes,castellano
+short,強化兵,Cibersoldado,castellano
 short,ｾﾞﾝﾄﾗﾝ兵,Zentradi,"Zentradi Soldier = 16 B; decisión del mantenedor 2026-09-28 (INVESTIGACION_NOMBRES), D12"
 short,ﾒﾙﾄﾗﾝ兵,Meltrandi,"Meltrandi Soldier = 17 B; decisión del mantenedor 2026-09-28 (INVESTIGACION_NOMBRES), D12"
-short,謎の声,Voice,Mysterious Voice = 16 B
+short,謎の声,Voz,castellano
 short,ﾄｸﾜﾝ,Tokwan,no está en hablantes.csv
 short,ｹﾞ-ﾂ,Gates,no está en hablantes.csv
 short,ﾊｻｳｪｲ,Hathaway,no está en hablantes.csv
 short,ﾍﾞﾗ=ﾛﾅ,Berah Ronah,no está en hablantes.csv
 short,ﾄﾏ-ｼｭ,Tomache,no está en hablantes.csv
 short,ｺﾞｽﾞ,Goze,no está en hablantes.csv
-short,人工知能,A.I.,no está en hablantes.csv
-short,人工知能改,A.I. Kai,decisiones.csv
+short,人工知能,IA,castellano
+short,人工知能改,IA Kai,castellano
 short,ﾌﾞﾘｯﾄ,Bullet,apodo por defecto del protagonista (glosario)
 short,ﾕｳ,Yuu,apodo por defecto del protagonista (glosario)
 short,ﾘｮｳﾄ,Ryoto,apodo por defecto del protagonista (glosario)
@@ -33,13 +33,13 @@ short,ﾘｵ,Rio,apodo por defecto del protagonista (glosario)
 short,ﾚｵﾅ,Leona,apodo por defecto del protagonista (glosario)
 short,ｸｽﾊ,Kusuha,apodo por defecto del protagonista (glosario)
 short,ｶ-ﾗ,Carla,apodo por defecto del protagonista (glosario)
-short,(無人),(Unmanned),no está en hablantes.csv
+short,(無人),Sin piloto,castellano
 short,ﾈｵ･ｼﾞｵﾝ兵,Neo Zeon,Neo Zeon Soldier = 16 B
 short,ｻﾞﾝｽｶ-ﾙ兵,Zanscare,Zanscare Soldier = 16 B
-short,B･W兵,BW Soldier,Byston Well Soldier = 19 B
-short,ｴﾘ-ﾄ兵,Elite Troop,Elite Soldier = 13 B
+short,B･W兵,Sold. B.W.,castellano
+short,ｴﾘ-ﾄ兵,Sold. Élite,castellano
 short,帝国監察軍兵,Aerogater,Aerogater Soldier = 17 B
-short,親衛隊兵,Imp. Guard,Imperial Guard = 14 B (decisiones.csv)
+short,親衛隊兵,Guardia Imp.,castellano
 short,ｻｷｴﾙ,Sachiel,Ángel
 short,ｼｬﾑｼｪﾙ,Shamshel,Ángel
 short,ﾗﾐｴﾙ,Ramiel,Ángel
@@ -49,12 +49,12 @@ short,ｲｽﾗﾌｪﾙ甲,Israfel A,Ángel (甲/乙 = mitades A/B)
 short,ｲｽﾗﾌｪﾙ乙,Israfel B,Ángel (甲/乙 = mitades A/B)
 short,ﾏﾄﾘｴﾙ,Matarael,Ángel
 short,ｾﾞﾙｴﾙ,Zeruel,Ángel
-short,EVA量産機,MP EVA,"Mass Production EVA = 19 B; decisión del mantenedor 2026-09-28 (INVESTIGACION_NOMBRES), D14"
-short,兵隊,Troop Type,"monstruo espacial (Gunbuster); decisión del mantenedor 2026-09-28 (INVESTIGACION_NOMBRES), D15: Space Monster Troop"
-short,高速型,Fast Type,monstruo espacial (Gunbuster)
-short,上陸艇,Lander,monstruo espacial (Gunbuster)
-short,混合型,Mixed Type,"monstruo espacial (Gunbuster); decisión del mantenedor 2026-09-28 (INVESTIGACION_NOMBRES), D15: Space Monster Mixed"
-short,合体怪獣,Fused Type,"monstruo espacial (Gunbuster); decisión del mantenedor 2026-09-28 (INVESTIGACION_NOMBRES), D15: Space Monster Fused"
+short,EVA量産機,EVA de Serie,castellano
+short,兵隊,Tipo Soldado,castellano
+short,高速型,Tipo Veloz,castellano
+short,上陸艇,Tipo Lancha,castellano
+short,混合型,Tipo Mixto,castellano
+short,合体怪獣,Tipo Fusión,castellano
 short,ﾙｾｯﾄ,Lucette,no está en hablantes.csv
 short,ｷﾞｸﾞﾅﾝ,Kigunan,no está en hablantes.csv
 short,ｶﾚﾙ,Karel,no está en hablantes.csv
@@ -64,3 +64,66 @@ short,ﾑｯﾀ-ﾏ,Mutterma,decisiones.csv (Mutterma Sugan)
 short,ｾﾞ-ﾚ,SEELE,no está en hablantes.csv
 short,ｱｷﾞｬ-ﾙ,Agyaru,no está en hablantes.csv
 short,ﾛﾎﾞ,Robo,Giant Robo
+full,ﾌﾟﾙﾂ-,Ple Dos,castellano
+short,ﾌﾟﾙﾂ-,Ple Dos,castellano
+full,黒騎士,Caballero Negro,castellano
+short,黒騎士,Cab. Negro,castellano
+full,Dr.ﾍﾙ,Doctor Infierno,castellano
+short,ﾍﾙ,Dr. Infierno,castellano
+full,あしゅら男爵,Barón Ashler,castellano
+short,あしゅら,Ashler,castellano
+full,ﾌﾞﾛｯｹﾝ伯爵,Conde Broken,castellano
+short,ﾌﾞﾛｯｹﾝ,Broken,castellano
+full,ｺﾞ-ｺﾞﾝ大公,Archiduque Gorgon,castellano
+full,南原ちずる,Chizuru Nambara,castellano
+full,ﾌﾟﾘﾝｽ=ﾊｲﾈﾙ,Príncipe Heinel,castellano
+full,人工知能,IA,castellano
+full,人工知能改,IA Kai,castellano
+full,ｼｬ-ｷﾝ,Príncipe Sharkin,castellano
+full,(無人),Sin piloto,castellano
+full,ﾚﾋﾞ=ﾄ-ﾗ-,Levi Toler,castellano
+full,衝撃のｱﾙﾍﾞﾙﾄ,Alberto Onda Choque,castellano
+full,ｵﾛｼｬのｲﾜﾝ,Iván el Terrible,castellano
+short,ｲﾜﾝ,Iván,castellano
+full,連邦軍兵,Soldado Federal,castellano
+full,ﾃｨﾀ-ﾝｽﾞ兵,Soldado de Titanes,castellano
+full,ｼﾞｵﾝ兵,Soldado de Zeon,castellano
+short,ｼﾞｵﾝ兵,Sold. Zeon,castellano
+full,ﾈｵ･ｼﾞｵﾝ兵,Soldado de Neo Zeon,castellano
+full,ﾃｨﾀ-ﾝｽﾞ強化兵,Cibersold. Titanes,castellano
+full,ｼﾞｵﾝ強化兵,Cibersold. de Zeon,castellano
+full,ｻﾞﾝｽｶ-ﾙ兵,Soldado de Zanscare,castellano
+full,ﾊﾞｲｽﾄﾝ･ｳｪﾙ兵,Sold. de Byston Well,castellano
+full,ｾﾞﾝﾄﾗﾝ兵,Soldado Zentradi,castellano
+full,ﾒﾙﾄﾗﾝ兵,Soldado Meltrandi,castellano
+full,強化兵,Soldado Cibernético,castellano
+full,ｴﾘ-ﾄ兵,Soldado de Élite,castellano
+full,帝国監察軍兵,Soldado Aerogater,castellano
+full,親衛隊兵,Guardia Imperial,castellano
+full,第3使徒ｻｷｴﾙ,Ángel 3: Sachiel,castellano
+full,第4使徒ｼｬﾑｼｪﾙ,Ángel 4: Shamshel,castellano
+full,第5使徒ﾗﾐｴﾙ,Ángel 5: Ramiel,castellano
+full,第6使徒ｶﾞｷﾞｴﾙ,Ángel 6: Gaghiel,castellano
+full,第7使徒ｲｽﾗﾌｪﾙ,Ángel 7: Israfel,castellano
+full,第9使徒ﾏﾄﾘｴﾙ,Ángel 9: Matarael,castellano
+full,第13使徒ﾊﾞﾙﾃﾞｨｴﾙ,Ángel 13: Bardiel,castellano
+full,第14使徒ｾﾞﾙｴﾙ,Ángel 14: Zeruel,castellano
+full,ｴｳﾞｧ量産機,EVA de Serie,castellano
+full,宇宙怪獣兵隊,Monstruo E. Soldado,castellano
+full,宇宙怪獣高速型,Monstruo Esp. Veloz,castellano
+full,宇宙怪獣上陸艇,Monstruo Esp. Lancha,castellano
+full,宇宙怪獣混合型,Monstruo Esp. Mixto,castellano
+full,宇宙怪獣合体怪獣,Monstruo Esp. Fusión,castellano
+full,弓教授,Profesor Yumi,castellano
+full,光子力研究所所員,Empl. Lab. Fotónico,castellano
+short,所員,Empleado,castellano
+full,予言者,Profeta,castellano
+short,予言者,Profeta,castellano
+full,南原博士,Dr. Nambara,castellano
+short,南原博士,Dr. Nambara,castellano
+full,浜口博士,Profesor Hamaguchi,castellano
+full,副長,Segundo,castellano
+short,副長,Segundo,castellano
+full,平祭官,Sacerdote,castellano
+short,平祭官,Sacerdote,castellano
+full,謎の声,Voz Misteriosa,castellano

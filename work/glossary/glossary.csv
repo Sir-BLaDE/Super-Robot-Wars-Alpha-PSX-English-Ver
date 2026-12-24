@@ -367,7 +367,7 @@ unit,Mobile Suit Gundam,G-3ガンダム,G-3 Gundam,,official,G-3 Gundam,akurasu:
 unit,Mobile Suit Gundam,コアブースター (G-3),Core Booster (G-3),,source,Core Booster (G-3),akurasu:Unit List,,,,0,no controlable (★)
 unit,Mobile Suit Gundam,ホワイトベース,White Base,,official,White Base,akurasu:Unit List,,,,41,
 unit,Mobile Suit Gundam,ミデア,Medea,,official,Medea,akurasu:Unit List,,,,13,
-unit,Mobile Suit Gundam,シャア専用ザク,Char's Zaku II,,official,Char's Zaku,akurasu:Unit List,,,,1,
+unit,Mobile Suit Gundam,シャア専用ザク,Zaku II de Char,,manual,Char's Zaku,akurasu:Unit List,,,,1,
 unit,Mobile Suit Gundam,グフ,Gouf,,official,Gouf,akurasu:Unit List,,,,24,
 unit,Mobile Suit Gundam,ゲルググ,Gelgoog,,official,Gelgoog,akurasu:Unit List,,,,1,
 unit,Mobile Suit Gundam,ビグ・ザム,Big Zam,,official,Big Zam,akurasu:Unit List,,,,10,
@@ -533,14 +533,14 @@ unit,Aura Battler Dunbine,ウィル・ウィプス,Will Wips,,source,Will-Wips,a
 unit,Aura Battler Dunbine,ゲア・ガリング,Gea Garing,,proposed,Gyre-Garing,akurasu:Unit List,,,,20,
 unit,Invincible Steel Man Daitarn 3,ダイターン3,Daitarn 3,,official,Daitarn 3,akurasu:Unit List,,,,14,
 unit,Invincible Steel Man Daitarn 3,マッハアタッカー,Mach Attacker,,source,Mach Attacker,akurasu:Unit List,,,,0,no controlable (★)
-unit,Invincible Steel Man Daitarn 3,量産型ダイファイター,Mass-Produced Daifighter,MP Daifighter,source,Mass Produced Daifighter,akurasu:Unit List,,,,0,no controlable (★)
-unit,Invincible Steel Man Daitarn 3,量産型ダイタンク,Mass-Produced Daitank,,source,Mass Produced Daitank,akurasu:Unit List,,,,1,no controlable (★)
+unit,Invincible Steel Man Daitarn 3,量産型ダイファイター,Daifighter de Serie,,manual,Mass Produced Daifighter,akurasu:Unit List,,,,0,no controlable (★)
+unit,Invincible Steel Man Daitarn 3,量産型ダイタンク,Daitank de Serie,,manual,Mass Produced Daitank,akurasu:Unit List,,,,1,no controlable (★)
 unit,Mazinger Z,マジンガーZ,Mazinger Z,,official,Mazinger Z,akurasu:Unit List,,,,124,
 unit,Mazinger Z,ホバーパイルダー,Hover Pilder,,official,Hover Pilder,akurasu:Unit List,,,,8,no controlable (★)
 unit,Mazinger Z,ジェットパイルダー,Jet Pilder,,official,Jet Pilder,akurasu:Unit List,,,,3,no controlable (★)
 unit,Mazinger Z,マジンカイザー,Mazinkaiser,,official,Mazinkaiser,akurasu:Unit List,,,,17,
 unit,Mazinger Z,カイザーパイルダー,Kaiser Pilder,,official,Kaiser Plider,akurasu:Unit List,,,,1,no controlable (★)
-unit,Mazinger Z,アフロダイA,Aphrodite A,,official,Aphrodite A,akurasu:Unit List,,,,3,
+unit,Mazinger Z,アフロダイA,Afrodita A,,manual,Aphrodite A,akurasu:Unit List,,,,3,
 unit,Mazinger Z,ダイアナンA,Diana A,,official,Diana A,akurasu:Unit List,,,,4,
 unit,Mazinger Z,ボスボロット,Boss Borot,,official,Boss Borot,akurasu:Unit List,,,,0,
 unit,Mazinger Z,ガラダK7,Garada K7,,official,Garada K7,akurasu:Unit List,,,,0,
@@ -555,15 +555,15 @@ unit,Mazinger Z,ジェットファイアーP1,Jetfire P1,,source,Jetfire P1,akur
 unit,Mazinger Z,ハリビューンV6,Haribyun V6,,source,Haribyun V6,akurasu:Unit List,,,,1,
 unit,Mazinger Z,海底要塞ブード,Sea Fortress Budo,,source,Sea Fortress Budo,akurasu:Unit List,,,,0,
 unit,Mazinger Z,飛行要塞グール,Flying Fortress Ghoul,,source,Flying Fortress Ghoul,akurasu:Unit List,,,,1,
-unit,Great Mazinger,グレートマジンガー,Great Mazinger,,official,Great Mazinger,akurasu:Unit List,,,,20,
+unit,Great Mazinger,グレートマジンガー,Gran Mazinger,,manual,Great Mazinger,akurasu:Unit List,,,,20,
 unit,Great Mazinger,ブレーンコンドル,Brain Condor,,official,Brain Condor,akurasu:Unit List,,,,0,no controlable (★)
 unit,Great Mazinger,ビューナスA,Venus A,,official,Venus A,akurasu:Unit List,,,,0,
 unit,Great Mazinger,クインスター,Queen Star,,source,Queen Star,akurasu:Unit List,,,,0,no controlable (★)
 unit,Great Mazinger,戦闘獣オベリウス,Battle Beast Oberius,,source,Battle Beast Oberius,akurasu:Unit List,,,,0,
 unit,Great Mazinger,戦闘獣ズガール,Battle Beast Zugal,,manual,Battle Beast Zugul,akurasu:Unit List,,,,0,
-unit,Great Mazinger,暗黒大将軍,Great General of Darkness,Dark Great General,manual,Great General of Darkness,akurasu:Unit List,,,,13,
+unit,Great Mazinger,暗黒大将軍,General Negro,,manual,Great General of Darkness,akurasu:Unit List,,,,13,
 unit,Great Mazinger,万能要塞ミケロス,Omnipotent Fortress Mikeros,,source,Omnipotent Fortress Mikeros,akurasu:Unit List,,,,0,
-unit,Great Mazinger,量産型グレートマジンガー,Mass-Produced Great Mazinger,MP Great Mazinger,source,Mass Produced Great Mazinger,akurasu:Unit List,,,,2,
+unit,Great Mazinger,量産型グレートマジンガー,G. Mazinger de Serie,,manual,Mass Produced Great Mazinger,akurasu:Unit List,,,,2,
 unit,Mazinger Movie Series,アルソス,Arsos,,source,Arsos,akurasu:Unit List,,,,0,
 unit,Mazinger Movie Series,戦闘獣ダンテ,Battle Beast Dante,,source,Battle Beast Dante,akurasu:Unit List,,,,0,
 unit,Mazinger Movie Series,ジャラガ,Jaraga,,source,Jaraga,akurasu:Unit List,,,,0,
@@ -590,7 +590,7 @@ unit,Getter Robo G,ゲッターポセイドン,Getter Poseidon,,source,Getter Po
 unit,Getter Robo G,ドラゴン号,Dragon,,source,Dragon,akurasu:Unit List,,,,0,no controlable (★)
 unit,Getter Robo G,ライガー号,Liger,,source,Liger,akurasu:Unit List,,,,0,no controlable (★)
 unit,Getter Robo G,ポセイドン号,Poseidon,,source,Poseidon,akurasu:Unit List,,,,2,no controlable (★)
-unit,Getter Robo G,量産型ゲッタードラゴン,Mass-Produced Getter Dragon,MP Getter Dragon,source,Mass Produced Getter Dragon,akurasu:Unit List,,,,1,no controlable (★)
+unit,Getter Robo G,量産型ゲッタードラゴン,G. Dragon de Serie,,manual,Mass Produced Getter Dragon,akurasu:Unit List,,,,1,no controlable (★)
 unit,Shin Getter Robo (Manga),真ゲッター1,Shin Getter 1,,source,Shin Getter 1,akurasu:Unit List,,,,0,
 unit,Shin Getter Robo (Manga),真ゲッター2,Shin Getter 2,,source,Shin Getter 2,akurasu:Unit List,,,,0,
 unit,Shin Getter Robo (Manga),真ゲッター3,Shin Getter 3,,source,Shin Getter 3,akurasu:Unit List,,,,0,
@@ -614,14 +614,14 @@ unit,Super Electromagnetic Machine Voltes V,ボルト・ボンバー,Volt Bomber
 unit,Super Electromagnetic Machine Voltes V,ボルト・パンザー,Volt Panzer,,official,Volt Panzer,akurasu:Unit List,,,,0,
 unit,Super Electromagnetic Machine Voltes V,ボルト・フリゲート,Volt Frigate,,official,Volt Frigate,akurasu:Unit List,,,,0,
 unit,Super Electromagnetic Machine Voltes V,ボルト・ランダー,Volt Lander,,official,Volt Lander,akurasu:Unit List,,,,0,
-unit,Super Electromagnetic Machine Voltes V,ボアザン円盤,Boazanian Saucer,,official,Bosan Saucer,akurasu:Unit List,,,,0,
+unit,Super Electromagnetic Machine Voltes V,ボアザン円盤,Platillo de Boazan,,manual,Bosan Saucer,akurasu:Unit List,,,,0,
 unit,Super Electromagnetic Machine Voltes V,ドクガガ,Dokugaga,,source,Dokugaga,akurasu:Unit List,,,,1,
 unit,Super Electromagnetic Machine Voltes V,バイザンガ,Baizanga,,source,Baizanga,akurasu:Unit List,,,,0,
-unit,Super Electromagnetic Machine Voltes V,強力ナマズンゴ,Enhanced Namazungo,,source,Enhanced Namazungo,akurasu:Unit List,,,,2,
+unit,Super Electromagnetic Machine Voltes V,強力ナマズンゴ,Namazungo Mejorado,,manual,Enhanced Namazungo,akurasu:Unit List,,,,2,
 unit,Super Electromagnetic Machine Voltes V,鎧獣士ダイモン,Armor Beastman Daimon,,source,Armor Beastman Daimon,akurasu:Unit List,,,,0,
 unit,Super Electromagnetic Machine Voltes V,鎧獣士サイモン,Armor Beastman Saimon,,source,Armor Beastman Saimon,akurasu:Unit List,,,,4,
 unit,Super Electromagnetic Machine Voltes V,スカールーク,Skull Rook,,official,Skullrook,akurasu:Unit List,,,,11,
-unit,Super Electromagnetic Machine Voltes V,守護神ゴードル,Guardian God Gordol,,official,Guardian Godol,akurasu:Unit List,,,,3,
+unit,Super Electromagnetic Machine Voltes V,守護神ゴードル,Dios Guardián Gordol,,manual,Guardian Godol,akurasu:Unit List,,,,3,
 unit,Dancouga - Super Beast Machine God,ダンクーガ,Dancouga,,source,Dancouga,akurasu:Unit List,,,,23,
 unit,Dancouga - Super Beast Machine God,イーグルファイター,Eagle Fighter,,source,Eagle Fighter,akurasu:Unit List,,,,2,
 unit,Dancouga - Super Beast Machine God,ランドクーガー,Land Cougar,,source,Land Cougar,akurasu:Unit List,,,,2,
@@ -639,31 +639,31 @@ unit,Aim for the Top! Gunbuster,RX-7ナウシカ,RX-7 Nausicaa,,source,RX-7 Naus
 unit,Aim for the Top! Gunbuster,RX-7ジゼル,RX-7 Giselle,,proposed,RX-7 Gazelle,akurasu:Unit List,,,,0,no controlable (★)
 unit,Aim for the Top! Gunbuster,RX-7ミーシャ,RX-7 Mischa,,source,RX-7 Mischa,akurasu:Unit List,,,,0,no controlable (★)
 unit,Aim for the Top! Gunbuster,ガンバスター,Gunbuster,,official,Gunbuster,akurasu:Unit List,,,,32,
-unit,Aim for the Top! Gunbuster,バスターマシン1号,Buster Machine No.1,,official,Buster Machine 1,akurasu:Unit List,,,,0,no controlable (★)
-unit,Aim for the Top! Gunbuster,バスターマシン2号,Buster Machine No.2,,official,Buster Machine 2,akurasu:Unit List,,,,1,no controlable (★)
+unit,Aim for the Top! Gunbuster,バスターマシン1号,Buster Machine 1,,manual,Buster Machine 1,akurasu:Unit List,,,,0,no controlable (★)
+unit,Aim for the Top! Gunbuster,バスターマシン2号,Buster Machine 2,,manual,Buster Machine 2,akurasu:Unit List,,,,1,no controlable (★)
 unit,Aim for the Top! Gunbuster,シズラー黒,Sizzler Black,,source,Sizzler Black,akurasu:Unit List,,,,0,
 unit,Aim for the Top! Gunbuster,ヱクセリヲン,Exelion,,official,Exelion,akurasu:Unit List,,,,70,
-unit,Aim for the Top! Gunbuster,宇宙怪獣・兵隊,Space Monster Troop,,manual,Uchuu Kaijuu Heitai,akurasu:Unit List,,,,0,no controlable (★)
-unit,Aim for the Top! Gunbuster,宇宙怪獣・高速型,Space Monster Fast,,manual,Uchuu Kaijuu Konsokugata,akurasu:Unit List,,,,0,no controlable (★)
-unit,Aim for the Top! Gunbuster,宇宙怪獣・上陸艇,Space Monster Lander,,manual,Uchuu Kaijuu Jourikutei,akurasu:Unit List,,,,0,no controlable (★)
-unit,Aim for the Top! Gunbuster,宇宙怪獣・混合型,Space Monster Mixed,,manual,Uchuu Kaijuu Kogougata,akurasu:Unit List,,,,0,no controlable (★)
-unit,Aim for the Top! Gunbuster,宇宙怪獣・合体怪獣,Space Monster Fused,,manual,宇宙怪獣・合体怪獣,akurasu:Unit List,,,,0,no controlable (★)
-unit,Neon Genesis Evangelion,EVA初号機,Evangelion Unit-01,,official,EVA-01,akurasu:Unit List,,,,35,
-unit,Neon Genesis Evangelion,EVA初号機 (暴走),EVA Unit-01 (Berserk),,official,EVA-01 (Berserk),akurasu:Unit List,,,,35,
-unit,Neon Genesis Evangelion,EVA零号機,Evangelion Unit-00,,official,EVA-00,akurasu:Unit List,,,,15,no controlable (★)
+unit,Aim for the Top! Gunbuster,宇宙怪獣・兵隊,Monstruo Esp. Soldado,,manual,Uchuu Kaijuu Heitai,akurasu:Unit List,,,,0,no controlable (★)
+unit,Aim for the Top! Gunbuster,宇宙怪獣・高速型,Monstruo Esp. Veloz,,manual,Uchuu Kaijuu Konsokugata,akurasu:Unit List,,,,0,no controlable (★)
+unit,Aim for the Top! Gunbuster,宇宙怪獣・上陸艇,Monstruo Esp. Lancha,,manual,Uchuu Kaijuu Jourikutei,akurasu:Unit List,,,,0,no controlable (★)
+unit,Aim for the Top! Gunbuster,宇宙怪獣・混合型,Monstruo Esp. Mixto,,manual,Uchuu Kaijuu Kogougata,akurasu:Unit List,,,,0,no controlable (★)
+unit,Aim for the Top! Gunbuster,宇宙怪獣・合体怪獣,Monstruo Esp. Fusión,,manual,宇宙怪獣・合体怪獣,akurasu:Unit List,,,,0,no controlable (★)
+unit,Neon Genesis Evangelion,EVA初号機,EVA Unidad 01,,manual,EVA-01,akurasu:Unit List,,,,35,
+unit,Neon Genesis Evangelion,EVA初号機 (暴走),EVA 01 (Descontrol),,manual,EVA-01 (Berserk),akurasu:Unit List,,,,35,
+unit,Neon Genesis Evangelion,EVA零号機,EVA Unidad 00,,manual,EVA-00,akurasu:Unit List,,,,15,no controlable (★)
 unit,Neon Genesis Evangelion,EVA零号機改,Evangelion Unit-00 Kai,EVA Unit-00 Kai,manual,EVA-00 Kai,akurasu:Unit List,,,,0,
-unit,Neon Genesis Evangelion,EVA弐号機,Evangelion Unit-02,,official,EVA-02,akurasu:Unit List,,,,15,
-unit,Neon Genesis Evangelion,EVA3号機,Evangelion Unit-03,,official,EVA-03,akurasu:Unit List,,,,8,
-unit,Neon Genesis Evangelion,第3使徒サキエル,3rd Angel Sachiel,,official,3rd Angel Sachiel,akurasu:Unit List,,,,11,
-unit,Neon Genesis Evangelion,第4使徒シャムシェル,4th Angel Shamshel,,official,4th Angel Shamshel,akurasu:Unit List,,,,0,
-unit,Neon Genesis Evangelion,第5使徒ラミエル,5th Angel Ramiel,,official,5th Angel Ramiel,akurasu:Unit List,,,,0,
-unit,Neon Genesis Evangelion,第6使徒ガギエル,6th Angel Gaghiel,,official,6th Angel Gaghiel,akurasu:Unit List,,,,1,
-unit,Neon Genesis Evangelion,第7使徒イスラフェル,7th Angel Israfel,,official,7th Angel Israfel,akurasu:Unit List,,,,5,no controlable (★)
-unit,Neon Genesis Evangelion,第9使徒マトリエル,9th Angel Matarael,,official,9th Angel Matarael,akurasu:Unit List,,,,5,no controlable (★)
-unit,Neon Genesis Evangelion,第13使徒バルディエル,13th Angel Bardiel,,official,13th Angel Bardiel,akurasu:Unit List,,,,1,no controlable (★)
-unit,Neon Genesis Evangelion,第14使徒ゼルエル,14th Angel Zeruel,,official,14th Angel Zeruel,akurasu:Unit List,,,,2,
+unit,Neon Genesis Evangelion,EVA弐号機,EVA Unidad 02,,manual,EVA-02,akurasu:Unit List,,,,15,
+unit,Neon Genesis Evangelion,EVA3号機,EVA Unidad 03,,manual,EVA-03,akurasu:Unit List,,,,8,
+unit,Neon Genesis Evangelion,第3使徒サキエル,Ángel 3: Sachiel,,manual,3rd Angel Sachiel,akurasu:Unit List,,,,11,
+unit,Neon Genesis Evangelion,第4使徒シャムシェル,Ángel 4: Shamshel,,manual,4th Angel Shamshel,akurasu:Unit List,,,,0,
+unit,Neon Genesis Evangelion,第5使徒ラミエル,Ángel 5: Ramiel,,manual,5th Angel Ramiel,akurasu:Unit List,,,,0,
+unit,Neon Genesis Evangelion,第6使徒ガギエル,Ángel 6: Gaghiel,,manual,6th Angel Gaghiel,akurasu:Unit List,,,,1,
+unit,Neon Genesis Evangelion,第7使徒イスラフェル,Ángel 7: Israfel,,manual,7th Angel Israfel,akurasu:Unit List,,,,5,no controlable (★)
+unit,Neon Genesis Evangelion,第9使徒マトリエル,Ángel 9: Matarael,,manual,9th Angel Matarael,akurasu:Unit List,,,,5,no controlable (★)
+unit,Neon Genesis Evangelion,第13使徒バルディエル,Ángel 13: Bardiel,,manual,13th Angel Bardiel,akurasu:Unit List,,,,1,no controlable (★)
+unit,Neon Genesis Evangelion,第14使徒ゼルエル,Ángel 14: Zeruel,,manual,14th Angel Zeruel,akurasu:Unit List,,,,2,
 unit,Neon Genesis Evangelion,渚カヲル,Kaworu Nagisa,,official,Nagisa Kaworu,akurasu:Unit List,,,,1,no controlable (★)
-unit,Neon Genesis Evangelion: The End of Evangelion,EVA量産機,Mass Production Evangelion,Mass Production EVA,manual,Mass Produced EVA,akurasu:Unit List,,,,2,no controlable (★)
+unit,Neon Genesis Evangelion: The End of Evangelion,EVA量産機,EVA de Serie,,manual,Mass Produced EVA,akurasu:Unit List,,,,2,no controlable (★)
 unit,Super Dimensional Fortress Macross,VF-1J バルキリー,VF-1J Valkyrie,,source,VF-1J Valkyrie,akurasu:Unit List,,,,0,no controlable (★)
 unit,Super Dimensional Fortress Macross,VF-1J アーマードバルキリー,VF-1J Armored Valkyrie,VF-1J Armored,official,VF-1J Armored Valkyrie,akurasu:Unit List,,,,0,no controlable (★)
 unit,Super Dimensional Fortress Macross,VF-1J スーパーバルキリー (マックス用),VF-1J Super Valkyrie (Max),,source,VF-1J Super Valkyrie (Max),akurasu:Unit List,,,,0,no controlable (★)
@@ -671,7 +671,7 @@ unit,Super Dimensional Fortress Macross,VF-1J スーパーバルキリー (ミ�
 unit,Super Dimensional Fortress Macross,デストロイド・モンスター,Destroid Monster,,official,Destroid Monster,akurasu:Unit List,,,,0,no controlable (★)
 unit,Super Dimensional Fortress Macross,ケアドゥル・マグドミラ,Queadol Magdomilla,,official,Queadol-Magdomilla,akurasu:Unit List,,,,0,no controlable (★)
 unit,Super Dimensional Fortress Macross,スヴァール・サラン,Thuverl Salan,,official,Thuverl-Salan,akurasu:Unit List,,,,0,no controlable (★)
-unit,Super Dimensional Fortress Macross,空戦ポッド,Gnerl Fighter Pod,,manual,Aerial Battle Pod,akurasu:Unit List,,,,0,no controlable (★)
+unit,Super Dimensional Fortress Macross,空戦ポッド,Caza Gnerl,,manual,Aerial Battle Pod,akurasu:Unit List,,,,0,no controlable (★)
 unit,Super Dimensional Fortress Macross,リガード,Regult,,official,Regult,akurasu:Unit List,,,,0,no controlable (★)
 unit,Super Dimensional Fortress Macross,グラージ,Glaug,,official,Glaug,akurasu:Unit List,,,,0,no controlable (★)
 unit,Super Dimension Fortress Macross: Do You Remember Love?,マクロス,SDF-1 Macross,,official,Macross,akurasu:Unit List,,,,265,no controlable (★)
@@ -686,19 +686,19 @@ unit,Super Dimension Fortress Macross: Do You Remember Love?,VF-1S ストライ�
 unit,Super Dimension Fortress Macross: Do You Remember Love?,VF-1S ストライクバルキリー (輝用),VF-1S Strike Valkyrie (Hikaru),,source,VF-1S Strike Valkyrie (Hikaru),akurasu:Unit List,,,,0,no controlable (★)
 unit,Super Dimension Fortress Macross: Do You Remember Love?,VT-1 オストリッチ,VT-1 Ostrich,,source,VT-1 Ostrich,akurasu:Unit List,,,,0,no controlable (★)
 unit,Super Dimension Fortress Macross: Do You Remember Love?,ブリタイ艦,Nupetiet-Vergnitz,,official,Nupetiet-Vergnitzs,akurasu:Unit List,,,,0,no controlable (★)
-unit,Super Dimension Fortress Macross: Do You Remember Love?,ボドル旗艦,Boddole Flagship,,manual,Flagship Bolle,akurasu:Unit List,,,,1,no controlable (★)
+unit,Super Dimension Fortress Macross: Do You Remember Love?,ボドル旗艦,Nave de Boddole,,manual,Flagship Bolle,akurasu:Unit List,,,,1,no controlable (★)
 unit,Super Dimension Fortress Macross: Do You Remember Love?,ヌージャデル・ガー,Nousjadeul-Ger,,official,Nousjadeul-Ger,akurasu:Unit List,,,,0,no controlable (★)
 unit,Super Dimension Fortress Macross: Do You Remember Love?,メルトランディ,Meltrandi,,manual,Meltlandi,akurasu:Unit List,,,,13,no controlable (★)
-unit,Super Dimension Fortress Macross: Do You Remember Love?,ラプラミズ旗艦,Laplamiz Flagship,,source,Flagship Lap Lamiz,akurasu:Unit List,,,,0,no controlable (★)
+unit,Super Dimension Fortress Macross: Do You Remember Love?,ラプラミズ旗艦,Nave de Laplamiz,,manual,Flagship Lap Lamiz,akurasu:Unit List,,,,0,no controlable (★)
 unit,Super Dimension Fortress Macross: Do You Remember Love?,クァドラン・ロー,Queadluun-Rau,,official,Queadluun-Rau,akurasu:Unit List,,,,2,no controlable (★)
 unit,Super Dimension Fortress Macross: Do You Remember Love?,クァドラン・ロー (マックス機),Queadluun-Rau (Max),,source,Queadluun-Rau (Max),akurasu:Unit List,,,,2,no controlable (★)
 unit,Super Dimension Fortress Macross: Do You Remember Love?,クァドラン・ロー (ミリア機),Queadluun-Rau (Milia),,manual,Queadluun-Rau (Milla),akurasu:Unit List,,,,2,no controlable (★)
 unit,Giant Robo The Animation: The Day the Earth Stood Still,ジャイアント・ロボ,Giant Robo,,official,Giant Robo,akurasu:Unit List,,,,23,
-unit,Giant Robo The Animation: The Day the Earth Stood Still,銀鈴ロボTYPE-1,Ginrei Robo Type-1,,source,Ginrei Robo Type-1,akurasu:Unit List,,,,0,
-unit,Giant Robo The Animation: The Day the Earth Stood Still,銀鈴ロボTYPE-2,Ginrei Robo Type-2,,source,Ginrei Robo Type-2,akurasu:Unit List,,,,0,
+unit,Giant Robo The Animation: The Day the Earth Stood Still,銀鈴ロボTYPE-1,Ginrei Robo Tipo 1,,manual,Ginrei Robo Type-1,akurasu:Unit List,,,,0,
+unit,Giant Robo The Animation: The Day the Earth Stood Still,銀鈴ロボTYPE-2,Ginrei Robo Tipo 2,,manual,Ginrei Robo Type-2,akurasu:Unit List,,,,0,
 unit,Giant Robo The Animation: The Day the Earth Stood Still,維新竜・暁,Ishinryu Akatsuki,,source,Ishinryu Akatsuki,akurasu:Unit List,,,,0,
 unit,Giant Robo The Animation: The Day the Earth Stood Still,ウラエヌス,Uranus,,source,Uranus,akurasu:Unit List,,,,3,
-unit,Giant Robo The Animation: The Day the Earth Stood Still,衝撃のアルベルト,Shockwave Alberto,,manual,Alberto The Impact,akurasu:Unit List,,,,1,
+unit,Giant Robo The Animation: The Day the Earth Stood Still,衝撃のアルベルト,Alberto Onda Choque,,manual,Alberto The Impact,akurasu:Unit List,,,,1,
 unit,Super War Machine SRX,R-2パワード,R-2 Powered,,official,R-2 Powered,akurasu:Unit List,,,,2,
 unit,Super War Machine SRX,R-3パワード,R-3 Powered,,official,R-3 Powered,akurasu:Unit List,,,,0,
 unit,Super War Machine SRX,R-GUNパワード,R-GUN Powered,,official,R-GUN Powered,akurasu:Unit List,,,,0,no controlable (★)
@@ -719,7 +719,7 @@ unit,Banpresto Originals,ヒュッケバインMk-II,Huckebein Mk-II,,official,Hu
 unit,Banpresto Originals,ヒュッケバインMk-III,Huckebein Mk-III,,official,Huckebein Mk-III,akurasu:Unit List,,,,0,no controlable (★)
 unit,Banpresto Originals,ヒュッケバインボクサー,Huckebein Boxer,,official,Huckebein Boxer,akurasu:Unit List,,,,0,no controlable (★)
 unit,Banpresto Originals,ヒュッケバインガンナー,Huckebein Gunner,,official,Huckebein Gunner,akurasu:Unit List,,,,0,no controlable (★)
-unit,Banpresto Originals,グルンガスト弐式,Grungust Type 2,,official,Grungust Type-2,akurasu:Unit List,,,,217,no controlable (★)
+unit,Banpresto Originals,グルンガスト弐式,Grungust Tipo 2,,manual,Grungust Type-2,akurasu:Unit List,,,,217,no controlable (★)
 unit,Banpresto Originals,龍虎王,RyuKoOh,,official,Ryukooh,akurasu:Unit List,,,,12,no controlable (★)
 unit,Banpresto Originals,虎龍王,KoRyuOh,,official,Koryuoh,akurasu:Unit List,,,,9,no controlable (★)
 unit,Banpresto Originals,龍王機,RyuOhKi,,proposed,Ryuohki,akurasu:Unit List,,,,112,no controlable (★)
@@ -931,697 +931,697 @@ pilot,Banpresto Originals,リオ,Rio,,manual,,manual,,yes,,25,apodo por defecto 
 pilot,Banpresto Originals,レオナ,Leona,,manual,,manual,,yes,,0,apodo por defecto de Leona Garstein ($n/$N/$l; ENTR_GRP y nombre corto de PILOT.BIN); tope 8 caracteres (notes/nombres_protagonistas.md)
 pilot,Banpresto Originals,クスハ,Kusuha,,manual,,manual,,yes,,0,apodo por defecto de Kusuha Mizuha ($n/$N/$l; ENTR_GRP y nombre corto de PILOT.BIN); tope 8 caracteres (notes/nombres_protagonistas.md)
 pilot,Banpresto Originals,カーラ,Carla,,manual,,manual,,yes,,0,apodo por defecto de Ricarla Borgnine ($n/$N/$l; ENTR_GRP y nombre corto de PILOT.BIN); tope 8 caracteres (notes/nombres_protagonistas.md)
-weapon,,バルカン,Vulcan,,official,,game:ROBOT.RAF,,,,0,"56 unidad(es): ガンダム, G-3ガンダム, NT-1アレックス, ガンダム試作1号機 …"
-weapon,,ビームサーベル,Beam Saber,,official,,game:ROBOT.RAF,,,,0,"77 unidad(es): ガンダム, G-3ガンダム, NT-1アレックス, ケンプファー …"
-weapon,,ビームライフル,Beam Rifle,,official,,game:ROBOT.RAF,,,,0,"50 unidad(es): ガンダム, G-3ガンダム, ゲルググ, NT-1アレックス …"
-weapon,,ハイパーハンマー,Hyper Hammer,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダム, G-3ガンダム"
-weapon,,ハイパーバズーカ,Hyper Bazooka,,official,,game:ROBOT.RAF,,,,0,"6 unidad(es): ガンダム, G-3ガンダム, ガンダムヤ゚ユ゚レ゚, スーパーガンダム …"
-weapon,,30ミリ2連装バルカン砲,30mm Twin Vulcan,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): コアファイター, コアファイター(G-3), コアブースター"
-weapon,,ミサイルランチャー,Missile Launcher,,official,,game:ROBOT.RAF,,,,0,"22 unidad(es): コアファイター, コアファイター(G-3), コアブースター, Gディフェンサー …"
-weapon,,メガ粒子砲,Mega Particle Cannon,Mega Particle Gun,official,,game:ROBOT.RAF,,,,0,"21 unidad(es): コアブースター, ホワイトベース, ムサイ改, ノイエ・ジール …"
-weapon,,主砲,Main Cannon,,official,,game:ROBOT.RAF,,,,63,"4 unidad(es): ホワイトベース, リーンホースJr., アドラステア, マクロス"
-weapon,,大型ミサイル,Large Missile,,source,,game:ROBOT.RAF,,,,1,"3 unidad(es): ホワイトベース, パラス・アテネ, スカールーク"
-weapon,,小型ミサイル,Small Missile,,source,,game:ROBOT.RAF,,,,0,"6 unidad(es): ホワイトベース, グワジン, イーグル号, ジャガー号 …"
-weapon,,対空機銃,Anti-Air Machine Gun,AA Machine Gun,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): ホワイトベース, リーンホースJr., アドラステア"
-weapon,,ヒートロッド,Heat Rod,,official,,game:ROBOT.RAF,,,,0,"4 unidad(es): グフ, ガンダムエピオン, ガンダムエピオン・バート, トールギスロ゚"
-weapon,,75ミリ5連装マシンガン,75mm Finger Machine Gun,Finger Machine Gun,official,,game:ROBOT.RAF,,,,0,1 unidad(es): グフ
-weapon,,ヒートサーベル,Heat Saber,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): グフ, リック・ドムレ゚"
-weapon,,105ミリバルカン,105mm Vulcan,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ビグ・ザム
-weapon,,クローミサイル,Claw Missile,Claw Missile,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): ビグ・ザム
-weapon,,対空メガ粒子砲,Anti-Air Mega Particle Cannon,AA Mega Cannon,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ビグ・ザム
-weapon,,大型メガ粒子砲,Large Mega Particle Cannon,Large Mega Cannon,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ビグ・ザム, ヴァル・ヴァロ"
-weapon,,120ミリ機関砲,120mm Machine Cannon,120mm Autocannon,source,,game:ROBOT.RAF,,,,0,"5 unidad(es): ザンジバル, グワジン, ムサイ改, アーガマ …"
-weapon,,サブメガ粒子砲,Sub Mega Particle Cannon,Sub Mega Cannon,source,,game:ROBOT.RAF,,,,0,"8 unidad(es): ザンジバル, アーガマ, ラー・カイラム, ドゴス・ギア …"
-weapon,,メインメガ粒子砲,Main Mega Particle Cannon,Main Mega Cannon,source,,game:ROBOT.RAF,,,,0,"10 unidad(es): ザンジバル, グワジン, アーガマ, ラー・カイラム …"
-weapon,,2連装機銃砲,Twin Machine Gun,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ドロス
-weapon,,20インチ砲,20-inch Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ドロス
-weapon,,ホーミングミサイル,Homing Missile,,official,,game:ROBOT.RAF,,,,0,"22 unidad(es): ドロス, ガンダムヘビーアームズ, ガンダムヘビーアームズ�, ガンダムヘビーアームズカ …"
-weapon,,2連装メガ粒子砲,Twin Mega Particle Cannon,Twin Mega Cannon,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ドロス
-weapon,,30ミリ機銃,30mm Machine Gun,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ミデア
-weapon,,ビームナギナタ,Beam Naginata,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲルググ
-weapon,,ヒートホーク,Heat Hawk,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ザク改, シャア専用ザク"
-weapon,,120ミリマシンガン,120mm Machine Gun,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ザク改, シャア専用ザク"
-weapon,,ハンドグレネイド,Hand Grenade,,official,,game:ROBOT.RAF,,,,0,"6 unidad(es): ザク改, シャア専用ザク, リ・ガズィ, ジェガン …"
-weapon,,240ミリバズーカ,240mm Bazooka,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ザク改, シャア専用ザク"
-weapon,,シュツルムファウスト,Schturm Faust,,official,,game:ROBOT.RAF,,,,0,"4 unidad(es): ザク改, シャア専用ザク, リック・ドムレ゚, ギラ・ドーガ"
-weapon,,ガトリングガン,Gatling Gun,,official,,game:ROBOT.RAF,,,,0,"4 unidad(es): NT-1アレックス, ガンダムヘビーアームズ, ガンダムヘビーアームズ�, ガンダムヘビーアームズカ"
-weapon,,拡散ビーム砲,Scatter Beam Cannon,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): リック・ドムレ゚, パラス・アテネ"
-weapon,,ジャイアント・バズ,Giant Bazooka,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): リック・ドムレ゚, ケンプファー"
-weapon,,60ミリ機関砲,60mm Machine Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ケンプファー
-weapon,,パンツァーファウスト,Panzerfaust,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ケンプファー
-weapon,,ショットガン,Shotgun,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ケンプファー
-weapon,,チェーンマイン,Chain Mine,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ケンプファー
-weapon,,12連装ミサイルランチャー,12-Tube Missile Launcher,12-Tube Missiles,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ムサイ改, アウドムラ"
-weapon,,大型ビームマシンガン,Large Beam Machine Gun,Large Beam MG,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲルググ・J
-weapon,,ビームガン,Beam Gun,,official,,game:ROBOT.RAF,,,,0,"13 unidad(es): ガンダム試作1号機, コアファイターレ゚, ガンダム試作1号機F, コアファイターレ゚Fb …"
-weapon,,ハイパービームサーベル,Hyper Beam Saber,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): ガンダム試作2号機, ZZガンダム, フルアーマーZZガンダム"
-weapon,,アトミックバズーカ,Atomic Bazooka,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダム試作2号機
-weapon,,爆導索,Demolition Chain Mine,Demolition Chain,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダム試作3号機
-weapon,,集束ミサイル,Cluster Missile,Cluster Missile,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダム試作3号機
-weapon,,マイクロミサイル,Micro Missile,,official,,game:ROBOT.RAF,,,,0,"5 unidad(es): ガンダム試作3号機, ガンダムヘビーアームズ, ガンダムヘビーアームズ�, ガンダムヘビーアームズカ …"
-weapon,,フォールディングバズーカ,Folding Bazooka,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダム試作3号機, ガンダム・ステイメン"
-weapon,,大型ビームサーベル,Large Beam Saber,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダム試作3号機
-weapon,,メガビーム砲,Mega Beam Cannon,,official,,game:ROBOT.RAF,,,,0,"4 unidad(es): ガンダム試作3号機, パラス・アテネ, サイコガンダムヤ゚ユ゚レ゚, サイコガンダムヤ゚ユ゚レ゚("
-weapon,,20ミリバルカン,20mm Vulcan,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ザメル, ブルーガー"
-weapon,,8連多弾倉ミサイルランチャー,8-Tube Multi-Magazine Missile Launcher,8-Tube Missiles,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ザメル
-weapon,,68センチカノン,68cm Cannon,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ザメル
-weapon,,110ミリバルカン,110mm Vulcan,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァル・ヴァロ
-weapon,,ミサイルポッド,Missile Pod,,official,,game:ROBOT.RAF,,,,0,"5 unidad(es): ヴァル・ヴァロ, ズサ, R・ジャジャ, ガルスJ …"
-weapon,,プラズマリーダー,Plasma Leader,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァル・ヴァロ
-weapon,,110ミリ機関砲,110mm Machine Cannon,110mm Autocannon,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ガーベラ・テトラ
-weapon,,ビームマシンガン,Beam Machine Gun,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): ガーベラ・テトラ, ギラ・ドーガ, ガンダムサンドロック改"
-weapon,,小型ミサイルランチャー,Small Missile Launcher,Small Missiles,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ノイエ・ジール, クァドラン・ロー"
-weapon,,有線クローアーム,Wired Claw Arm,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ノイエ・ジール
-weapon,,偏向メガ粒子砲,Deflection Mega Particle Cannon,Deflect Mega Cannon,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): ノイエ・ジール
-weapon,,大型ミサイルランチャー,Large Missile Launcher,Large Missiles,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ノイエ・ジール, ジャイアント・ロボ"
-weapon,,メガカノン砲,Mega Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ノイエ・ジール
-weapon,,ジムライフル,GM Rifle,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ジム・キャノンレ゚, ジム・カスタム"
-weapon,,ビームキャノン,Beam Cannon,,official,,game:ROBOT.RAF,,,,0,"12 unidad(es): ジム・キャノンレ゚, フルアーマー百式改, ドライセン, ザクロ゚ …"
-weapon,,110ミリ速射砲,110mm Rapid-Fire Gun,110mm Rapid Gun,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲルググ・M
-weapon,,グレネードランチャー,Grenade Launcher,,official,,game:ROBOT.RAF,,,,0,"7 unidad(es): Zガンダム, 百式改, メッサーラ, ゲーマルク …"
-weapon,,ロングビームサーベル,Long Beam Saber,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): Zガンダム, Zレ゚"
-weapon,,ハイパーメガランチャー,Hyper Mega Launcher,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): Zガンダム, ウェイブライダー"
-weapon,,メガビームライフル,Mega Beam Rifle,,official,,game:ROBOT.RAF,,,,0,"5 unidad(es): Zレ゚, Zレ゚(MA), Vダッシュガンダム, V2アサルトガンダム …"
-weapon,,拡散バズーカ,Scatter Bazooka,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダムヤ゚ユ゚レ゚, スーパーガンダム"
-weapon,,ロングライフル,Long Rifle,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): Gディフェンサー, スーパーガンダム"
-weapon,,クレイバズーカ,Clay Bazooka,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): 百式, リック・ディアス"
-weapon,,メガバズーカランチャー,Mega Bazooka Launcher,Mega Bazooka,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): 百式, 百式改"
-weapon,,パルスレーザー砲,Pulse Laser Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 百式改
-weapon,,ビームガトリングガン,Beam Gatling Gun,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): 百式改, ガンダムヘビーアームズ"
-weapon,,ミサイル,Missile,,official,,game:ROBOT.RAF,,,,8,"33 unidad(es): フルアーマー百式改, リーンホースJr., バウ, ヤクト・ドーガ …"
-weapon,,ロングメガバスター,Long Mega Buster,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): フルアーマー百式改
-weapon,,炸裂ボルト,Explosive Bolt,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): フルアーマー百式改
-weapon,,ビームピストル,Beam Pistol,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): リック・ディアス
-weapon,,アームビームガン,Arm Beam Gun,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): メタス, メタス(MA)"
-weapon,,9連装ミサイル,9-Tube Missile,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): メッサーラ, メッサーラ(MA)"
-weapon,,フェダーインライフル,Feyadeen Rifle,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガブスレイ, ガブスレイ(MA)"
-weapon,,クローアーム,Claw Arm,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガブスレイ(MA), バウンド・ドッグ(MA)"
-weapon,,海ヘビ,Sea Snake,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ハンブラビ
-weapon,,2連装ビームガン,Twin Beam Gun,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): パラス・アテネ
-weapon,,シールドミサイル,Shield Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): パラス・アテネ
-weapon,,脚部クロー,Leg Claw,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): パラス・アテネ
-weapon,,ファンネル,Funnel,,official,,game:ROBOT.RAF,,,,1,1 unidad(es): クイン・マンサ
-weapon,,大型ビームライフル,Large Beam Rifle,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): アッシマー, アッシマー(MA)"
-weapon,,格闘,Melee Attack,Melee Attack,reviewed,,game:ROBOT.RAF,,,,1,"40 unidad(es): バウンド・ドッグ, アフロダイA, ダイアナンA, ダブラスM2 …"
-weapon,,拡散メガ粒子砲,Scatter Mega Particle Cannon,Scatter Mega Cannon,source,,game:ROBOT.RAF,,,,0,"4 unidad(es): バウンド・ドッグ, バウンド・ドッグ(MA), サイコガンダム, サイコガンダム(MA)"
-weapon,,小型メガビーム砲,Small Mega Beam Cannon,Small Mega Beam Gun,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): サイコガンダム, サイコガンダム(MA)"
-weapon,,ビーム砲,Beam Cannon,,official,,game:ROBOT.RAF,,,,4,"6 unidad(es): サイコガンダム, サイコガンダム(MA), ドッゴーラ, ブラックウイングN …"
-weapon,,メガ拡散ビーム砲,Mega Scatter Beam Cannon,Mega Scatter Beam,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): サイコガンダムヤ゚ユ゚レ゚, サイコガンダムヤ゚ユ゚レ゚(, ラフレシア"
-weapon,,サイコミュ式ビームソード,Psycommu Beam Sword,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): サイコガンダムヤ゚ユ゚レ゚
-weapon,,レフレクタービット,Reflector Bit,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): サイコガンダムヤ゚ユ゚レ゚, サイコガンダムヤ゚ユ゚レ゚(MA)"
-weapon,,ビームソード,Beam Sword,,official,,game:ROBOT.RAF,,,,0,"6 unidad(es): ジ・O, ガンダムエピオン, R-2, R-2パワード …"
-weapon,,160ミリ機関砲,160mm Machine Cannon,160mm Autocannon,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): アーガマ, エンドラ, グワダン"
-weapon,,20連装ミサイルランチャー,20-Tube Missile Launcher,20-Tube Missiles,source,,game:ROBOT.RAF,,,,0,"7 unidad(es): アーガマ, ラー・カイラム, ドゴス・ギア, アレキサンドリア …"
-weapon,,ハイパーメガ粒子砲,Hyper Mega Particle Cannon,Hyper Mega Cannon,official,,game:ROBOT.RAF,,,,0,"5 unidad(es): アーガマ, リーンホースJr., ラー・カイラム, ゲーマルク …"
-weapon,,ビームラム,Beam Ram,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): リーンホースJr.
-weapon,,180ミリ機関砲,180mm Machine Cannon,180mm Autocannon,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ラー・カイラム, レウルーラ"
-weapon,,140ミリ機関砲,140mm Machine Cannon,140mm Autocannon,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ドゴス・ギア
-weapon,,ハイメガ粒子砲,High Mega Particle Cannon,High Mega Particle,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ドゴス・ギア
-weapon,,対空機関砲,Anti-Air Machine Cannon,AA Autocannon,source,,game:ROBOT.RAF,,,,0,1 unidad(es): アウドムラ
-weapon,,機銃,Machine Gun,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジュピトリス
-weapon,,ダブルバルカン,Double Vulcan,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ZZガンダム, フルアーマーZZガンダム"
-weapon,,ダブルキャノン,Double Cannon,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): ZZガンダム, Gフォートレス, フルアーマーZZガンダム"
-weapon,,ダブルビームライフル,Double Beam Rifle,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): ZZガンダム, Gフォートレス, フルアーマーZZガンダム"
-weapon,,ハイメガキャノン,High Mega Cannon,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ZZガンダム, フルアーマーZZガンダム"
-weapon,,マイクロ・ミサイルランチャー,Micro Missile Launcher,Micro Missiles,source,,game:ROBOT.RAF,,,,0,1 unidad(es): コアファイター(ZZ)
-weapon,,スプレーミサイルランチャー,Spray Missile Launcher,Spray Missiles,official,,game:ROBOT.RAF,,,,0,1 unidad(es): フルアーマーZZガンダム
-weapon,,ハンドガン,Handgun,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ドライセン
-weapon,,トライブレード,Tri-Blade,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ドライセン
-weapon,,ビームトマホーク,Beam Tomahawk,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ドライセン, サザビー"
-weapon,,有線式ビーム砲,Wired Beam Cannon,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ハンマ・ハンマ
-weapon,,インコム,Incom,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ドーベン・ウルフ
-weapon,,対艦ミサイル,Anti-Ship Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ドーベン・ウルフ
-weapon,,メガランチャー,Mega Launcher,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ドーベン・ウルフ
-weapon,,メガビームカノン,Mega Beam Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲーマルク
-weapon,,チルドファンネル,Child Funnel,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲーマルク
-weapon,,フィンガーランチャー,Finger Launcher,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ガルスJ
-weapon,,エネルギーガン,Energy Gun,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ガルスJ
-weapon,,ナックルバスター,Knuckle Buster,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガザD, ガザD(MA)"
-weapon,,30ミリバルカン,30mm Vulcan,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ザクロ゚改
-weapon,,ハイドボンブレイヤー,Hide Bomb Dispenser,Hide Bomb Dispenser,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): ザクロ゚改
-weapon,,フィンファンネル,Fin Funnel,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ル゚ガンダム, ル゚ガンダムHWS装着型"
-weapon,,ハイパーメガライフル,Hyper Mega Rifle,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ル゚ガンダムHWS装着型
-weapon,,メガビームキャノン,Mega Beam Cannon,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): リ・ガズィ(BWS), ラフレシア, ゴトラタン"
-weapon,,ビームソードアックス,Beam Sword Axe,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ギラ・ドーガ
-weapon,,メガガトリングガン,Mega Gatling Gun,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ヤクト・ドーガ, ガンダムF90V"
-weapon,,有線式メガアーム砲,Wired Mega Arm Cannon,Wired Mega Arm Gun,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ン゚・アジール
-weapon,,ビームショットライフル,Beam Shot Rifle,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): サザビー
-weapon,,ヴェスバー,VSBR,,official,,game:ROBOT.RAF,,,,1,"4 unidad(es): ガンダムF90V, ガンダムF91, V2アサルトガンダム, V2アサルトバスターガンダ"
-weapon,,メガマシンキャノン,Mega Machine Cannon,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムF91
-weapon,,ビームランチャー,Beam Launcher,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダムF91, ビギナ・ギナ"
-weapon,,テンタクラーロッド,Tentacler Rod,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ラフレシア
-weapon,,バグ援護攻撃,Bug Support Attack,Bug Support Attack,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): ラフレシア
-weapon,,ヘビーマシンガン,Heavy Machine Gun,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ベルガ・ギロス, ベルガ・ダラス"
-weapon,,ショットランサー,Shot Lancer,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ベルガ・ギロス, ベルガ・ダラス"
-weapon,,ボトムアタック,Bottom Attack,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): Vガンダム, Vダッシュガンダム, Vガンダムヘキサ"
-weapon,,八手ビームサーベル,8-Way Beam Saber,8-Way Beam Saber,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): Vダッシュガンダム
-weapon,,オーバーハングキャノン,Overhang Cannon,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): Vダッシュガンダム
-weapon,,マルチプルランチャー,Multiple Launcher,,official,,game:ROBOT.RAF,,,,0,"4 unidad(es): V2ガンダム, V2アサルトガンダム, V2バスターガンダム, V2アサルトバスターガンダ"
-weapon,,光の翼,Wings of Light,,official,,game:ROBOT.RAF,,,,7,"4 unidad(es): V2ガンダム, V2アサルトガンダム, V2バスターガンダム, V2アサルトバスターガンダ"
-weapon,,スプレービームポッド,Spray Beam Pod,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): V2バスターガンダム, V2アサルトバスターガンダ"
-weapon,,ロングレンジキャノン,Long-Range Cannon,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): V2バスターガンダム, V2アサルトバスターガンダ"
-weapon,,マイクロミサイルポッド,Micro Missile Pod,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): V2バスターガンダム, V2アサルトバスターガンダ"
-weapon,,2連マルチランチャー,Twin Multi-Launcher,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンイージ, ガンブラスター"
-weapon,,ビームバズーカ,Beam Bazooka,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンイージ, ガンブラスター"
-weapon,,胸部ビーム砲,Chest Beam Cannon,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): コンティオ, リグ・コンティオ"
-weapon,,ビーム内蔵式ショットクロー,Beam Shot Claw,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): コンティオ, リグ・コンティオ"
-weapon,,2連ショルダービームガン,Twin Shoulder Beam Gun,Shoulder Beam Guns,source,,game:ROBOT.RAF,,,,0,1 unidad(es): シャッコー
-weapon,,腕部ビームガン,Arm Beam Gun,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ドッゴーラ
-weapon,,テールビームガン,Tail Beam Gun,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ドッゴーラ
-weapon,,5連ビームストリングス,5-Way Beam Strings,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゾロアット
-weapon,,2連ビームキャノン,Twin Beam Cannon,,source,,game:ROBOT.RAF,,,,0,"4 unidad(es): ゲドラフ, VF-1S(S)ファイター, VF-1S(S)ガウォーク, VF-1S(S)バトロイド"
-weapon,,アインラッド,Einrad,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲドラフ
-weapon,,胸部ミサイルランチャー,Chest Missile Launcher,Chest Missiles,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ザンネック
-weapon,,ザンネックキャノン,Zanneck Cannon,,official,,game:ROBOT.RAF,,,,2,1 unidad(es): ザンネック
-weapon,,ビームストリングス,Beam Strings,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): リグ・シャッコー
-weapon,,ビームファン,Beam Fan,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): リグ・シャッコー
-weapon,,ハンドビームガン,Hand Beam Gun,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): リグ・シャッコー
-weapon,,ヴァリアブルメガランチャー,Variable Mega Launcher,Var. Mega Launcher,source,,game:ROBOT.RAF,,,,0,1 unidad(es): リグ・コンティオ
-weapon,,ホイールプレッシャー,Wheel Pressure,Wheel Pressure,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): アドラステア
-weapon,,6連マイクロミサイルポッド,6-Tube Micro Missile Pod,6-Tube Micro Pod,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゴトラタン
-weapon,,頭部ビームカッター,Head Beam Cutter,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゴトラタン
-weapon,,ビームトンファー,Beam Tonfa,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ゴトラタン
-weapon,,マシンキャノン,Machine Cannon,,official,,game:ROBOT.RAF,,,,0,"7 unidad(es): ウイングガンダム, ウイングガンダムゼロ, ウイングガンダムゼロカス, ガンダムデスサイズ …"
-weapon,,バスタービームライフル,Buster Rifle,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ウイングガンダム, ウイングガンダム・バート"
-weapon,,ツインバスターライフル,Twin Buster Rifle,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): ウイングガンダムゼロ, ウイングゼロ・ネオバード, ウイングガンダムゼロカス"
-weapon,,ローリングバスターライフル,Rolling Buster Rifle,Rolling Buster,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ウイングガンダムゼロ, ウイングガンダムゼロカス"
-weapon,,ウイングバルカン,Wing Vulcan,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ウイングゼロ・ネオバード
-weapon,,ビームサイズ,Beam Scythe,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムデスサイズ
-weapon,,バスターシールド,Buster Shield,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダムデスサイズ, ガンダムデスサイズヘル"
-weapon,,ツインビームサイズ,Twin Beam Scythe,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムデスサイズヘル
-weapon,,ビームシザース,Beam Scissors,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムデスサイズヘルカ
-weapon,,ヒートショーテル,Heat Shotel,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): ガンダムサンドロック, ガンダムサンドロック改, ガンダムサンドロックカスタ"
-weapon,,クロスクラッシャー,Cross Crusher,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムサンドロック
-weapon,,アーミーナイフ,Army Knife,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダムヘビーアームズ, ガンダムヘビーアームズ�"
-weapon,,2連装ビームガトリングガン,Twin Beam Gatling Gun,Twin Beam Gatling,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムヘビーアームズ�
-weapon,,フルオープンアタック,Full Open Attack,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダムヘビーアームズ�, ガンダムヘビーアームズカ"
-weapon,,ダブルガトリングガン,Double Gatling Gun,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムヘビーアームズカ
-weapon,,ドラゴンハング,Dragon Fang,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): シェンロンガンダム, アルトロンガンダム, アルトロンガンダムカスタム"
-weapon,,ドラゴンファイヤー,Dragon Fire,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): シェンロンガンダム, アルトロンガンダム"
-weapon,,ビームグレイブ,Beam Glaive,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): シェンロンガンダム
-weapon,,ツインビームトライデント,Twin Beam Trident,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): アルトロンガンダム, アルトロンガンダムカスタム"
-weapon,,ドーバーガン,Dober Gun,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): トールギス, トールギスレ゚"
-weapon,,メガキャノン,Mega Cannon,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): トールギスロ゚
-weapon,,実弾ライフル,Ballistic Rifle,Ballistic Rifle,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): リーオー
-weapon,,チェーンライフル,Chain Rifle,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): エアリーズ
-weapon,,クラッシュシールド,Crash Shield,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): メリクリウス
-weapon,,ビームカノン,Beam Cannon,,source,,game:ROBOT.RAF,,,,0,"4 unidad(es): トーラス, トーラス・飛行形態, トーラス(MD), トーラス(MD)・飛行形�"
-weapon,,ワイヤークロー,Wire Claw,,source,,game:ROBOT.RAF,,,,0,"8 unidad(es): ダンバイン, ビルバイン, ウイングキャリバー, レプラカーン …"
-weapon,,オーラショット,Aura Shot,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): ダンバイン, レプラカーン, ハイパーレプラカーン"
-weapon,,オーラソード,Aura Sword,,source,,game:ROBOT.RAF,,,,0,"10 unidad(es): ダンバイン, ビルバイン, ボチューン, ドラムロ …"
-weapon,,オーラ斬り,Aura Slash,,official,,game:ROBOT.RAF,,,,0,"9 unidad(es): ダンバイン, ビルバイン, ボチューン, レプラカーン …"
-weapon,,ハイパーオーラ斬り,Hyper Aura Slash,,official,,game:ROBOT.RAF,,,,0,"9 unidad(es): ダンバイン, ビルバイン, ボチューン, レプラカーン …"
-weapon,,オーラキャノン,Aura Cannon,,source,,game:ROBOT.RAF,,,,0,"10 unidad(es): ビルバイン, ウイングキャリバー, レプラカーン, ハイパーレプラカーン …"
-weapon,,オーラビームソード,Aura Beam Sword,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ビルバイン
-weapon,,オーラソードライフル,Aura Sword Rifle,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ビルバイン
-weapon,,オーラバルカン,Aura Vulcan,,source,,game:ROBOT.RAF,,,,0,"12 unidad(es): ボチューン, レプラカーン, ハイパーレプラカーン, ライネック …"
-weapon,,フレイボム,Frei Bomb,,source,,game:ROBOT.RAF,,,,0,"5 unidad(es): ドラムロ, レプラカーン, ハイパーレプラカーン, ズワァース …"
-weapon,,オーラショットアーム,Aura Shot Arm,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ブブリィ
-weapon,,ハイパーオーラキャノン,Hyper Aura Cannon,,source,,game:ROBOT.RAF,,,,0,"5 unidad(es): スプリガン, グラン・ガラン, ゴラオン, ウィル・ウィプス …"
-weapon,,オーラノバ砲,Aura Nova Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゴラオン
-weapon,,ダイターンジャベリン,Daitarn Javelin,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイターン3
-weapon,,ダイターンミサイル,Daitarn Missile,,official,,game:ROBOT.RAF,,,,0,"5 unidad(es): ダイターン3, ダイファイター, ダイタンク, 量産型ダイタンク …"
-weapon,,ダイターンザンバー,Daitarn Zanber,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイターン3
-weapon,,ダイターンキャノン,Daitarn Cannon,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): ダイターン3, ダイタンク, 量産型ダイタンク"
-weapon,,サンレーザー,Sun Laser,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): ダイターン3, ダイファイター, 量産型ダイファイター"
-weapon,,ビッグウェッブ,Big Web,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイターン3
-weapon,,ダイターンハンマー,Daitarn Hammer,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイターン3
-weapon,,サンアタック,Sun Attack,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイターン3
-weapon,,ロケット砲,Rocket Cannon,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): ダイファイター, 量産型ダイファイター, デストロイド・モンスター"
-weapon,,爆雷,Depth Charge,,source,,game:ROBOT.RAF,,,,0,"6 unidad(es): ダイファイター, 量産型ダイファイター, バトルマリン, イーグルファイターN …"
-weapon,,マッハバルカン,Mach Vulcan,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): マッハアタッカー
-weapon,,マッハピック,Mach Pick,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): マッハアタッカー
-weapon,,マッハミサイル,Mach Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): マッハアタッカー
-weapon,,冷凍ビーム,Freeze Beam,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
-weapon,,光子力ビーム,Photon Beam,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): マジンガーZ, マジンカイザー, ビューナスA"
-weapon,,ミサイルパンチ,Missile Punch,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): マジンガーZ, 銀鈴ロボTYPE-1"
-weapon,,ドリルミサイル,Drill Missile,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
-weapon,,ロケットパンチ,Rocket Punch,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): マジンガーZ, GR2"
-weapon,,ルストハリケーン,Rust Hurricane,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
-weapon,,ブレストファイヤー,Breast Fire,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
-weapon,,サザンクロスナイフ,Southern Cross Knife,Southern Cross,official,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
-weapon,,アイアンカッター,Iron Cutter,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
-weapon,,スクランダーカッター,Scrander Cutter,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
-weapon,,大車輪ロケットパンチ,Daisharin Rocket Punch,Daisharin R. Punch,source,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
-weapon,,ギガントミサイル,Gigant Missile,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
-weapon,,ターボスマッシャーパンチ,Turbo Smasher Punch,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
-weapon,,ルストトルネード,Rust Tornado,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
-weapon,,ジェットブーメラン,Jet Boomerang,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
-weapon,,ショルダースライサー,Shoulder Slicer,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
-weapon,,ファイヤーブラスター,Fire Blaster,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
-weapon,,ダイナマイトタックル,Dynamite Tackle,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
-weapon,,パイルダーレーザー,Pilder Laser,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ホバーパイルダー
-weapon,,パイルダーミサイル,Pilder Missile,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): ホバーパイルダー, ジェットパイルダー, カイザーパイルダー"
-weapon,,パイルダービーム,Pilder Beam,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジェットパイルダー
-weapon,,20ミリ機銃,20mm Machine Gun,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ジェットパイルダー, カイザーパイルダー"
-weapon,,パイルダーブラスター,Pilder Blaster,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): カイザーパイルダー
-weapon,,ダイアナンミサイル,Dianan Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイアナンA
-weapon,,スカーレットビーム,Scarlet Beam,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイアナンA
-weapon,,ボロットパンチ,Borot Punch,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボスボロット
-weapon,,スペシャルボロットパンチ,Special Borot Punch,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボスボロット
-weapon,,スペシャルDXボロットパンチ,Special DX Borot Punch,SP DX Borot Punch,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボスボロット
-weapon,,ブーメラン,Boomerang,,source,,game:ROBOT.RAF,,,,1,1 unidad(es): ガラダK7
-weapon,,かま,Sickle,,source,,game:ROBOT.RAF,,,,14,1 unidad(es): ガラダK7
-weapon,,レーザー,Laser,,source,,game:ROBOT.RAF,,,,33,"2 unidad(es): ダブラスM2, ウラエヌス"
-weapon,,体当たり,Tackle,,source,,game:ROBOT.RAF,,,,0,"6 unidad(es): トロスD7, ザイ, 第6使徒ガギエル, GR2 …"
-weapon,,破壊光線,Destruction Ray,,source,,game:ROBOT.RAF,,,,0,"11 unidad(es): アブドラU6, ジェットファイアーP1, オベリウス, ジャラガ …"
-weapon,,クロスシザース,Cross Scissors,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): グロッサムX2
-weapon,,誘導魚雷,Guided Torpedo,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): グロッサムX2
-weapon,,ジェノサイダーミサイル,Genocider Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジェノサイダーF9
-weapon,,ピストル,Pistol,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジェノバM9
-weapon,,ライフル,Rifle,,source,,game:ROBOT.RAF,,,,7,1 unidad(es): ジェノバM9
-weapon,,溶解液,Dissolving Fluid,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): グシオスリ゚ロ゚, 第9使徒マトリエル"
-weapon,,腐食光線,Corrosion Ray,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): グシオスリ゚ロ゚
-weapon,,魚雷,Torpedo,,source,,game:ROBOT.RAF,,,,1,"2 unidad(es): ハリビューンV6, ブード"
-weapon,,チェーンアンカー,Chain Anchor,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ハリビューンV6
-weapon,,リング光線,Ring Ray,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ブード
-weapon,,うずまき,Whirlpool,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ブード
-weapon,,磁力光線,Magnetic Ray,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): グール
-weapon,,爆弾,Bomb,,source,,game:ROBOT.RAF,,,,20,1 unidad(es): グール
-weapon,,ショックビーム,Shock Beam,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): グール, グレイドン"
-weapon,,バックスピンキック,Backspin Kick,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
-weapon,,ニーインパルスキック,Knee Impulse Kick,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
-weapon,,グレートタイフーン,Great Typhoon,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
-weapon,,スクランブルカッター,Scramble Cutter,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): グレートマジンガー
-weapon,,マジンガーブレード,Mazinger Blade,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
-weapon,,ネーブルミサイル,Navel Missile,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
-weapon,,グレートブーメラン,Great Boomerang,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
-weapon,,アトミックパンチ,Atomic Punch,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
-weapon,,ドリルプレッシャーパンチ,Drill Pressure Punch,Drill Pressure,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
-weapon,,ブレストバーン,Breast Burn,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
-weapon,,サンダーブレーク,Thunder Break,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): グレートマジンガー
-weapon,,グレートブースター,Great Booster,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): グレートマジンガー
-weapon,,コンドルミサイル,Condor Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ブレーンコンドル
-weapon,,コンドルレーザー,Condor Laser,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ブレーンコンドル
-weapon,,フィンガーミサイル,Finger Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ビューナスA
-weapon,,光子力ミサイル,Photon Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ビューナスA
-weapon,,クインスターレーザー,Queen Star Laser,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): クインスター
-weapon,,くちばし,Beak,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): オベリウス
-weapon,,ヘルファイヤー,Hellfire,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ズガール
-weapon,,した,Tongue,,source,,game:ROBOT.RAF,,,,1513,1 unidad(es): ズガール
-weapon,,怪光線,Strange Ray,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): ズガール, アルソス, ダンテ"
-weapon,,レーザー光線,Laser Beam,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): アルソス
-weapon,,スピア,Spear,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): アルソス
-weapon,,イビルリング,Evil Ring,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンテ
-weapon,,毒液,Venom,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャラガ
-weapon,,ダークサーベル,Dark Saber,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 暗黒大将軍
-weapon,,ハリケーン,Hurricane,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): 暗黒大将軍, ミケロス"
-weapon,,超破壊光線,Super Destruction Ray,Super Destruct Ray,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): 暗黒大将軍, メカギルギルガン"
-weapon,,アイアンクロー,Iron Claw,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ギルギルガン, メカギルギルガン"
-weapon,,グラビトンウェーブ,Graviton Wave,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ギルギルガン
-weapon,,メガグラビトンウェーブ,Mega Graviton Wave,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): メカギルギルガン
-weapon,,超音波,Ultrasonic Wave,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ドラゴノザウルス
-weapon,,マリンヴォルテックス,Marine Vortex,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ドラゴノザウルス
-weapon,,触手,Tentacles,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): ドラゴノザウルス, 第4使徒シャムシェル, 第14使徒ゼルエル"
-weapon,,クロー,Claw,,source,,game:ROBOT.RAF,,,,219,"5 unidad(es): ピクドロン, サキ, ドクガガ, ダイモン …"
-weapon,,ライトニングアロー,Lightning Arrow,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ピクドロン
-weapon,,ビッグレーザー,Big Laser,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ピクドロン
-weapon,,ゲッターレザー,Getter Razor,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッター1
-weapon,,トマホークブーメラン,Tomahawk Boomerang,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゲッター1, 真・ゲッター1"
-weapon,,ゲッタートマホーク,Getter Tomahawk,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゲッター1, 真・ゲッター1"
-weapon,,ミサイルマシンガン,Missile Machine Gun,,source,,game:ROBOT.RAF,,,,1,1 unidad(es): ゲッター1
-weapon,,ゲッタービーム,Getter Beam,,official,,game:ROBOT.RAF,,,,2,"4 unidad(es): ゲッター1, ゲッタードラゴン, 真・ゲッター1, 量産型ゲッタードラゴ"
-weapon,,ゲッターアーム,Getter Arm,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッター2
-weapon,,ドリルストーム,Drill Storm,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッター2
-weapon,,ゲッタードリル,Getter Drill,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゲッター2, 真・ゲッター2"
-weapon,,ドリルパンチ,Drill Punch,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッター2
-weapon,,ゲッターミサイル,Getter Missile,,official,,game:ROBOT.RAF,,,,0,"9 unidad(es): ゲッター3, ドラゴン号, ライガー号, ポセイドン号 …"
-weapon,,大雪山おろし,Daisetsuzan Oroshi,,official,,game:ROBOT.RAF,,,,5,"2 unidad(es): ゲッター3, ゲッターポセイドン"
-weapon,,バルカン砲,Vulcan Cannon,,source,,game:ROBOT.RAF,,,,0,"10 unidad(es): イーグル号, ジャガー号, ベアー号, ドラゴン号 …"
-weapon,,スピンカッター,Spin Cutter,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゲッタードラゴン, 量産型ゲッタードラゴ"
-weapon,,ダブルトマホークブーメラン,Double Tomahawk Boomerang,Dbl Tomahawk Boomer,reviewed,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゲッタードラゴン, 量産型ゲッタードラゴ"
-weapon,,ダブルトマホーク,Double Tomahawk,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゲッタードラゴン, 量産型ゲッタードラゴ"
-weapon,,ゲッターレーザーキャノン,Getter Laser Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッタードラゴン
-weapon,,シャインスパーク,Shine Spark,,official,,game:ROBOT.RAF,,,,2,"2 unidad(es): ゲッタードラゴン, 量産型ゲッタードラゴ"
-weapon,,ライガーミサイル,Liger Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッターライガー
-weapon,,ドリルアーム,Drill Arm,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッターライガー
-weapon,,チェーンアタック,Chain Attack,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッターライガー
-weapon,,ストロングミサイル,Strong Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッターポセイドン
-weapon,,ゲッターサイクロン,Getter Cyclone,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッターポセイドン
-weapon,,ゲッターブラストキャノン,Getter Blast Cannon,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): 真・ゲッター1
-weapon,,真・シャインスパーク,Shin Shine Spark,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): 真・ゲッター1
-weapon,,ストナーサンシャイン,Stoner Sunshine,,official,,game:ROBOT.RAF,,,,3,1 unidad(es): 真・ゲッター1
-weapon,,ドリルテンペスト,Drill Tempest,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): 真・ゲッター2
-weapon,,ミラージュドリル,Mirage Drill,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): 真・ゲッター2
-weapon,,ハンマーパンチ,Hammer Punch,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 真・ゲッター3
-weapon,,大雪山おろし二段返し,Daisetsuzan Oroshi Nidan-gaeshi,Daisetsuzan 2-Stage,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 真・ゲッター3
-weapon,,マックリボルバー,Mack Revolver,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): テキサスマック
-weapon,,マックライアット,Mack Riot,Mack Riot,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): テキサスマック
-weapon,,テキサスソード,Texas Sword,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): テキサスマック
-weapon,,マックライフル,Mack Rifle,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): テキサスマック
-weapon,,テキサスビーム,Texas Beam,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): テキサスマック
-weapon,,テキサスハンマー,Texas Hammer,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): テキサスマック
-weapon,,大砲,Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイ
-weapon,,ミニミサイル,Mini Missile,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): サキ, ザイ, デモン"
-weapon,,ロケット弾,Rocket,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゼンレ゚
-weapon,,ドリル,Drill,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゼンレ゚
-weapon,,ハンドソルト,Hand Sold,Hand Sold,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): ゼンレ゚
-weapon,,しっぽ,Tail,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ズー
-weapon,,火炎,Flame,,source,,game:ROBOT.RAF,,,,0,"4 unidad(es): ズー, ドクガガ, 強力ナマズンゴ, ガンテ"
-weapon,,マグマ弾,Magma Shot,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): バド, ドローメ"
-weapon,,怪音波,Eerie Soundwave,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バド
-weapon,,バトルリターン,Battle Return,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
-weapon,,バトルガレッガー,Battle Garegga,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
-weapon,,ロックファイター,Rock Fighter,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): コン・バトラーV, バトルクラッシャー"
-weapon,,超電磁クレーン,Chodenji Crane,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
-weapon,,スプリングクラッシャー,Spring Crusher,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
-weapon,,マグネクロー,Magne Claw,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): コン・バトラーV, バトルクラッシャー"
-weapon,,アトミックバーナー,Atomic Burner,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): コン・バトラーV, バトルクラッシャー"
-weapon,,超電磁ヨーヨー,Chodenji Yo-Yo,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
-weapon,,ビッグブラスト,Big Blast,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
-weapon,,超電磁スパーク,Chodenji Spark,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
-weapon,,超電磁スピン,Chodenji Spin,,source,,game:ROBOT.RAF,,,,4,1 unidad(es): コン・バトラーV
-weapon,,ツインランサー,Twin Lancer,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
-weapon,,Vレーザー,V-Laser,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
-weapon,,ビッグブラストディバイダー,Big Blast Divider,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
-weapon,,グランダッシャー,Grand Dasher,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
-weapon,,30ミリマシンガン,30mm Machine Gun,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルジェット
-weapon,,スカイリッパー,Sky Ripper,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルジェット
-weapon,,ドスブレッシャー,Dos Pressure,Dos Pressure,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルジェット
-weapon,,マグネレーザー,Magne Laser,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルジェット
-weapon,,エレクトロダート,Electro Dart,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルクラッシャー
-weapon,,380ミリ戦車砲,380mm Tank Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルタンク
-weapon,,アンカーナックル,Anchor Knuckle,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルタンク
-weapon,,クラフトドリル,Craft Drill,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルクラフト
-weapon,,クラフトミサイル,Craft Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルクラフト
-weapon,,ウイングソード,Wing Sword,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ビッグガルーダ
-weapon,,ビッグボウ,Big Bow,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ビッグガルーダ
-weapon,,ナルマグネ光線,Null Magne Ray,Null Magne Ray,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): オレアナ
-weapon,,コロナバリア,Corona Barrier,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): デモン
-weapon,,ドリルブレスト,Drill Breast,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): デモン
-weapon,,シミター,Scimitar,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): デモン
-weapon,,ガトリングミサイル,Gatling Missile,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
-weapon,,ボルテスパンチ,Voltes Punch,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
-weapon,,グランドファイヤー,Grand Fire,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
-weapon,,ボルテスバズーカ,Voltes Bazooka,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
-weapon,,ボルトレーザー,Volt Laser,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
-weapon,,チェーンナックル,Chain Knuckle,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
-weapon,,ボルテスビーム,Voltes Beam,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
-weapon,,超電磁ストリングス,Chodenji Strings,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
-weapon,,超電磁ウェーブ,Chodenji Wave,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
-weapon,,超電磁ゴマ,Chodenji Top,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
-weapon,,天空剣,Tenkuken,,source,,game:ROBOT.RAF,,,,8,1 unidad(es): ボルテスヨ゚
-weapon,,天空剣Vの字斬り,Tenkuken V-Slash,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
-weapon,,超電磁ボールVの字斬り,Chodenji Ball V-Slash,Chodenji Ball V-Cut,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
-weapon,,クルーミサイル,Cruiser Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・クルーザー
-weapon,,クルーブーメラン,Cruiser Boomerang,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・クルーザー
-weapon,,クルーアロー,Cruiser Arrow,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・クルーザー
-weapon,,クルーカッター,Cruiser Cutter,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・クルーザー
-weapon,,ボンバーリング,Bomber Ring,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ボンバー
-weapon,,ボンバーミサイル,Bomber Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ボンバー
-weapon,,ボンバーフック,Bomber Hook,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ボンバー
-weapon,,ボンバーバム,Bomber Bomb,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ボンバー
-weapon,,ベルトカッター,Belt Cutter,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・パンザー
-weapon,,パンザーミサイル,Panzer Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・パンザー
-weapon,,パンザーナックル,Panzer Knuckle,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・パンザー
-weapon,,パンザーアーム,Panzer Arm,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・パンザー
-weapon,,ネプチューンロック,Neptune Rock,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・フリゲート
-weapon,,フリゲートミサイル,Frigate Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・フリゲート
-weapon,,フリーザー光線,Freezer Ray,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・フリゲート
-weapon,,ランダー手裏剣,Lander Shuriken,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ランダー
-weapon,,ランダーミサイル,Lander Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ランダー
-weapon,,ランダードリル,Lander Drill,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ランダー
-weapon,,アイビーム,Eye Beam,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ドクガガ
-weapon,,ヘッドミサイル,Head Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バイザンガ
-weapon,,胸部ミサイル,Chest Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バイザンガ
-weapon,,チェーンハンマー,Chain Hammer,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バイザンガ
-weapon,,火炎放射,Flamethrower,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バイザンガ
-weapon,,チェーンフレイル,Chain Flail,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バイザンガ
-weapon,,角,Horn,,source,,game:ROBOT.RAF,,,,,"2 unidad(es): ダイモン, サイモン"
-weapon,,テイル・カッター,Tail Cutter,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 強力ナマズンゴ
-weapon,,反超電磁ビーム,Anti-Chodenji Beam,,source,,game:ROBOT.RAF,,,,9,1 unidad(es): 強力ナマズンゴ
-weapon,,分子破壊砲,Molecular Destruction Cannon,Molecular Destroyer,source,,game:ROBOT.RAF,,,,0,1 unidad(es): スカールーク
-weapon,,超大型ドリル,Giant Drill,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): スカールーク
-weapon,,神の炎,Flame of God,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 守護神ゴードル
-weapon,,神空剣,Shinkuken,Shinkuken,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): 守護神ゴードル
-weapon,,パルスレーザー,Pulse Laser,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンクーガ
-weapon,,連装キャノン砲,Twin Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンクーガ
-weapon,,ダイガン,Dai Gun,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンクーガ
-weapon,,断空剣,Dankuu Sword,,source,,game:ROBOT.RAF,,,,1,1 unidad(es): ダンクーガ
-weapon,,断空砲,Dankuu Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンクーガ
-weapon,,断空砲フォーメーション,Dankuu Cannon Formation,Dankuu Cannon Form.,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンクーガ
-weapon,,断空光牙剣,Dankuu Kouga Sword,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンクーガ
-weapon,,27ミリ機関砲,27mm Machine Cannon,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): イーグルファイターN, イーグルファイターA"
-weapon,,4連ミサイル,Quad Missile,,source,,game:ROBOT.RAF,,,,0,"6 unidad(es): イーグルファイターN, イーグルファイターH, イーグルファイターA, ランドライガーN …"
-weapon,,キャノン砲,Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): イーグルファイターH
-weapon,,突撃,Charge,,official,,game:ROBOT.RAF,"Charge [spirit_30,spirit_OGs,spirit_T,spirit_V,spirit_X]",,,14,"2 unidad(es): イーグルファイターA, メギロート"
-weapon,,5連ミサイルランチャー,5-Tube Missile Launcher,5-Tube Missiles,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): ランドクーガーN, ランドクーガーH, ランドクーガーA"
-weapon,,高収束ビーム速射砲,Focused Rapid Beam Cannon,Rapid Beam Cannon,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): ランドクーガーN, ランドクーガーH, ランドクーガーA"
-weapon,,かみつき,Bite,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ランドクーガーA, ランドライガーA"
-weapon,,105ミリライフル砲,105mm Rifle Cannon,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): ランドライガーN, ランドライガーH, ランドライガーA"
-weapon,,ロケットランチャー,Rocket Launcher,,source,,game:ROBOT.RAF,,,,0,"4 unidad(es): ビッグモスN, ビッグモスH, ビッグモスA, EVA弐号機"
-weapon,,4連対空パルスレーザー,Quad AA Pulse Laser,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): ビッグモスN, ビッグモスH, ビッグモスA"
-weapon,,200ミリ榴弾砲,200mm Howitzer,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): ビッグモスN, ビッグモスH, ビッグモスA"
-weapon,,4連大口径砲,Quad Heavy Cannon,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): ビッグモスN, ビッグモスH, ビッグモスA"
-weapon,,牙,Fang,,source,,game:ROBOT.RAF,,,,,1 unidad(es): ビッグモスA
-weapon,,50ミリ機銃,50mm Machine Gun,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ブラックウイングN, ブラックウイングH"
-weapon,,5連ミサイル,5-Tube Missile,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ブラックウイングN, ブラックウイングH"
-weapon,,ニードル発射機構,Needle Launcher,,official,,game:ROBOT.RAF,,,,0,"4 unidad(es): EVA初号機, EVA零号機・改, EVA弐号機, EVA3号機"
-weapon,,EVA専用拳銃,EVA Handgun,,source,,game:ROBOT.RAF,,,,0,"5 unidad(es): EVA初号機, EVA零号機, EVA零号機・改, EVA弐号機 …"
-weapon,,パレットライフル,Pallet Rifle,,official,,game:ROBOT.RAF,,,,0,"4 unidad(es): EVA初号機, EVA零号機, EVA零号機・改, EVA弐号機"
-weapon,,プログレッシブナイフ,Progressive Knife,,official,,game:ROBOT.RAF,,,,0,"4 unidad(es): EVA初号機, EVA零号機・改, EVA弐号機, EVA3号機"
-weapon,,ポジトロンライフル,Positron Rifle,,official,,game:ROBOT.RAF,,,,3,"4 unidad(es): EVA初号機, EVA零号機・改, EVA弐号機, EVA3号機"
-weapon,,カウンターソード,Counter Sword,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA初号機
-weapon,,マゴロク・E・ソード,Magoroku Exterminate Sword,Magoroku E-Sword,official,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA初号機
-weapon,,ポジトロンスナイパーライフル,Positron Sniper Rifle,Positron Sniper,official,,game:ROBOT.RAF,,,,4,"2 unidad(es): EVA初号機, EVA零号機・改"
-weapon,,暴走,Berserk,,official,,game:ROBOT.RAF,,,,79,"2 unidad(es): EVA初号機(暴走), 第13使徒バルディエル"
-weapon,,スナイパーライフル,Sniper Rifle,,source,,game:ROBOT.RAF,,,,4,1 unidad(es): EVA零号機・改
-weapon,,スマッシュホーク,Smash Hawk,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA弐号機
-weapon,,ソニックグレイブ,Sonic Glaive,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA弐号機
-weapon,,ポジトロンライフル改,Positron Rifle Kai,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA弐号機
-weapon,,A.T.フィールド,AT Field,,official,,game:ROBOT.RAF,,,,26,1 unidad(es): EVA弐号機
-weapon,,光線,Beam,,source,,game:ROBOT.RAF,,,,4,"2 unidad(es): 第3使徒サキエル, 第14使徒ゼルエル"
-weapon,,光のパイル,Light Pile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 第3使徒サキエル
-weapon,,加粒子砲,Particle Cannon,,source,,game:ROBOT.RAF,,,,0,"4 unidad(es): 第5使徒ラミエル, 第7使徒イスラフェル, 第7使徒イスラフェル・甲, 第7使徒イスラフェル・乙"
-weapon,,弐号機・格闘,Unit-02 Melee,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 渚カヲル
-weapon,,弐号機・プログナイフ,Unit-02 Prog Knife,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 渚カヲル
-weapon,,強襲,Assault,,source,,game:ROBOT.RAF,,,,3,1 unidad(es): EVA量産機
-weapon,,諸刃の剣,Double-Edged Sword,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA量産機
-weapon,,投てき,Throw,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA量産機
-weapon,,ランサー,Lancer,,source,,game:ROBOT.RAF,,,,2,"3 unidad(es): RX-7ナウシカ, RX-7ジゼル, RX-7ミーシャ"
-weapon,,プラズマビアンキ,Plasma Bianchi,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): RX-7ナウシカ, RX-7ジゼル, RX-7ミーシャ"
-weapon,,イナズマキック,Inazuma Kick,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): RX-7ナウシカ, RX-7ジゼル"
-weapon,,イナズマ反転キック,Inazuma Reverse Kick,Inazuma Turn Kick,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): RX-7ナウシカ, RX-7ジゼル"
-weapon,,ジャコビニ流星アタック,Giacobini Meteor Attack,Giacobini Meteor,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): RX-7ミーシャ, シズラー黒"
-weapon,,バスターミサイル,Buster Missile,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): ガンバスター, バスターマシン1号, バスターマシン2号"
-weapon,,バスタートマホーク,Buster Tomahawk,,source,,game:ROBOT.RAF,,,,1,1 unidad(es): ガンバスター
-weapon,,ホーミングレーザー,Homing Laser,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンバスター, シズラー黒"
-weapon,,バスターコレダー,Buster Collider,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンバスター
-weapon,,スーパーイナズマキック,Super Inazuma Kick,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンバスター
-weapon,,バスタービーム,Buster Beam,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンバスター
-weapon,,ダブルバスターコレダー,Double Buster Collider,Dbl Buster Collider,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンバスター
-weapon,,バスタートマホークブーメラン,Buster Tomahawk Boomerang,Buster Boomerang,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンバスター
-weapon,,バスターホームラン,Buster Home Run,,source,,game:ROBOT.RAF,,,,2,1 unidad(es): ガンバスター
-weapon,,冷線砲,Cold Beam Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バスターマシン1号
-weapon,,全周熱線砲,Omni Heat Ray Cannon,Omni Heat Ray,source,,game:ROBOT.RAF,,,,0,1 unidad(es): バスターマシン2号
-weapon,,対空パルスレーザー砲,AA Pulse Laser Cannon,AA Pulse Laser,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): マ゚クセリヲン, マクロス"
-weapon,,光子魚雷,Photon Torpedo,,source,,game:ROBOT.RAF,,,,1,1 unidad(es): マ゚クセリヲン
-weapon,,中口径光線砲,Medium Beam Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): マ゚クセリヲン
-weapon,,紅玉式光線主砲,Ruby Main Beam Cannon,Ruby Main Cannon,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): マ゚クセリヲン
-weapon,,突進,Rush,,source,,game:ROBOT.RAF,,,,1,"4 unidad(es): 宇宙怪獣・高速型, 宇宙怪獣・上陸艇, 宇宙怪獣・混合型, 宇宙怪獣・兵隊"
-weapon,,光球,Light Orb,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): 宇宙怪獣・高速型, 宇宙怪獣・混合型"
-weapon,,兵隊,Soldier Swarm,Soldier Swarm,reviewed,,game:ROBOT.RAF,,,,1,1 unidad(es): 宇宙怪獣・上陸艇
-weapon,,シズラーミサイル,Sizzler Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): シズラー黒
-weapon,,シズラートマホーク,Sizzler Tomahawk,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): シズラー黒
-weapon,,プラズマランサー,Plasma Lancer,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): シズラー黒
-weapon,,シズラービーム,Sizzler Beam,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): シズラー黒
-weapon,,シズラーコレダー,Sizzler Collider,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): シズラー黒
-weapon,,はさみ撃ち,Pincer Attack,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 宇宙怪獣・合体怪�
-weapon,,対艦ミサイルランチャー,Anti-Ship Missile Launcher,Anti-Ship Missiles,source,,game:ROBOT.RAF,,,,0,1 unidad(es): マクロス
-weapon,,小型自己誘導ミサイル,Small Homing Missile,Mini Homing Missile,source,,game:ROBOT.RAF,,,,0,1 unidad(es): マクロス
-weapon,,副砲,Secondary Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): マクロス
-weapon,,反応弾,Reaction Missile,,official,,game:ROBOT.RAF,,,,0,"10 unidad(es): マクロス, VF-1A(S)ファイター, VF-1A(S)ガウォーク, VF-1A(S)バトロイド …"
-weapon,,アームド・アタック,ARMD Attack,ARMD Attack,reviewed,,game:ROBOT.RAF,,,,3,1 unidad(es): マクロス
-weapon,,頭部レーザー砲,Head Laser,,official,,game:ROBOT.RAF,,,,0,"19 unidad(es): VF-1Aファイター, VF-1Aガウォーク, VF-1Aバトロイド, VF-1A(S)ファイター …"
-weapon,,ガンポッド,Gun Pod,,official,,game:ROBOT.RAF,,,,0,"20 unidad(es): VF-1Aファイター, VF-1Aガウォーク, VF-1Aバトロイド, VF-1A(S)ファイター …"
-weapon,,超高機動マイクロミサイル,High-Maneuver Micro Missile,HM Micro Missile,official,,game:ROBOT.RAF,,,,0,"25 unidad(es): VF-1Aファイター, VF-1Aガウォーク, VF-1Aバトロイド, VF-1A(S)ファイター …"
-weapon,,一斉射撃,Full Salvo,,source,,game:ROBOT.RAF,,,,0,"8 unidad(es): VF-1Aバトロイド, VF-1A(S)バトロイド, VF-1JバルキリーB, VF-1Sバトロイド …"
-weapon,,グレネードクラッシャー,Grenade Crusher,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): VF-1Jアーマードバルキリ
-weapon,,全弾発射,Full Barrage,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): VF-1Jアーマードバルキリ, デストロイド・モンスター"
-weapon,,誘導収束ビーム砲,Guided Focus Beam Cannon,Guided Beam Cannon,source,,game:ROBOT.RAF,,,,0,"7 unidad(es): ブリタイ艦, ケアドゥル・マグドミラ, スヴァール・サラン, ボドル旗艦 …"
-weapon,,対艦対空ミサイルランチャー,Anti-Ship/Air Missile Launcher,AS/AA Missiles,source,,game:ROBOT.RAF,,,,0,"7 unidad(es): ブリタイ艦, ケアドゥル・マグドミラ, スヴァール・サラン, ボドル旗艦 …"
-weapon,,超大型荷電粒子ビーム砲,Super Heavy Particle Beam Cannon,Heavy Particle Beam,source,,game:ROBOT.RAF,,,,0,"4 unidad(es): ブリタイ艦, ボドル旗艦, メルトランディ軍中型砲, ラプラミズ旗艦"
-weapon,,中口径荷電粒子ビーム砲,Mid-Caliber Particle Beam Cannon,Mid Particle Beam,official,,game:ROBOT.RAF,,,,0,1 unidad(es): リガード
-weapon,,小口径レーザー対人機銃,Anti-Personnel Laser Gun,Anti-Pers. Laser,source,,game:ROBOT.RAF,,,,0,1 unidad(es): グラージ
-weapon,,小口径インパクト・ガン,Small Impact Gun,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): グラージ
-weapon,,荷電粒子ビーム砲,Charged Particle Beam Cannon,Particle Beam Gun,official,,game:ROBOT.RAF,,,,0,1 unidad(es): グラージ
-weapon,,大口径インパクト・キャノン,Large Impact Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): グラージ
-weapon,,小型レーザーマシン・ピストル,Laser Machine Pistol,Laser Auto Pistol,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヌージャデル・ガー
-weapon,,追尾ミサイル,Tracking Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヌージャデル・ガー
-weapon,,速射インパクト・キャノン,Rapid Impact Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヌージャデル・ガー
-weapon,,大口径プラズマ・キャノン,Large Plasma Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヌージャデル・ガー
-weapon,,レーザーパルス・ガン,Laser Pulse Gun,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): クァドラン・ロー
-weapon,,中口径インパクト・キャノン,Mid Impact Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): クァドラン・ロー
-weapon,,ツインバルカン,Twin Vulcan,,source,,game:ROBOT.RAF,,,,0,"4 unidad(es): ヒュッケバインヤ゚ユ゚レ゚, ヒュッケバインヤ゚ユ゚ロ゚, ヒュッケバインボクサー, ヒュッケバインガンナー"
-weapon,,ライトソード,Light Sword,Light Sword,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインヤ゚ユ゚レ゚
-weapon,,チャクラムシューター,Chakram Shooter,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインヤ゚ユ゚レ゚
-weapon,,フォトンライフル,Photon Rifle,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ヒュッケバインヤ゚ユ゚レ゚, ヒュッケバインEX"
-weapon,,Gインパクトキャノン,G-Impact Cannon,G-Impact Cannon,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインヤ゚ユ゚レ゚
-weapon,,ロシュセイバー,Roche Saber,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): ヒュッケバインヤ゚ユ゚ロ゚, ヒュッケバインボクサー, ヒュッケバインガンナー"
-weapon,,ファング・スラッシャー,Fang Slasher,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): ヒュッケバインヤ゚ユ゚ロ゚, ヒュッケバインボクサー, ヒュッケバインガンナー"
-weapon,,グラビトン・ライフル,Graviton Rifle,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): ヒュッケバインヤ゚ユ゚ロ゚, ヒュッケバインボクサー, ヒュッケバインガンナー"
-weapon,,マルチトレースミサイル,Multi-Trace Missiles,Multi-Trace Missile,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ヒュッケバインヤ゚ユ゚ロ゚, ヒュッケバインガンナー"
-weapon,,カタパルト・キック,Catapult Kick,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインボクサー
-weapon,,ガイスト・ナックル,Geist Knuckle,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインボクサー
-weapon,,Gソード・ダイバー,G-Sword Diver,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインボクサー
-weapon,,リープミサイル,Leap Missiles,Leap Missiles,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインガンナー
-weapon,,グラビティ・リング,Gravity Ring,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインガンナー
-weapon,,フルインパクト・キャノン,Full-Impact Cannon,Full-Impact Cannon,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインガンナー
-weapon,,アイソリッド・レーザー,Eye-Solid Laser,Eye-Solid Laser,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): グルンガスト弐式, Gホーク"
-weapon,,弐式爆連打,Type-2 Bakurenda,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト弐式
-weapon,,ブーストナックル,Boost Knuckle,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): グルンガスト弐式, グルンガスト改"
-weapon,,マキシ・ブラスター,Maxi Blaster,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト弐式
-weapon,,スプリットミサイル,Split Missile,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): Gホーク
-weapon,,スパイラル・アタック,Spiral Attack,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): Gホーク
-weapon,,計都瞬獄剣,Torment Blade,Torment Blade,official,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト弐式
-weapon,,スケイル・バルカン,Scale Vulcan,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
-weapon,,ラスタバン・ビーム,Rastaban Beam,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): 龍虎王, 龍王機"
-weapon,,ドラゴン・ナックル,Dragon Knuckle,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
-weapon,,爆雷符,Thunderbolt Charm,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
-weapon,,マウンテン・プレッシャー,Mountain Pressure,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
-weapon,,マグマ・ヴァサール,Magma Vassal,Magma Vassal,official,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
-weapon,,龍王破山剣,Dragoon Blade,Dragoon Blade,official,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
-weapon,,龍王破山剣・逆鱗断,Wrathcleaver,Wrathcleaver,official,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
-weapon,,参式爆連打,Type-3 Bakurenda,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
-weapon,,ファング・ミサイル,Fang Missile,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): 虎龍王, 虎王機"
-weapon,,タイガー・ナックル,Tiger Knuckle,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
-weapon,,ランダム・スパイク,Random Spike,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
-weapon,,ソニック・ジャベリン,Sonic Javelin,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
-weapon,,ヴァリアブル・ドリル,Variable Drill,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
-weapon,,タイラント・ブレイク,Tyrant Break,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
-weapon,,タイラント・オーバー・ブレイク,Tyrant Over Break,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
-weapon,,ファイアー・ブレス,Fire Breath,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍王機
-weapon,,ドラゴン・カッター,Dragon Cutter,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍王機
-weapon,,ソニック・シャウト,Sonic Shout,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎王機
-weapon,,タイガー・ファング,Tiger Fang,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎王機
-weapon,,ハイフィンガーランチャー,Hi-Finger Launcher,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
-weapon,,ブレード・キック,Blade Kick,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
-weapon,,ザインナックル,Zain Knuckle,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
-weapon,,テレキネシスミサイル,Telekinesis Missile,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): SRX, R-3パワード"
-weapon,,ガウンジェノサイダー,Gaun Genocider,Gaun Genocider,official,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
-weapon,,ドミニオン・ボール,Dominion Ball,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
-weapon,,天上天下無敵剣,Unstoppable Supreme Sword,Supreme Sword,official,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
-weapon,,天上天下念動爆砕剣,Unstoppable TK Burst Slash,TK Burst Slash,official,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
-weapon,,天上天下一撃必殺砲,Unstoppable HTB Cannon,Unstop. HTB Cannon,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
-weapon,,HTBキャノン,HTB Cannon,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): SRX, R-GUNパワード"
-weapon,,頭部バルカン砲,Head Vulcan,,source,,game:ROBOT.RAF,,,,0,"6 unidad(es): R-1, R-2, R-2パワード, R-3 …"
-weapon,,コールドメタルナイフ,Cold Metal Knife,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): R-1
-weapon,,R-コンビネーション,R-Combination,R-Combination,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): R-1
-weapon,,G・リボルヴァー,G-Revolver,G-Revolver,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-1, R-ウィング"
-weapon,,ブーステッド・ライフル,Boosted Rifle,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-1, R-ウィング"
-weapon,,T-LINKナックル,T-Link Knuckle,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): R-1
-weapon,,念動シュート,TK Shoot,TK Shoot,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): R-1
-weapon,,天上天下念動破砕剣,Unstoppable TK Sword,TK Sword,official,,game:ROBOT.RAF,,,,2,1 unidad(es): R-1
-weapon,,マグナ・ビームライフル,Magna Beam Rifle,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-2, R-2パワード"
-weapon,,ラウンド・チャクラム,Round Chakram,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-2, R-2パワード"
-weapon,,有線式ビームチャクラム,Wired Beam Chakram,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-2, R-2パワード"
-weapon,,ハイゾルランチャー,Hi-Zol Launcher,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): R-2パワード
-weapon,,念動集束式レーザーキャノン,TK Laser Cannon,TK Laser Cannon,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-3, R-3パワード"
-weapon,,バースト・シールド,Burst Shield,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-3, R-3パワード"
-weapon,,ストライク・シールド,Strike Shield,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-3, R-3パワード"
-weapon,,ビームカタールソード,Beam Katar Sword,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): R-GUNパワード
-weapon,,ツイン・マグナライフル,Twin Magna Rifle,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): R-GUNパワード
-weapon,,T-LINKブーメラン,T-Link Boomerang,T-Link Boomerang,official,,game:ROBOT.RAF,,,,0,1 unidad(es): R-GUNパワード
-weapon,,ハイ・ツインランチャー,Hi-Twin Launcher,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): R-GUNパワード
-weapon,,カロリックミサイル,Caloric Missile,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): サイバスター, サイバード"
-weapon,,ディスカッター,Discutter,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): サイバスター
-weapon,,ハイファミリア,High Familiar,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): サイバスター, サイバード"
-weapon,,アカシックバスター,Akashic Buster,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): サイバスター
-weapon,,サイフラッシュ,Cyflash,,official,,game:ROBOT.RAF,,,,4,"2 unidad(es): サイバスター, サイバード"
-weapon,,コスモノヴァ,Cosmo Nova,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): サイバスター
-weapon,,ディスカッター乱舞の太刀,Discutter Ranbu no Tachi,Discutter Ranbu,source,,game:ROBOT.RAF,,,,0,1 unidad(es): サイバスター
-weapon,,ワームスマッシャー,Worm Smasher,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): グランゾン
-weapon,,グランワームソード,Gran Worm Sword,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): グランゾン
-weapon,,グラビトロンカノン,Gravitron Cannon,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): グランゾン
-weapon,,ブラックホールクラスター,Black Hole Cluster,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): グランゾン
-weapon,,試作型縮退砲,Prototype Degeneration Cannon,Proto Degen Cannon,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): グランゾン
-weapon,,ハイパービームキャノン,Hyper Beam Cannon,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァルシオーネR
-weapon,,サイコブラスター,Psycho Blaster,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァルシオーネR
-weapon,,ディバインアーム,Divine Arm,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァルシオーネR
-weapon,,クロスソーサー,Cross Saucer,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァルシオーネR
-weapon,,クロスマッシャー,Cross Smasher,Cross Smasher,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァルシオーネR
-weapon,,円月殺法,Engetsu Sappo,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァルシオーネR
-weapon,,クロスブレード,Cross Blade,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ズフィルード
-weapon,,ヘキサグラム,Hexagram,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ズフィルード
-weapon,,アルドレーザー,Ald Laser,Ald Laser,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): ズフィルード
-weapon,,オメガウェーブ,Omega Wave,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ズフィルード
-weapon,,ジーベン・ゲバウト,Sieben Gebaut,Sieben Gebaut,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): ズフィルード
-weapon,,第一地獄カイーナ,1st Hell: Caina,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジュデッカ
-weapon,,第二地獄アンティノラ,2nd Hell: Antenora,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジュデッカ
-weapon,,第三地獄トロメア,3rd Hell: Ptolomea,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジュデッカ
-weapon,,最終地獄ジュデッカ,Final Hell: Judecca,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジュデッカ
-weapon,,バルカン・ファランクス,Vulcan Phalanx,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヘルモーズ
-weapon,,メギロート・ミサイル,Megillot Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヘルモーズ
-weapon,,レギオン・バスター,Legion Buster,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヘルモーズ
-weapon,,フォトン・バルカン,Photon Vulcan,,source,,game:ROBOT.RAF,,,,0,"4 unidad(es): アストラナガン, ゼカリア, ハバクク, エゼキエル"
-weapon,,Z・O・ソード,Z.O. Sword,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): アストラナガン
-weapon,,T-LINKフェザー,T-Link Feather,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): アストラナガン
-weapon,,アトラクター・シャワー,Attractor Shower,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): アストラナガン
-weapon,,ガン・ファミリア,Gun Familiar,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): アストラナガン
-weapon,,アキシオン・キャノン,Axion Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): アストラナガン
-weapon,,インフィニティ・シリンダー,Infinity Cylinder,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): アストラナガン
-weapon,,サークル・レーザー,Circle Laser,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): メギロート
-weapon,,レーザーブレード,Laser Blade,,official,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゼカリア, エゼキエル"
-weapon,,ギスト・ブロー,Gist Blow,Gist Blow,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): ゼカリア
-weapon,,オプティカル・ライフル,Optical Rifle,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ゼカリア
-weapon,,4連ミサイルランチャー,Quad Missile Launcher,Quad Missiles,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ハバクク
-weapon,,ディバイダー・ミサイル,Divider Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ハバクク
-weapon,,メタリウム・キャノン,Metalium Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ハバクク
-weapon,,ガイスト・ブロー,Geist Blow,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): エゼキエル
-weapon,,スパーク・トピードー,Spark Torpedo,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): エゼキエル
-weapon,,オルガ・キャノン,Orga Cannon,,source,,game:ROBOT.RAF,,,,0,"2 unidad(es): エゼキエル, アンティノラ"
-weapon,,フォトン・ソード,Photon Sword,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): アンティノラ
-weapon,,タキス・ミサイル,Takis Missile,Takis Missile,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): アンティノラ
-weapon,,アサシン・バグス,Assassin Bugs,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): アンティノラ
-weapon,,ドラウプニール・リング,Draupnir Ring,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): アンティノラ
-weapon,,集束エネルギー機銃,Focused Energy Gun,,source,,game:ROBOT.RAF,,,,0,"3 unidad(es): YF-19ファイター, YF-19ガウォーク, YF-19バトロイド"
-weapon,,ガトリングガンポッド,Gatling Gun Pod,,official,,game:ROBOT.RAF,,,,0,"6 unidad(es): YF-19ファイター, YF-19ガウォーク, YF-19バトロイド, YF-21ファイター …"
-weapon,,ピンポントバリアパンチ,Pinpoint Barrier Punch,Pinpoint B. Punch,official,,game:ROBOT.RAF,,,,0,"6 unidad(es): YF-19ガウォーク, YF-19バトロイド, YF-21ガウォーク, YF-21バトロイド …"
-weapon,,半固定ビーム砲,Semi-Fixed Beam Gun,,official,,game:ROBOT.RAF,,,,0,"3 unidad(es): YF-21ファイター, YF-21ガウォーク, YF-21バトロイド"
-weapon,,リミッター解除,Limiter Release,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): YF-21ファイター
-weapon,,ゴッドブレイカー,God Breaker,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
-weapon,,ゴッドミサイル,God Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
-weapon,,ゴッドブーメラン,God Boomerang,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
-weapon,,ゴッドアロー,God Arrow,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
-weapon,,ゴッドサンダー,God Thunder,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
-weapon,,ゴッドプレッシャー,God Pressure,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
-weapon,,ゴッドゴーガン,God Gorgon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
-weapon,,ゴッドアルファ,God Alpha,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
-weapon,,ゴッドバード,God Bird,,source,,game:ROBOT.RAF,,,,4,1 unidad(es): ライディーン
-weapon,,ゴーガンソード,Gorgon Sword,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
-weapon,,エネルギーカッター,Energy Cutter,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
-weapon,,ゴッドボイス,God Voice,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
-weapon,,ゴッドゴーガン把ね撃ち,God Gorgon Volley,God Gorgon Volley,reviewed,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
-weapon,,セラミックソード,Ceramic Sword,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 化石獣バストドン
-weapon,,ガンテミサイル,Gante Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンテ
-weapon,,ヘアミサイル,Hair Missile,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 巨大シャーキン
-weapon,,妖魔光線,Demon Ray,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 巨大シャーキン
-weapon,,妖魔サーベル,Demon Saber,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 巨大シャーキン
-weapon,,小型ミサイル多連ランチャー,Multi Mini-Missile Launcher,Mini Missile Volley,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャイアント・ロボ
-weapon,,スポンソン砲,Sponson Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャイアント・ロボ
-weapon,,ロケットバズーカ,Rocket Bazooka,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャイアント・ロボ
-weapon,,パンチ,Punch,,source,,game:ROBOT.RAF,,,,1,1 unidad(es): ジャイアント・ロボ
-weapon,,ロケットバズーカ射出,Rocket Bazooka Launch,Rocket Bazooka Fire,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャイアント・ロボ
-weapon,,全力パンチ,Full Power Punch,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャイアント・ロボ
-weapon,,一斉砲撃,Full Bombardment,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャイアント・ロボ
-weapon,,ヘアーウィップ,Hair Whip,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 銀鈴ロボTYPE-1
-weapon,,銀鈴キック,Ginrei Kick,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 銀鈴ロボTYPE-2
-weapon,,銀鈴アタック,Ginrei Attack,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 銀鈴ロボTYPE-2
-weapon,,スペシャルアタック,Special Attack,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 維新竜・暁
-weapon,,リングレーザー,Ring Laser,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ウラエヌス
-weapon,,衝撃波,Shockwave,,source,,game:ROBOT.RAF,,,,16,1 unidad(es): 衝撃のアルベルト
-weapon,,大衝撃波,Great Shockwave,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 衝撃のアルベルト
-weapon,,60ミリバルカン,60mm Vulcan,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインEX
-weapon,,プラズマソード,Plasma Sword,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインEX
-weapon,,リープ・スラッシャー,Leap Slasher,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインEX
-weapon,,ブラックホール・キャノン改,Black Hole Cannon Kai,Black Hole Cannon,source,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインEX
-weapon,,オメガレーザー,Omega Laser,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト改
-weapon,,改式爆連打,Kai Bakurenda,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト改
-weapon,,ファイナルビーム,Final Beam,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト改
-weapon,,計都羅喉剣,Eclipse Slash,Eclipse Slash,official,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト改
-weapon,,液体推薬キャノン砲,Liquid-Fuel Cannon,,official,,game:ROBOT.RAF,,,,0,1 unidad(es): デストロイド・モンスター
-weapon,,3連ビーム砲,Triple Beam Cannon,,source,,game:ROBOT.RAF,,,,0,1 unidad(es): 空戦ポッド
-weapon,,多弾頭ミサイル,Multi-Warhead Missile,Multi-Head Missile,source,,game:ROBOT.RAF,,,,0,1 unidad(es): リガード
+weapon,,バルカン,Vulcan,,manual,,game:ROBOT.RAF,,,,0,"56 unidad(es): ガンダム, G-3ガンダム, NT-1アレックス, ガンダム試作1号機 …"
+weapon,,ビームサーベル,Sable de Rayos,,manual,,game:ROBOT.RAF,,,,0,"77 unidad(es): ガンダム, G-3ガンダム, NT-1アレックス, ケンプファー …"
+weapon,,ビームライフル,Rifle de Rayos,,manual,,game:ROBOT.RAF,,,,0,"50 unidad(es): ガンダム, G-3ガンダム, ゲルググ, NT-1アレックス …"
+weapon,,ハイパーハンマー,Hipermartillo,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダム, G-3ガンダム"
+weapon,,ハイパーバズーカ,Hiperbazuca,,manual,,game:ROBOT.RAF,,,,0,"6 unidad(es): ガンダム, G-3ガンダム, ガンダムヤ゚ユ゚レ゚, スーパーガンダム …"
+weapon,,30ミリ2連装バルカン砲,Vulcan Doble 30 mm,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): コアファイター, コアファイター(G-3), コアブースター"
+weapon,,ミサイルランチャー,Lanzamisiles,,manual,,game:ROBOT.RAF,,,,0,"22 unidad(es): コアファイター, コアファイター(G-3), コアブースター, Gディフェンサー …"
+weapon,,メガ粒子砲,Megapartículas,,manual,,game:ROBOT.RAF,,,,0,"21 unidad(es): コアブースター, ホワイトベース, ムサイ改, ノイエ・ジール …"
+weapon,,主砲,Cañón Principal,,manual,,game:ROBOT.RAF,,,,63,"4 unidad(es): ホワイトベース, リーンホースJr., アドラステア, マクロス"
+weapon,,大型ミサイル,Gran Misil,,manual,,game:ROBOT.RAF,,,,1,"3 unidad(es): ホワイトベース, パラス・アテネ, スカールーク"
+weapon,,小型ミサイル,Misil Pequeño,,manual,,game:ROBOT.RAF,,,,0,"6 unidad(es): ホワイトベース, グワジン, イーグル号, ジャガー号 …"
+weapon,,対空機銃,Arma Antiaérea,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ホワイトベース, リーンホースJr., アドラステア"
+weapon,,ヒートロッド,Látigo Térmico,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): グフ, ガンダムエピオン, ガンダムエピオン・バート, トールギスロ゚"
+weapon,,75ミリ5連装マシンガン,Ametr. de Dedos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グフ
+weapon,,ヒートサーベル,Sable Térmico,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グフ, リック・ドムレ゚"
+weapon,,105ミリバルカン,Vulcan de 105 mm,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ビグ・ザム
+weapon,,クローミサイル,Misil Garra,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ビグ・ザム
+weapon,,対空メガ粒子砲,Megap. Antiaéreas,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ビグ・ザム
+weapon,,大型メガ粒子砲,Gran Megapartículas,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ビグ・ザム, ヴァル・ヴァロ"
+weapon,,120ミリ機関砲,Ametr. de 120 mm,,manual,,game:ROBOT.RAF,,,,0,"5 unidad(es): ザンジバル, グワジン, ムサイ改, アーガマ …"
+weapon,,サブメガ粒子砲,Megap. Secundarias,,manual,,game:ROBOT.RAF,,,,0,"8 unidad(es): ザンジバル, アーガマ, ラー・カイラム, ドゴス・ギア …"
+weapon,,メインメガ粒子砲,Megap. Principales,,manual,,game:ROBOT.RAF,,,,0,"10 unidad(es): ザンジバル, グワジン, アーガマ, ラー・カイラム …"
+weapon,,2連装機銃砲,Ametralladora Doble,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドロス
+weapon,,20インチ砲,Cañón 20 Pulgadas,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドロス
+weapon,,ホーミングミサイル,Misil Guiado,,manual,,game:ROBOT.RAF,,,,0,"22 unidad(es): ドロス, ガンダムヘビーアームズ, ガンダムヘビーアームズ�, ガンダムヘビーアームズカ …"
+weapon,,2連装メガ粒子砲,Megapart. Dobles,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドロス
+weapon,,30ミリ機銃,Ametr. de 30 mm,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ミデア
+weapon,,ビームナギナタ,Naginata de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲルググ
+weapon,,ヒートホーク,Hacha Térmica,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ザク改, シャア専用ザク"
+weapon,,120ミリマシンガン,Ametr. de 120 mm,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ザク改, シャア専用ザク"
+weapon,,ハンドグレネイド,Granada de Mano,,manual,,game:ROBOT.RAF,,,,0,"6 unidad(es): ザク改, シャア専用ザク, リ・ガズィ, ジェガン …"
+weapon,,240ミリバズーカ,Bazuca de 240 mm,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ザク改, シャア専用ザク"
+weapon,,シュツルムファウスト,Sturm Faust,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): ザク改, シャア専用ザク, リック・ドムレ゚, ギラ・ドーガ"
+weapon,,ガトリングガン,Gatling,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): NT-1アレックス, ガンダムヘビーアームズ, ガンダムヘビーアームズ�, ガンダムヘビーアームズカ"
+weapon,,拡散ビーム砲,Rayos Dispersos,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): リック・ドムレ゚, パラス・アテネ"
+weapon,,ジャイアント・バズ,Bazuca Gigante,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): リック・ドムレ゚, ケンプファー"
+weapon,,60ミリ機関砲,Ametr. de 60 mm,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ケンプファー
+weapon,,パンツァーファウスト,Panzerfaust,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ケンプファー
+weapon,,ショットガン,Escopeta,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ケンプファー
+weapon,,チェーンマイン,Minas en Cadena,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ケンプファー
+weapon,,12連装ミサイルランチャー,Lanzamis. 12 Tubos,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ムサイ改, アウドムラ"
+weapon,,大型ビームマシンガン,Gran Ametr. Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲルググ・J
+weapon,,ビームガン,Pistola de Rayos,,manual,,game:ROBOT.RAF,,,,0,"13 unidad(es): ガンダム試作1号機, コアファイターレ゚, ガンダム試作1号機F, コアファイターレ゚Fb …"
+weapon,,ハイパービームサーベル,Hipersable de Rayos,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ガンダム試作2号機, ZZガンダム, フルアーマーZZガンダム"
+weapon,,アトミックバズーカ,Bazuca Atómico,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダム試作2号機
+weapon,,爆導索,Cadena Explosiva,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダム試作3号機
+weapon,,集束ミサイル,Misiles de Racimo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダム試作3号機
+weapon,,マイクロミサイル,Micromisiles,,manual,,game:ROBOT.RAF,,,,0,"5 unidad(es): ガンダム試作3号機, ガンダムヘビーアームズ, ガンダムヘビーアームズ�, ガンダムヘビーアームズカ …"
+weapon,,フォールディングバズーカ,Bazuca Plegable,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダム試作3号機, ガンダム・ステイメン"
+weapon,,大型ビームサーベル,Gran Sable de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダム試作3号機
+weapon,,メガビーム砲,Megacañón de Rayos,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): ガンダム試作3号機, パラス・アテネ, サイコガンダムヤ゚ユ゚レ゚, サイコガンダムヤ゚ユ゚レ゚("
+weapon,,20ミリバルカン,Vulcan de 20 mm,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ザメル, ブルーガー"
+weapon,,8連多弾倉ミサイルランチャー,Lanzamis. 8 Tubos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ザメル
+weapon,,68センチカノン,Cañón de 68 cm,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ザメル
+weapon,,110ミリバルカン,Vulcan de 110 mm,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァル・ヴァロ
+weapon,,ミサイルポッド,Vaina de Misiles,,manual,,game:ROBOT.RAF,,,,0,"5 unidad(es): ヴァル・ヴァロ, ズサ, R・ジャジャ, ガルスJ …"
+weapon,,プラズマリーダー,Plasma Leader,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァル・ヴァロ
+weapon,,110ミリ機関砲,Ametr. de 110 mm,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガーベラ・テトラ
+weapon,,ビームマシンガン,Ametr. de Rayos,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ガーベラ・テトラ, ギラ・ドーガ, ガンダムサンドロック改"
+weapon,,小型ミサイルランチャー,Lanzamis. Pequeño,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ノイエ・ジール, クァドラン・ロー"
+weapon,,有線クローアーム,Garra con Cable,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ノイエ・ジール
+weapon,,偏向メガ粒子砲,Megap. Desviadas,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ノイエ・ジール
+weapon,,大型ミサイルランチャー,Lanzamis. Grande,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ノイエ・ジール, ジャイアント・ロボ"
+weapon,,メガカノン砲,Megacañón,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ノイエ・ジール
+weapon,,ジムライフル,Rifle GM,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ジム・キャノンレ゚, ジム・カスタム"
+weapon,,ビームキャノン,Cañón de Rayos,,manual,,game:ROBOT.RAF,,,,0,"12 unidad(es): ジム・キャノンレ゚, フルアーマー百式改, ドライセン, ザクロ゚ …"
+weapon,,110ミリ速射砲,Cañón Rápido 110 mm,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲルググ・M
+weapon,,グレネードランチャー,Lanzagranadas,,manual,,game:ROBOT.RAF,,,,0,"7 unidad(es): Zガンダム, 百式改, メッサーラ, ゲーマルク …"
+weapon,,ロングビームサーベル,Sable Rayos Largo,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): Zガンダム, Zレ゚"
+weapon,,ハイパーメガランチャー,Hipermegalanzador,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): Zガンダム, ウェイブライダー"
+weapon,,メガビームライフル,Megarrifle de Rayos,,manual,,game:ROBOT.RAF,,,,0,"5 unidad(es): Zレ゚, Zレ゚(MA), Vダッシュガンダム, V2アサルトガンダム …"
+weapon,,拡散バズーカ,Bazuca Disperso,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダムヤ゚ユ゚レ゚, スーパーガンダム"
+weapon,,ロングライフル,Rifle Largo,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): Gディフェンサー, スーパーガンダム"
+weapon,,クレイバズーカ,Bazuca Clay,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): 百式, リック・ディアス"
+weapon,,メガバズーカランチャー,Megalanzabazucas,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): 百式, 百式改"
+weapon,,パルスレーザー砲,Láser de Pulsos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 百式改
+weapon,,ビームガトリングガン,Gatling de Rayos,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): 百式改, ガンダムヘビーアームズ"
+weapon,,ミサイル,Misil,,manual,,game:ROBOT.RAF,,,,8,"33 unidad(es): フルアーマー百式改, リーンホースJr., バウ, ヤクト・ドーガ …"
+weapon,,ロングメガバスター,Megabuster Largo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): フルアーマー百式改
+weapon,,炸裂ボルト,Perno Explosivo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): フルアーマー百式改
+weapon,,ビームピストル,Pistola de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): リック・ディアス
+weapon,,アームビームガン,Pistola de Brazo,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): メタス, メタス(MA)"
+weapon,,9連装ミサイル,Misiles de 9 Tubos,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): メッサーラ, メッサーラ(MA)"
+weapon,,フェダーインライフル,Rifle Fedayín,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガブスレイ, ガブスレイ(MA)"
+weapon,,クローアーム,Brazo Garra,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガブスレイ(MA), バウンド・ドッグ(MA)"
+weapon,,海ヘビ,Serpiente Marina,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ハンブラビ
+weapon,,2連装ビームガン,Pist. Rayos Doble,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): パラス・アテネ
+weapon,,シールドミサイル,Misil de Escudo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): パラス・アテネ
+weapon,,脚部クロー,Garra de Pierna,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): パラス・アテネ
+weapon,,ファンネル,Funnel,,manual,,game:ROBOT.RAF,,,,1,1 unidad(es): クイン・マンサ
+weapon,,大型ビームライフル,Gran Rifle de Rayos,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): アッシマー, アッシマー(MA)"
+weapon,,格闘,Cuerpo a Cuerpo,,manual,,game:ROBOT.RAF,,,,1,"40 unidad(es): バウンド・ドッグ, アフロダイA, ダイアナンA, ダブラスM2 …"
+weapon,,拡散メガ粒子砲,Megap. Dispersas,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): バウンド・ドッグ, バウンド・ドッグ(MA), サイコガンダム, サイコガンダム(MA)"
+weapon,,小型メガビーム砲,Megacañón Pequeño,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): サイコガンダム, サイコガンダム(MA)"
+weapon,,ビーム砲,Cañón de Rayos,,manual,,game:ROBOT.RAF,,,,4,"6 unidad(es): サイコガンダム, サイコガンダム(MA), ドッゴーラ, ブラックウイングN …"
+weapon,,メガ拡散ビーム砲,Megarrayos Dispers.,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): サイコガンダムヤ゚ユ゚レ゚, サイコガンダムヤ゚ユ゚レ゚(, ラフレシア"
+weapon,,サイコミュ式ビームソード,Espada Psycommu,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): サイコガンダムヤ゚ユ゚レ゚
+weapon,,レフレクタービット,Bit Reflector,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): サイコガンダムヤ゚ユ゚レ゚, サイコガンダムヤ゚ユ゚レ゚(MA)"
+weapon,,ビームソード,Espada de Rayos,,manual,,game:ROBOT.RAF,,,,0,"6 unidad(es): ジ・O, ガンダムエピオン, R-2, R-2パワード …"
+weapon,,160ミリ機関砲,Ametr. de 160 mm,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): アーガマ, エンドラ, グワダン"
+weapon,,20連装ミサイルランチャー,Lanzamis. 20 Tubos,,manual,,game:ROBOT.RAF,,,,0,"7 unidad(es): アーガマ, ラー・カイラム, ドゴス・ギア, アレキサンドリア …"
+weapon,,ハイパーメガ粒子砲,Hipermegapartículas,,manual,,game:ROBOT.RAF,,,,0,"5 unidad(es): アーガマ, リーンホースJr., ラー・カイラム, ゲーマルク …"
+weapon,,ビームラム,Ariete de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): リーンホースJr.
+weapon,,180ミリ機関砲,Ametr. de 180 mm,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ラー・カイラム, レウルーラ"
+weapon,,140ミリ機関砲,Ametr. de 140 mm,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドゴス・ギア
+weapon,,ハイメガ粒子砲,Alta Megapartículas,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドゴス・ギア
+weapon,,対空機関砲,Ametr. Antiaérea,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アウドムラ
+weapon,,機銃,Ametralladora,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジュピトリス
+weapon,,ダブルバルカン,Vulcan Doble,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ZZガンダム, フルアーマーZZガンダム"
+weapon,,ダブルキャノン,Cañón Doble,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ZZガンダム, Gフォートレス, フルアーマーZZガンダム"
+weapon,,ダブルビームライフル,Rifle Rayos Doble,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ZZガンダム, Gフォートレス, フルアーマーZZガンダム"
+weapon,,ハイメガキャノン,Gran Megacañón,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ZZガンダム, フルアーマーZZガンダム"
+weapon,,マイクロ・ミサイルランチャー,Lanzamicromisiles,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): コアファイター(ZZ)
+weapon,,スプレーミサイルランチャー,Misiles Rociados,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): フルアーマーZZガンダム
+weapon,,ハンドガン,Pistola de Mano,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドライセン
+weapon,,トライブレード,Triple Cuchilla,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドライセン
+weapon,,ビームトマホーク,Tomahawk de Rayos,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ドライセン, サザビー"
+weapon,,有線式ビーム砲,Rayos con Cable,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ハンマ・ハンマ
+weapon,,インコム,Incom,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドーベン・ウルフ
+weapon,,対艦ミサイル,Misil Antibuque,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドーベン・ウルフ
+weapon,,メガランチャー,Megalanzador,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドーベン・ウルフ
+weapon,,メガビームカノン,Megacañón de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲーマルク
+weapon,,チルドファンネル,Child Funnel,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲーマルク
+weapon,,フィンガーランチャー,Lanzador de Dedos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガルスJ
+weapon,,エネルギーガン,Pistola de Energía,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガルスJ
+weapon,,ナックルバスター,Knuckle Buster,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガザD, ガザD(MA)"
+weapon,,30ミリバルカン,Vulcan de 30 mm,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ザクロ゚改
+weapon,,ハイドボンブレイヤー,Bombas Ocultas,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ザクロ゚改
+weapon,,フィンファンネル,Fin Funnel,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ル゚ガンダム, ル゚ガンダムHWS装着型"
+weapon,,ハイパーメガライフル,Hipermegarrifle,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ル゚ガンダムHWS装着型
+weapon,,メガビームキャノン,Megacañón de Rayos,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): リ・ガズィ(BWS), ラフレシア, ゴトラタン"
+weapon,,ビームソードアックス,Espada Hacha Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ギラ・ドーガ
+weapon,,メガガトリングガン,Megagatling,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ヤクト・ドーガ, ガンダムF90V"
+weapon,,有線式メガアーム砲,Megabrazo con Cable,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ン゚・アジール
+weapon,,ビームショットライフル,Escopeta de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): サザビー
+weapon,,ヴェスバー,VSBR,,manual,,game:ROBOT.RAF,,,,1,"4 unidad(es): ガンダムF90V, ガンダムF91, V2アサルトガンダム, V2アサルトバスターガンダ"
+weapon,,メガマシンキャノン,Megaametralladora,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムF91
+weapon,,ビームランチャー,Lanzarrayos,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダムF91, ビギナ・ギナ"
+weapon,,テンタクラーロッド,Tentáculo Látigo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ラフレシア
+weapon,,バグ援護攻撃,Apoyo de los Bugs,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ラフレシア
+weapon,,ヘビーマシンガン,Ametr. Pesada,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ベルガ・ギロス, ベルガ・ダラス"
+weapon,,ショットランサー,Lanza Disparable,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ベルガ・ギロス, ベルガ・ダラス"
+weapon,,ボトムアタック,Ataque Inferior,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): Vガンダム, Vダッシュガンダム, Vガンダムヘキサ"
+weapon,,八手ビームサーベル,Ocho Sables Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): Vダッシュガンダム
+weapon,,オーバーハングキャノン,Cañón Overhang,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): Vダッシュガンダム
+weapon,,マルチプルランチャー,Lanzador Múltiple,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): V2ガンダム, V2アサルトガンダム, V2バスターガンダム, V2アサルトバスターガンダ"
+weapon,,光の翼,Alas de Luz,,manual,,game:ROBOT.RAF,,,,7,"4 unidad(es): V2ガンダム, V2アサルトガンダム, V2バスターガンダム, V2アサルトバスターガンダ"
+weapon,,スプレービームポッド,Rociador de Rayos,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): V2バスターガンダム, V2アサルトバスターガンダ"
+weapon,,ロングレンジキャノン,Cañón Largo Alcance,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): V2バスターガンダム, V2アサルトバスターガンダ"
+weapon,,マイクロミサイルポッド,Vaina Micromisiles,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): V2バスターガンダム, V2アサルトバスターガンダ"
+weapon,,2連マルチランチャー,Multilanzador Doble,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンイージ, ガンブラスター"
+weapon,,ビームバズーカ,Bazuca de Rayos,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンイージ, ガンブラスター"
+weapon,,胸部ビーム砲,Rayo de Pecho,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): コンティオ, リグ・コンティオ"
+weapon,,ビーム内蔵式ショットクロー,Garra de Rayos,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): コンティオ, リグ・コンティオ"
+weapon,,2連ショルダービームガン,Rayos de Hombro,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): シャッコー
+weapon,,腕部ビームガン,Rayo de Brazo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドッゴーラ
+weapon,,テールビームガン,Rayo de Cola,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドッゴーラ
+weapon,,5連ビームストリングス,Cinco Hilos Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゾロアット
+weapon,,2連ビームキャノン,Cañón Rayos Doble,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): ゲドラフ, VF-1S(S)ファイター, VF-1S(S)ガウォーク, VF-1S(S)バトロイド"
+weapon,,アインラッド,Einrad,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲドラフ
+weapon,,胸部ミサイルランチャー,Misiles de Pecho,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ザンネック
+weapon,,ザンネックキャノン,Cañón Zanneck,,manual,,game:ROBOT.RAF,,,,2,1 unidad(es): ザンネック
+weapon,,ビームストリングス,Hilos de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): リグ・シャッコー
+weapon,,ビームファン,Abanico de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): リグ・シャッコー
+weapon,,ハンドビームガン,Rayo de Mano,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): リグ・シャッコー
+weapon,,ヴァリアブルメガランチャー,Megalanz. Variable,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): リグ・コンティオ
+weapon,,ホイールプレッシャー,Presión de Rueda,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アドラステア
+weapon,,6連マイクロミサイルポッド,Seis Micromisiles,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゴトラタン
+weapon,,頭部ビームカッター,Cortador de Cabeza,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゴトラタン
+weapon,,ビームトンファー,Tonfa de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゴトラタン
+weapon,,マシンキャノン,Ametr. Mecánica,,manual,,game:ROBOT.RAF,,,,0,"7 unidad(es): ウイングガンダム, ウイングガンダムゼロ, ウイングガンダムゼロカス, ガンダムデスサイズ …"
+weapon,,バスタービームライフル,Rifle Buster,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ウイングガンダム, ウイングガンダム・バート"
+weapon,,ツインバスターライフル,Rifle Buster Doble,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ウイングガンダムゼロ, ウイングゼロ・ネオバード, ウイングガンダムゼロカス"
+weapon,,ローリングバスターライフル,Rifle Buster Girat.,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ウイングガンダムゼロ, ウイングガンダムゼロカス"
+weapon,,ウイングバルカン,Vulcan de Ala,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ウイングゼロ・ネオバード
+weapon,,ビームサイズ,Guadaña de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムデスサイズ
+weapon,,バスターシールド,Escudo Buster,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダムデスサイズ, ガンダムデスサイズヘル"
+weapon,,ツインビームサイズ,Guadaña Rayos Doble,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムデスサイズヘル
+weapon,,ビームシザース,Tijeras de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムデスサイズヘルカ
+weapon,,ヒートショーテル,Shotel Térmico,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ガンダムサンドロック, ガンダムサンドロック改, ガンダムサンドロックカスタ"
+weapon,,クロスクラッシャー,Triturador Cruzado,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムサンドロック
+weapon,,アーミーナイフ,Cuchillo Militar,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダムヘビーアームズ, ガンダムヘビーアームズ�"
+weapon,,2連装ビームガトリングガン,Gatling Rayos Doble,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムヘビーアームズ�
+weapon,,フルオープンアタック,Andanada Total,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンダムヘビーアームズ�, ガンダムヘビーアームズカ"
+weapon,,ダブルガトリングガン,Gatling Doble,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンダムヘビーアームズカ
+weapon,,ドラゴンハング,Colmillo Dragón,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): シェンロンガンダム, アルトロンガンダム, アルトロンガンダムカスタム"
+weapon,,ドラゴンファイヤー,Fuego de Dragón,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): シェンロンガンダム, アルトロンガンダム"
+weapon,,ビームグレイブ,Guja de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): シェンロンガンダム
+weapon,,ツインビームトライデント,Tridente Rayos Dob.,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): アルトロンガンダム, アルトロンガンダムカスタム"
+weapon,,ドーバーガン,Cañón Dober,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): トールギス, トールギスレ゚"
+weapon,,メガキャノン,Megacañón,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): トールギスロ゚
+weapon,,実弾ライフル,Rifle de Balas,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): リーオー
+weapon,,チェーンライフル,Rifle de Cadena,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): エアリーズ
+weapon,,クラッシュシールド,Escudo Crash,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): メリクリウス
+weapon,,ビームカノン,Cañón de Rayos,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): トーラス, トーラス・飛行形態, トーラス(MD), トーラス(MD)・飛行形�"
+weapon,,ワイヤークロー,Garra con Cable,,manual,,game:ROBOT.RAF,,,,0,"8 unidad(es): ダンバイン, ビルバイン, ウイングキャリバー, レプラカーン …"
+weapon,,オーラショット,Disparo Aura,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ダンバイン, レプラカーン, ハイパーレプラカーン"
+weapon,,オーラソード,Espada Aura,,manual,,game:ROBOT.RAF,,,,0,"10 unidad(es): ダンバイン, ビルバイン, ボチューン, ドラムロ …"
+weapon,,オーラ斬り,Tajo Aura,,manual,,game:ROBOT.RAF,,,,0,"9 unidad(es): ダンバイン, ビルバイン, ボチューン, レプラカーン …"
+weapon,,ハイパーオーラ斬り,Hipertajo Aura,,manual,,game:ROBOT.RAF,,,,0,"9 unidad(es): ダンバイン, ビルバイン, ボチューン, レプラカーン …"
+weapon,,オーラキャノン,Cañón Aura,,manual,,game:ROBOT.RAF,,,,0,"10 unidad(es): ビルバイン, ウイングキャリバー, レプラカーン, ハイパーレプラカーン …"
+weapon,,オーラビームソード,Espada Rayos Aura,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ビルバイン
+weapon,,オーラソードライフル,Rifle Espada Aura,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ビルバイン
+weapon,,オーラバルカン,Vulcan Aura,,manual,,game:ROBOT.RAF,,,,0,"12 unidad(es): ボチューン, レプラカーン, ハイパーレプラカーン, ライネック …"
+weapon,,フレイボム,Bomba Frei,,manual,,game:ROBOT.RAF,,,,0,"5 unidad(es): ドラムロ, レプラカーン, ハイパーレプラカーン, ズワァース …"
+weapon,,オーラショットアーム,Brazo Disparo Aura,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ブブリィ
+weapon,,ハイパーオーラキャノン,Hipercañón Aura,,manual,,game:ROBOT.RAF,,,,0,"5 unidad(es): スプリガン, グラン・ガラン, ゴラオン, ウィル・ウィプス …"
+weapon,,オーラノバ砲,Cañón Aura Nova,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゴラオン
+weapon,,ダイターンジャベリン,Jabalina Daitarn,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイターン3
+weapon,,ダイターンミサイル,Misil Daitarn,,manual,,game:ROBOT.RAF,,,,0,"5 unidad(es): ダイターン3, ダイファイター, ダイタンク, 量産型ダイタンク …"
+weapon,,ダイターンザンバー,Espada Daitarn,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイターン3
+weapon,,ダイターンキャノン,Cañón Daitarn,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ダイターン3, ダイタンク, 量産型ダイタンク"
+weapon,,サンレーザー,Láser Solar,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ダイターン3, ダイファイター, 量産型ダイファイター"
+weapon,,ビッグウェッブ,Gran Red,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイターン3
+weapon,,ダイターンハンマー,Martillo Daitarn,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイターン3
+weapon,,サンアタック,Ataque Solar,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイターン3
+weapon,,ロケット砲,Cañón Cohete,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ダイファイター, 量産型ダイファイター, デストロイド・モンスター"
+weapon,,爆雷,Carga Profundidad,,manual,,game:ROBOT.RAF,,,,0,"6 unidad(es): ダイファイター, 量産型ダイファイター, バトルマリン, イーグルファイターN …"
+weapon,,マッハバルカン,Vulcan Mach,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マッハアタッカー
+weapon,,マッハピック,Pico Mach,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マッハアタッカー
+weapon,,マッハミサイル,Misil Mach,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マッハアタッカー
+weapon,,冷凍ビーム,Rayo Congelante,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
+weapon,,光子力ビーム,Rayo Fotónico,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): マジンガーZ, マジンカイザー, ビューナスA"
+weapon,,ミサイルパンチ,Puño Misil,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): マジンガーZ, 銀鈴ロボTYPE-1"
+weapon,,ドリルミサイル,Misil Taladro,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
+weapon,,ロケットパンチ,Puño Cohete,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): マジンガーZ, GR2"
+weapon,,ルストハリケーン,Huracán Corrosivo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
+weapon,,ブレストファイヤー,Fuego de Pecho,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
+weapon,,サザンクロスナイフ,Cuchillas Cruz Sur,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
+weapon,,アイアンカッター,Cortador de Hierro,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
+weapon,,スクランダーカッター,Cortador Scrander,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
+weapon,,大車輪ロケットパンチ,Puño Cohete Moline.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンガーZ
+weapon,,ギガントミサイル,Misil Giganto,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
+weapon,,ターボスマッシャーパンチ,Puño Turbodestruct.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
+weapon,,ルストトルネード,Tornado Corrosivo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
+weapon,,ジェットブーメラン,Bumerán a Reacción,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
+weapon,,ショルダースライサー,Cuchilla de Hombro,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
+weapon,,ファイヤーブラスター,Bláster de Fuego,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
+weapon,,ダイナマイトタックル,Placaje Dinamita,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マジンカイザー
+weapon,,パイルダーレーザー,Láser Pilder,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ホバーパイルダー
+weapon,,パイルダーミサイル,Misil Pilder,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ホバーパイルダー, ジェットパイルダー, カイザーパイルダー"
+weapon,,パイルダービーム,Rayo Pilder,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジェットパイルダー
+weapon,,20ミリ機銃,Ametr. de 20 mm,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ジェットパイルダー, カイザーパイルダー"
+weapon,,パイルダーブラスター,Bláster Pilder,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): カイザーパイルダー
+weapon,,ダイアナンミサイル,Misil Diana,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイアナンA
+weapon,,スカーレットビーム,Rayo Escarlata,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイアナンA
+weapon,,ボロットパンチ,Puñetazo Borot,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボスボロット
+weapon,,スペシャルボロットパンチ,Puñetazo Borot Esp.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボスボロット
+weapon,,スペシャルDXボロットパンチ,Puño Borot SuperEsp,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボスボロット
+weapon,,ブーメラン,Bumerán,,manual,,game:ROBOT.RAF,,,,1,1 unidad(es): ガラダK7
+weapon,,かま,Guadaña,,manual,,game:ROBOT.RAF,,,,14,1 unidad(es): ガラダK7
+weapon,,レーザー,Láser,,manual,,game:ROBOT.RAF,,,,33,"2 unidad(es): ダブラスM2, ウラエヌス"
+weapon,,体当たり,Placaje,,manual,,game:ROBOT.RAF,,,,0,"6 unidad(es): トロスD7, ザイ, 第6使徒ガギエル, GR2 …"
+weapon,,破壊光線,Rayo Destructor,,manual,,game:ROBOT.RAF,,,,0,"11 unidad(es): アブドラU6, ジェットファイアーP1, オベリウス, ジャラガ …"
+weapon,,クロスシザース,Tijeras Cruzadas,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グロッサムX2
+weapon,,誘導魚雷,Torpedo Guiado,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グロッサムX2
+weapon,,ジェノサイダーミサイル,Misil Genocida,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジェノサイダーF9
+weapon,,ピストル,Pistola,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジェノバM9
+weapon,,ライフル,Rifle,,manual,,game:ROBOT.RAF,,,,7,1 unidad(es): ジェノバM9
+weapon,,溶解液,Líquido Corrosivo,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グシオスリ゚ロ゚, 第9使徒マトリエル"
+weapon,,腐食光線,Rayo Corrosivo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グシオスリ゚ロ゚
+weapon,,魚雷,Torpedo,,manual,,game:ROBOT.RAF,,,,1,"2 unidad(es): ハリビューンV6, ブード"
+weapon,,チェーンアンカー,Ancla con Cadena,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ハリビューンV6
+weapon,,リング光線,Rayo Anular,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ブード
+weapon,,うずまき,Remolino,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ブード
+weapon,,磁力光線,Rayo Magnético,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グール
+weapon,,爆弾,Bomba,,manual,,game:ROBOT.RAF,,,,20,1 unidad(es): グール
+weapon,,ショックビーム,Rayo de Choque,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グール, グレイドン"
+weapon,,バックスピンキック,Patada Giratoria,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
+weapon,,ニーインパルスキック,Rodillazo Impulso,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
+weapon,,グレートタイフーン,Gran Tifón,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
+weapon,,スクランブルカッター,Cortador Scramble,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グレートマジンガー
+weapon,,マジンガーブレード,Espada Mazinger,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
+weapon,,ネーブルミサイル,Misil Ventral,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
+weapon,,グレートブーメラン,Gran Bumerán,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
+weapon,,アトミックパンチ,Puño Atómico,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
+weapon,,ドリルプレッシャーパンチ,Puño Taladro Presi.,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
+weapon,,ブレストバーン,Quemadura de Pecho,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グレートマジンガー, 量産型グレートマジンカ"
+weapon,,サンダーブレーク,Trueno Rompedor,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グレートマジンガー
+weapon,,グレートブースター,Gran Propulsor,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グレートマジンガー
+weapon,,コンドルミサイル,Misil Cóndor,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ブレーンコンドル
+weapon,,コンドルレーザー,Láser Cóndor,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ブレーンコンドル
+weapon,,フィンガーミサイル,Misil Dedo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ビューナスA
+weapon,,光子力ミサイル,Misil Fotónico,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ビューナスA
+weapon,,クインスターレーザー,Láser Reina Estelar,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): クインスター
+weapon,,くちばし,Pico,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): オベリウス
+weapon,,ヘルファイヤー,Fuego Infernal,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ズガール
+weapon,,した,Lengua,,manual,,game:ROBOT.RAF,,,,1513,1 unidad(es): ズガール
+weapon,,怪光線,Rayo Misterioso,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ズガール, アルソス, ダンテ"
+weapon,,レーザー光線,Rayo Láser,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アルソス
+weapon,,スピア,Lanza,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アルソス
+weapon,,イビルリング,Anillo Maligno,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンテ
+weapon,,毒液,Veneno,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャラガ
+weapon,,ダークサーベル,Sable Oscuro,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 暗黒大将軍
+weapon,,ハリケーン,Huracán,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): 暗黒大将軍, ミケロス"
+weapon,,超破壊光線,Superrayo Destruct.,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): 暗黒大将軍, メカギルギルガン"
+weapon,,アイアンクロー,Garra de Hierro,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ギルギルガン, メカギルギルガン"
+weapon,,グラビトンウェーブ,Onda de Gravitones,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ギルギルガン
+weapon,,メガグラビトンウェーブ,Megaonda Gravitones,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): メカギルギルガン
+weapon,,超音波,Onda Ultrasónica,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドラゴノザウルス
+weapon,,マリンヴォルテックス,Vórtice Marino,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドラゴノザウルス
+weapon,,触手,Tentáculos,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ドラゴノザウルス, 第4使徒シャムシェル, 第14使徒ゼルエル"
+weapon,,クロー,Garra,,manual,,game:ROBOT.RAF,,,,219,"5 unidad(es): ピクドロン, サキ, ドクガガ, ダイモン …"
+weapon,,ライトニングアロー,Flecha Relámpago,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ピクドロン
+weapon,,ビッグレーザー,Gran Láser,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ピクドロン
+weapon,,ゲッターレザー,Cuchilla Getter,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッター1
+weapon,,トマホークブーメラン,Tomahawk Bumerán,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゲッター1, 真・ゲッター1"
+weapon,,ゲッタートマホーク,Tomahawk Getter,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゲッター1, 真・ゲッター1"
+weapon,,ミサイルマシンガン,Ametr. de Misiles,,manual,,game:ROBOT.RAF,,,,1,1 unidad(es): ゲッター1
+weapon,,ゲッタービーム,Rayo Getter,,manual,,game:ROBOT.RAF,,,,2,"4 unidad(es): ゲッター1, ゲッタードラゴン, 真・ゲッター1, 量産型ゲッタードラゴ"
+weapon,,ゲッターアーム,Brazo Getter,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッター2
+weapon,,ドリルストーム,Tormenta Taladro,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッター2
+weapon,,ゲッタードリル,Taladro Getter,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゲッター2, 真・ゲッター2"
+weapon,,ドリルパンチ,Puño Taladro,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッター2
+weapon,,ゲッターミサイル,Misil Getter,,manual,,game:ROBOT.RAF,,,,0,"9 unidad(es): ゲッター3, ドラゴン号, ライガー号, ポセイドン号 …"
+weapon,,大雪山おろし,Torm. Daisetsuzan,,manual,,game:ROBOT.RAF,,,,5,"2 unidad(es): ゲッター3, ゲッターポセイドン"
+weapon,,バルカン砲,Cañón Vulcan,,manual,,game:ROBOT.RAF,,,,0,"10 unidad(es): イーグル号, ジャガー号, ベアー号, ドラゴン号 …"
+weapon,,スピンカッター,Cuchilla Giratoria,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゲッタードラゴン, 量産型ゲッタードラゴ"
+weapon,,ダブルトマホークブーメラン,Doble Tom. Bumerán,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゲッタードラゴン, 量産型ゲッタードラゴ"
+weapon,,ダブルトマホーク,Tomahawk Doble,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゲッタードラゴン, 量産型ゲッタードラゴ"
+weapon,,ゲッターレーザーキャノン,Cañón Láser Getter,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッタードラゴン
+weapon,,シャインスパーク,Shine Spark,,manual,,game:ROBOT.RAF,,,,2,"2 unidad(es): ゲッタードラゴン, 量産型ゲッタードラゴ"
+weapon,,ライガーミサイル,Misil Liger,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッターライガー
+weapon,,ドリルアーム,Brazo Taladro,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッターライガー
+weapon,,チェーンアタック,Ataque de Cadena,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッターライガー
+weapon,,ストロングミサイル,Misil Strong,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッターポセイドン
+weapon,,ゲッターサイクロン,Ciclón Getter,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゲッターポセイドン
+weapon,,ゲッターブラストキャノン,Getter Blast Cannon,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 真・ゲッター1
+weapon,,真・シャインスパーク,Shin Shine Spark,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 真・ゲッター1
+weapon,,ストナーサンシャイン,Stoner Sunshine,,manual,,game:ROBOT.RAF,,,,3,1 unidad(es): 真・ゲッター1
+weapon,,ドリルテンペスト,Tempestad Taladro,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 真・ゲッター2
+weapon,,ミラージュドリル,Taladro Espejismo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 真・ゲッター2
+weapon,,ハンマーパンチ,Puño Martillo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 真・ゲッター3
+weapon,,大雪山おろし二段返し,Doble Torm. Daiset.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 真・ゲッター3
+weapon,,マックリボルバー,Revólver Mack,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): テキサスマック
+weapon,,マックライアット,Escopeta Mack,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): テキサスマック
+weapon,,テキサスソード,Espada Texas,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): テキサスマック
+weapon,,マックライフル,Rifle Mack,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): テキサスマック
+weapon,,テキサスビーム,Rayo Texas,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): テキサスマック
+weapon,,テキサスハンマー,Martillo Texas,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): テキサスマック
+weapon,,大砲,Cañón,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダイ
+weapon,,ミニミサイル,Minimisil,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): サキ, ザイ, デモン"
+weapon,,ロケット弾,Cohete,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゼンレ゚
+weapon,,ドリル,Taladro,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゼンレ゚
+weapon,,ハンドソルト,Asalto de Mano,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゼンレ゚
+weapon,,しっぽ,Cola,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ズー
+weapon,,火炎,Llamas,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): ズー, ドクガガ, 強力ナマズンゴ, ガンテ"
+weapon,,マグマ弾,Disparo de Magma,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): バド, ドローメ"
+weapon,,怪音波,Onda Siniestra,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バド
+weapon,,バトルリターン,Battle Return,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
+weapon,,バトルガレッガー,Battle Garegga,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
+weapon,,ロックファイター,Rock Fighter,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): コン・バトラーV, バトルクラッシャー"
+weapon,,超電磁クレーン,Grúa Superelectrom.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
+weapon,,スプリングクラッシャー,Muelle Triturador,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
+weapon,,マグネクロー,Garra Magnética,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): コン・バトラーV, バトルクラッシャー"
+weapon,,アトミックバーナー,Quemador Atómico,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): コン・バトラーV, バトルクラッシャー"
+weapon,,超電磁ヨーヨー,Yoyó Superelectrom.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
+weapon,,ビッグブラスト,Gran Explosión,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
+weapon,,超電磁スパーク,Chispa Superelectr.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
+weapon,,超電磁スピン,Giro Superelectrom.,,manual,,game:ROBOT.RAF,,,,4,1 unidad(es): コン・バトラーV
+weapon,,ツインランサー,Lanza Doble,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
+weapon,,Vレーザー,Láser V,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
+weapon,,ビッグブラストディバイダー,Gran Explosión Div.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
+weapon,,グランダッシャー,Gran Embestida,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): コン・バトラーV
+weapon,,30ミリマシンガン,Ametr. de 30 mm,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルジェット
+weapon,,スカイリッパー,Rasgacielos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルジェット
+weapon,,ドスブレッシャー,Presión Dos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルジェット
+weapon,,マグネレーザー,Láser Magnético,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルジェット
+weapon,,エレクトロダート,Electrodardo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルクラッシャー
+weapon,,380ミリ戦車砲,Cañón de 380 mm,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルタンク
+weapon,,アンカーナックル,Puño Ancla,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルタンク
+weapon,,クラフトドリル,Taladro Craft,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルクラフト
+weapon,,クラフトミサイル,Misil Craft,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バトルクラフト
+weapon,,ウイングソード,Espada Ala,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ビッグガルーダ
+weapon,,ビッグボウ,Gran Arco,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ビッグガルーダ
+weapon,,ナルマグネ光線,Rayo Narumagne,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): オレアナ
+weapon,,コロナバリア,Barrera Corona,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): デモン
+weapon,,ドリルブレスト,Pecho Taladro,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): デモン
+weapon,,シミター,Cimitarra,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): デモン
+weapon,,ガトリングミサイル,Misil Gatling,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
+weapon,,ボルテスパンチ,Puño Voltes,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
+weapon,,グランドファイヤー,Fuego Terrestre,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
+weapon,,ボルテスバズーカ,Bazuca Voltes,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
+weapon,,ボルトレーザー,Láser Volt,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
+weapon,,チェーンナックル,Puño Cadena,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
+weapon,,ボルテスビーム,Rayo Voltes,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
+weapon,,超電磁ストリングス,Cuerda Superelectr.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
+weapon,,超電磁ウェーブ,Red Superelectrom.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
+weapon,,超電磁ゴマ,Peonza Superelectr.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
+weapon,,天空剣,Tenkuken,,manual,,game:ROBOT.RAF,,,,8,1 unidad(es): ボルテスヨ゚
+weapon,,天空剣Vの字斬り,Tenkuken: Tajo V,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
+weapon,,超電磁ボールVの字斬り,Bola Superel.Tajo V,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルテスヨ゚
+weapon,,クルーミサイル,Misil Cruiser,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・クルーザー
+weapon,,クルーブーメラン,Bumerán Cruiser,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・クルーザー
+weapon,,クルーアロー,Flecha Cruiser,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・クルーザー
+weapon,,クルーカッター,Cortador Cruiser,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・クルーザー
+weapon,,ボンバーリング,Anillo Bomber,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ボンバー
+weapon,,ボンバーミサイル,Misil Bomber,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ボンバー
+weapon,,ボンバーフック,Gancho Bomber,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ボンバー
+weapon,,ボンバーバム,Bomber Bam,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ボンバー
+weapon,,ベルトカッター,Cortador de Cinta,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・パンザー
+weapon,,パンザーミサイル,Misil Panzer,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・パンザー
+weapon,,パンザーナックル,Puño Panzer,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・パンザー
+weapon,,パンザーアーム,Brazo Panzer,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・パンザー
+weapon,,ネプチューンロック,Roca Neptuno,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・フリゲート
+weapon,,フリゲートミサイル,Misil Frigate,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・フリゲート
+weapon,,フリーザー光線,Rayo Congelador,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・フリゲート
+weapon,,ランダー手裏剣,Shuriken Lander,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ランダー
+weapon,,ランダーミサイル,Misil Lander,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ランダー
+weapon,,ランダードリル,Taladro Lander,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ボルト・ランダー
+weapon,,アイビーム,Rayo Ocular,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ドクガガ
+weapon,,ヘッドミサイル,Misil de Cabeza,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バイザンガ
+weapon,,胸部ミサイル,Misil de Pecho,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バイザンガ
+weapon,,チェーンハンマー,Martillo de Cadena,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バイザンガ
+weapon,,火炎放射,Lanzallamas,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バイザンガ
+weapon,,チェーンフレイル,Mangual de Cadena,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バイザンガ
+weapon,,角,Cuerno,,manual,,game:ROBOT.RAF,,,,,"2 unidad(es): ダイモン, サイモン"
+weapon,,テイル・カッター,Cortador de Cola,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 強力ナマズンゴ
+weapon,,反超電磁ビーム,Rayo Antisuperelec.,,manual,,game:ROBOT.RAF,,,,9,1 unidad(es): 強力ナマズンゴ
+weapon,,分子破壊砲,Cañón Desintegrador,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): スカールーク
+weapon,,超大型ドリル,Taladro Gigante,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): スカールーク
+weapon,,神の炎,Llama Divina,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 守護神ゴードル
+weapon,,神空剣,Shinkuken,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 守護神ゴードル
+weapon,,パルスレーザー,Láser de Pulsos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンクーガ
+weapon,,連装キャノン砲,Cañón Gemelo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンクーガ
+weapon,,ダイガン,Dai Gun,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンクーガ
+weapon,,断空剣,Espada Dankuu,,manual,,game:ROBOT.RAF,,,,1,1 unidad(es): ダンクーガ
+weapon,,断空砲,Cañón Dankuu,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンクーガ
+weapon,,断空砲フォーメーション,Formación C. Dankuu,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンクーガ
+weapon,,断空光牙剣,Esp. Dankuu de Luz,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ダンクーガ
+weapon,,27ミリ機関砲,Ametr. de 27 mm,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): イーグルファイターN, イーグルファイターA"
+weapon,,4連ミサイル,Misiles Cuádruples,,manual,,game:ROBOT.RAF,,,,0,"6 unidad(es): イーグルファイターN, イーグルファイターH, イーグルファイターA, ランドライガーN …"
+weapon,,キャノン砲,Cañón,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): イーグルファイターH
+weapon,,突撃,Embestida,,manual,,game:ROBOT.RAF,"Charge [spirit_30,spirit_OGs,spirit_T,spirit_V,spirit_X]",,,14,"2 unidad(es): イーグルファイターA, メギロート"
+weapon,,5連ミサイルランチャー,Lanzamis. 5 Tubos,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ランドクーガーN, ランドクーガーH, ランドクーガーA"
+weapon,,高収束ビーム速射砲,Rayos Concentrados,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ランドクーガーN, ランドクーガーH, ランドクーガーA"
+weapon,,かみつき,Mordisco,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ランドクーガーA, ランドライガーA"
+weapon,,105ミリライフル砲,Cañón de 105 mm,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ランドライガーN, ランドライガーH, ランドライガーA"
+weapon,,ロケットランチャー,Lanzacohetes,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): ビッグモスN, ビッグモスH, ビッグモスA, EVA弐号機"
+weapon,,4連対空パルスレーザー,Láser Antiaéreo x4,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ビッグモスN, ビッグモスH, ビッグモスA"
+weapon,,200ミリ榴弾砲,Obús de 200 mm,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ビッグモスN, ビッグモスH, ビッグモスA"
+weapon,,4連大口径砲,Gran Cañón x4,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ビッグモスN, ビッグモスH, ビッグモスA"
+weapon,,牙,Colmillo,,manual,,game:ROBOT.RAF,,,,,1 unidad(es): ビッグモスA
+weapon,,50ミリ機銃,Ametr. de 50 mm,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ブラックウイングN, ブラックウイングH"
+weapon,,5連ミサイル,Misiles de 5 Tubos,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ブラックウイングN, ブラックウイングH"
+weapon,,ニードル発射機構,Lanzaagujas,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): EVA初号機, EVA零号機・改, EVA弐号機, EVA3号機"
+weapon,,EVA専用拳銃,Pistola EVA,,manual,,game:ROBOT.RAF,,,,0,"5 unidad(es): EVA初号機, EVA零号機, EVA零号機・改, EVA弐号機 …"
+weapon,,パレットライフル,Rifle Pallet,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): EVA初号機, EVA零号機, EVA零号機・改, EVA弐号機"
+weapon,,プログレッシブナイフ,Cuchillo Progresivo,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): EVA初号機, EVA零号機・改, EVA弐号機, EVA3号機"
+weapon,,ポジトロンライフル,Rifle de Positrones,,manual,,game:ROBOT.RAF,,,,3,"4 unidad(es): EVA初号機, EVA零号機・改, EVA弐号機, EVA3号機"
+weapon,,カウンターソード,Espada de Réplica,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA初号機
+weapon,,マゴロク・E・ソード,Espada Magoroku E,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA初号機
+weapon,,ポジトロンスナイパーライフル,Francotir. Positr.,,manual,,game:ROBOT.RAF,,,,4,"2 unidad(es): EVA初号機, EVA零号機・改"
+weapon,,暴走,Descontrol,,manual,,game:ROBOT.RAF,,,,79,"2 unidad(es): EVA初号機(暴走), 第13使徒バルディエル"
+weapon,,スナイパーライフル,Rifle Francotirador,,manual,,game:ROBOT.RAF,,,,4,1 unidad(es): EVA零号機・改
+weapon,,スマッシュホーク,Hacha Smash,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA弐号機
+weapon,,ソニックグレイブ,Guja Sónica,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA弐号機
+weapon,,ポジトロンライフル改,Rifle Positr. Kai,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA弐号機
+weapon,,A.T.フィールド,Campo AT,,manual,,game:ROBOT.RAF,,,,26,1 unidad(es): EVA弐号機
+weapon,,光線,Rayo,,manual,,game:ROBOT.RAF,,,,4,"2 unidad(es): 第3使徒サキエル, 第14使徒ゼルエル"
+weapon,,光のパイル,Estaca de Luz,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 第3使徒サキエル
+weapon,,加粒子砲,Cañón de Partículas,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): 第5使徒ラミエル, 第7使徒イスラフェル, 第7使徒イスラフェル・甲, 第7使徒イスラフェル・乙"
+weapon,,弐号機・格闘,Unidad 02: Cuerpo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 渚カヲル
+weapon,,弐号機・プログナイフ,Unidad 02: Cuchill,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 渚カヲル
+weapon,,強襲,Asalto,,manual,,game:ROBOT.RAF,,,,3,1 unidad(es): EVA量産機
+weapon,,諸刃の剣,Arma de Doble Filo,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA量産機
+weapon,,投てき,Lanzamiento,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): EVA量産機
+weapon,,ランサー,Lanza,,manual,,game:ROBOT.RAF,,,,2,"3 unidad(es): RX-7ナウシカ, RX-7ジゼル, RX-7ミーシャ"
+weapon,,プラズマビアンキ,Plasma Bianchi,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): RX-7ナウシカ, RX-7ジゼル, RX-7ミーシャ"
+weapon,,イナズマキック,Patada Relámpago,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): RX-7ナウシカ, RX-7ジゼル"
+weapon,,イナズマ反転キック,Patada Inversa Rel.,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): RX-7ナウシカ, RX-7ジゼル"
+weapon,,ジャコビニ流星アタック,Meteoro Giacobini,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): RX-7ミーシャ, シズラー黒"
+weapon,,バスターミサイル,Misil Buster,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ガンバスター, バスターマシン1号, バスターマシン2号"
+weapon,,バスタートマホーク,Tomahawk Buster,,manual,,game:ROBOT.RAF,,,,1,1 unidad(es): ガンバスター
+weapon,,ホーミングレーザー,Láser Guiado,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ガンバスター, シズラー黒"
+weapon,,バスターコレダー,Colisionador Buster,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンバスター
+weapon,,スーパーイナズマキック,Superpatada Relámp.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンバスター
+weapon,,バスタービーム,Rayo Buster,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンバスター
+weapon,,ダブルバスターコレダー,Doble Colis. Buster,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンバスター
+weapon,,バスタートマホークブーメラン,Tom. Buster Bumerán,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンバスター
+weapon,,バスターホームラン,Jonrón Buster,,manual,,game:ROBOT.RAF,,,,2,1 unidad(es): ガンバスター
+weapon,,冷線砲,Cañón de Rayo Frío,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バスターマシン1号
+weapon,,全周熱線砲,Rayo Térmico Total,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): バスターマシン2号
+weapon,,対空パルスレーザー砲,Láser Antiaéreo,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): マ゚クセリヲン, マクロス"
+weapon,,光子魚雷,Torpedo de Fotones,,manual,,game:ROBOT.RAF,,,,1,1 unidad(es): マ゚クセリヲン
+weapon,,中口径光線砲,Cañón de Rayo Medio,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マ゚クセリヲン
+weapon,,紅玉式光線主砲,Rayo Rubí Principal,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マ゚クセリヲン
+weapon,,突進,Acometida,,manual,,game:ROBOT.RAF,,,,1,"4 unidad(es): 宇宙怪獣・高速型, 宇宙怪獣・上陸艇, 宇宙怪獣・混合型, 宇宙怪獣・兵隊"
+weapon,,光球,Esfera de Luz,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): 宇宙怪獣・高速型, 宇宙怪獣・混合型"
+weapon,,兵隊,Soldados,,manual,,game:ROBOT.RAF,,,,1,1 unidad(es): 宇宙怪獣・上陸艇
+weapon,,シズラーミサイル,Misil Sizzler,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): シズラー黒
+weapon,,シズラートマホーク,Tomahawk Sizzler,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): シズラー黒
+weapon,,プラズマランサー,Lanza de Plasma,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): シズラー黒
+weapon,,シズラービーム,Rayo Sizzler,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): シズラー黒
+weapon,,シズラーコレダー,Colision. Sizzler,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): シズラー黒
+weapon,,はさみ撃ち,Ataque en Pinza,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 宇宙怪獣・合体怪�
+weapon,,対艦ミサイルランチャー,Misiles Antibuque,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マクロス
+weapon,,小型自己誘導ミサイル,Minimisil Guiado,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マクロス
+weapon,,副砲,Cañón Secundario,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): マクロス
+weapon,,反応弾,Misil de Reacción,,manual,,game:ROBOT.RAF,,,,0,"10 unidad(es): マクロス, VF-1A(S)ファイター, VF-1A(S)ガウォーク, VF-1A(S)バトロイド …"
+weapon,,アームド・アタック,Ataque ARMD,,manual,,game:ROBOT.RAF,,,,3,1 unidad(es): マクロス
+weapon,,頭部レーザー砲,Láser de Cabeza,,manual,,game:ROBOT.RAF,,,,0,"19 unidad(es): VF-1Aファイター, VF-1Aガウォーク, VF-1Aバトロイド, VF-1A(S)ファイター …"
+weapon,,ガンポッド,Gun Pod,,manual,,game:ROBOT.RAF,,,,0,"20 unidad(es): VF-1Aファイター, VF-1Aガウォーク, VF-1Aバトロイド, VF-1A(S)ファイター …"
+weapon,,超高機動マイクロミサイル,Micromisiles Ágiles,,manual,,game:ROBOT.RAF,,,,0,"25 unidad(es): VF-1Aファイター, VF-1Aガウォーク, VF-1Aバトロイド, VF-1A(S)ファイター …"
+weapon,,一斉射撃,Salva Total,,manual,,game:ROBOT.RAF,,,,0,"8 unidad(es): VF-1Aバトロイド, VF-1A(S)バトロイド, VF-1JバルキリーB, VF-1Sバトロイド …"
+weapon,,グレネードクラッシャー,Triturador Granada,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): VF-1Jアーマードバルキリ
+weapon,,全弾発射,Andanada Total,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): VF-1Jアーマードバルキリ, デストロイド・モンスター"
+weapon,,誘導収束ビーム砲,Rayo Guiado,,manual,,game:ROBOT.RAF,,,,0,"7 unidad(es): ブリタイ艦, ケアドゥル・マグドミラ, スヴァール・サラン, ボドル旗艦 …"
+weapon,,対艦対空ミサイルランチャー,Misiles Buque/Aire,,manual,,game:ROBOT.RAF,,,,0,"7 unidad(es): ブリタイ艦, ケアドゥル・マグドミラ, スヴァール・サラン, ボドル旗艦 …"
+weapon,,超大型荷電粒子ビーム砲,Superrayo Partícul.,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): ブリタイ艦, ボドル旗艦, メルトランディ軍中型砲, ラプラミズ旗艦"
+weapon,,中口径荷電粒子ビーム砲,Rayo Part. Medio,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): リガード
+weapon,,小口径レーザー対人機銃,Láser Antipersona,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グラージ
+weapon,,小口径インパクト・ガン,Impacto Ligero,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グラージ
+weapon,,荷電粒子ビーム砲,Rayo de Partículas,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グラージ
+weapon,,大口径インパクト・キャノン,Gran Impacto,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グラージ
+weapon,,小型レーザーマシン・ピストル,Metralleta Láser,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヌージャデル・ガー
+weapon,,追尾ミサイル,Misil Rastreador,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヌージャデル・ガー
+weapon,,速射インパクト・キャノン,Impacto Rápido,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヌージャデル・ガー
+weapon,,大口径プラズマ・キャノン,Gran Cañón Plasma,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヌージャデル・ガー
+weapon,,レーザーパルス・ガン,Pistola Láser,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): クァドラン・ロー
+weapon,,中口径インパクト・キャノン,Cañón Impacto Medio,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): クァドラン・ロー
+weapon,,ツインバルカン,Vulcan Doble,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): ヒュッケバインヤ゚ユ゚レ゚, ヒュッケバインヤ゚ユ゚ロ゚, ヒュッケバインボクサー, ヒュッケバインガンナー"
+weapon,,ライトソード,Espada de Luz,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインヤ゚ユ゚レ゚
+weapon,,チャクラムシューター,Lanzachakram,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインヤ゚ユ゚レ゚
+weapon,,フォトンライフル,Rifle Fotónico,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ヒュッケバインヤ゚ユ゚レ゚, ヒュッケバインEX"
+weapon,,Gインパクトキャノン,Cañón de Impacto G,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインヤ゚ユ゚レ゚
+weapon,,ロシュセイバー,Sable Roche,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ヒュッケバインヤ゚ユ゚ロ゚, ヒュッケバインボクサー, ヒュッケバインガンナー"
+weapon,,ファング・スラッシャー,Cuchilla Colmillo,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ヒュッケバインヤ゚ユ゚ロ゚, ヒュッケバインボクサー, ヒュッケバインガンナー"
+weapon,,グラビトン・ライフル,Rifle Gravitón,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): ヒュッケバインヤ゚ユ゚ロ゚, ヒュッケバインボクサー, ヒュッケバインガンナー"
+weapon,,マルチトレースミサイル,Misil Multirrastreo,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ヒュッケバインヤ゚ユ゚ロ゚, ヒュッケバインガンナー"
+weapon,,カタパルト・キック,Patada Catapulta,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインボクサー
+weapon,,ガイスト・ナックル,Puño Geist,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインボクサー
+weapon,,Gソード・ダイバー,G-Sword Diver,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインボクサー
+weapon,,リープミサイル,Misil Leap,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインガンナー
+weapon,,グラビティ・リング,Anillo de Gravedad,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインガンナー
+weapon,,フルインパクト・キャノン,Cañón Impacto Total,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインガンナー
+weapon,,アイソリッド・レーザー,Láser Eye-Solid,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グルンガスト弐式, Gホーク"
+weapon,,弐式爆連打,Bakurenda Tipo 2,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト弐式
+weapon,,ブーストナックル,Puño Propulsado,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): グルンガスト弐式, グルンガスト改"
+weapon,,マキシ・ブラスター,Maxibláster,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト弐式
+weapon,,スプリットミサイル,Misil Divisible,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): Gホーク
+weapon,,スパイラル・アタック,Ataque Espiral,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): Gホーク
+weapon,,計都瞬獄剣,E. Keito Shungoku,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト弐式
+weapon,,スケイル・バルカン,Vulcan de Escamas,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
+weapon,,ラスタバン・ビーム,Rayo Rastaban,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): 龍虎王, 龍王機"
+weapon,,ドラゴン・ナックル,Puño Dragón,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
+weapon,,爆雷符,Talismán del Trueno,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
+weapon,,マウンテン・プレッシャー,Presión Montaña,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
+weapon,,マグマ・ヴァサール,Vasallo de Magma,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
+weapon,,龍王破山剣,Espada Dragón,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
+weapon,,龍王破山剣・逆鱗断,Dragón: C. Inverso,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍虎王
+weapon,,参式爆連打,Bakurenda Tipo 3,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
+weapon,,ファング・ミサイル,Misil Colmillo,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): 虎龍王, 虎王機"
+weapon,,タイガー・ナックル,Puño Tigre,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
+weapon,,ランダム・スパイク,Púas Aleatorias,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
+weapon,,ソニック・ジャベリン,Jabalina Sónica,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
+weapon,,ヴァリアブル・ドリル,Taladro Variable,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
+weapon,,タイラント・ブレイク,Ruptura Tirana,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
+weapon,,タイラント・オーバー・ブレイク,Rup. Tirana Total,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎龍王
+weapon,,ファイアー・ブレス,Aliento de Fuego,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍王機
+weapon,,ドラゴン・カッター,Cortador Dragón,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 龍王機
+weapon,,ソニック・シャウト,Grito Sónico,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎王機
+weapon,,タイガー・ファング,Colmillo de Tigre,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 虎王機
+weapon,,ハイフィンガーランチャー,Lanzador Hi-Finger,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
+weapon,,ブレード・キック,Patada Cuchilla,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
+weapon,,ザインナックル,Puño Zain,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
+weapon,,テレキネシスミサイル,Misil Telequinético,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): SRX, R-3パワード"
+weapon,,ガウンジェノサイダー,Gaun Genocider,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
+weapon,,ドミニオン・ボール,Dominion Ball,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
+weapon,,天上天下無敵剣,Tajo Invencible,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
+weapon,,天上天下念動爆砕剣,Espada Demoledora,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
+weapon,,天上天下一撃必殺砲,Cañón Letal Tenjou,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): SRX
+weapon,,HTBキャノン,Cañón HTB,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): SRX, R-GUNパワード"
+weapon,,頭部バルカン砲,Vulcan de Cabeza,,manual,,game:ROBOT.RAF,,,,0,"6 unidad(es): R-1, R-2, R-2パワード, R-3 …"
+weapon,,コールドメタルナイフ,Cuchillo Cold Metal,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): R-1
+weapon,,R-コンビネーション,R-Combination,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): R-1
+weapon,,G・リボルヴァー,G Revolver,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-1, R-ウィング"
+weapon,,ブーステッド・ライフル,Fusil Potenciado,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-1, R-ウィング"
+weapon,,T-LINKナックル,Puño T-LINK,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): R-1
+weapon,,念動シュート,Tiro Telequinético,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): R-1
+weapon,,天上天下念動破砕剣,Espada Rompedora,,manual,,game:ROBOT.RAF,,,,2,1 unidad(es): R-1
+weapon,,マグナ・ビームライフル,Rifle Rayos Magna,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-2, R-2パワード"
+weapon,,ラウンド・チャクラム,Round Chakram,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-2, R-2パワード"
+weapon,,有線式ビームチャクラム,Beam Chakram,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-2, R-2パワード"
+weapon,,ハイゾルランチャー,Lanzador Hi-Zol,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): R-2パワード
+weapon,,念動集束式レーザーキャノン,Láser Telequinético,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-3, R-3パワード"
+weapon,,バースト・シールド,Escudo Explosivo,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-3, R-3パワード"
+weapon,,ストライク・シールド,Strike Shield,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): R-3, R-3パワード"
+weapon,,ビームカタールソード,Katar de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): R-GUNパワード
+weapon,,ツイン・マグナライフル,Fusil Magna Doble,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): R-GUNパワード
+weapon,,T-LINKブーメラン,Bumerán T-LINK,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): R-GUNパワード
+weapon,,ハイ・ツインランチャー,Lanzador Hi-Twin,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): R-GUNパワード
+weapon,,カロリックミサイル,Misil Calórico,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): サイバスター, サイバード"
+weapon,,ディスカッター,Discutter,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): サイバスター
+weapon,,ハイファミリア,High Familiar,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): サイバスター, サイバード"
+weapon,,アカシックバスター,Akashic Buster,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): サイバスター
+weapon,,サイフラッシュ,Cyflash,,manual,,game:ROBOT.RAF,,,,4,"2 unidad(es): サイバスター, サイバード"
+weapon,,コスモノヴァ,Cosmo Nova,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): サイバスター
+weapon,,ディスカッター乱舞の太刀,Danza Discutter,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): サイバスター
+weapon,,ワームスマッシャー,Worm Smasher,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グランゾン
+weapon,,グランワームソード,Espada Granworm,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グランゾン
+weapon,,グラビトロンカノン,Cañón Gravitrón,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グランゾン
+weapon,,ブラックホールクラスター,Black Hole Cluster,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グランゾン
+weapon,,試作型縮退砲,Cañón Colapso Prot.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グランゾン
+weapon,,ハイパービームキャノン,Hipercañón de Rayos,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァルシオーネR
+weapon,,サイコブラスター,Psicobláster,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァルシオーネR
+weapon,,ディバインアーム,Brazo Divino,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァルシオーネR
+weapon,,クロスソーサー,Platillo Cruzado,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァルシオーネR
+weapon,,クロスマッシャー,Destructor Cruzado,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァルシオーネR
+weapon,,円月殺法,Tajo Luna Llena,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヴァルシオーネR
+weapon,,クロスブレード,Cuchilla Cruzada,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ズフィルード
+weapon,,ヘキサグラム,Hexagrama,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ズフィルード
+weapon,,アルドレーザー,Láser Ald,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ズフィルード
+weapon,,オメガウェーブ,Onda Omega,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ズフィルード
+weapon,,ジーベン・ゲバウト,Sieben Gebaut,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ズフィルード
+weapon,,第一地獄カイーナ,1er Inf.: Caína,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジュデッカ
+weapon,,第二地獄アンティノラ,2do Inf.: Antenora,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジュデッカ
+weapon,,第三地獄トロメア,3er Inf.: Ptolomea,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジュデッカ
+weapon,,最終地獄ジュデッカ,Inf. Final Judecca,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジュデッカ
+weapon,,バルカン・ファランクス,Vulcan Phalanx,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヘルモーズ
+weapon,,メギロート・ミサイル,Misil Megillot,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヘルモーズ
+weapon,,レギオン・バスター,Legion Buster,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヘルモーズ
+weapon,,フォトン・バルカン,Vulcan Fotónico,,manual,,game:ROBOT.RAF,,,,0,"4 unidad(es): アストラナガン, ゼカリア, ハバクク, エゼキエル"
+weapon,,Z・O・ソード,Espada Z.O.,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アストラナガン
+weapon,,T-LINKフェザー,Pluma T-LINK,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アストラナガン
+weapon,,アトラクター・シャワー,Lluvia Atractora,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アストラナガン
+weapon,,ガン・ファミリア,Gun Familiar,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アストラナガン
+weapon,,アキシオン・キャノン,Cañón Axión,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アストラナガン
+weapon,,インフィニティ・シリンダー,Infinity Cylinder,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アストラナガン
+weapon,,サークル・レーザー,Láser Circular,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): メギロート
+weapon,,レーザーブレード,Hoja Láser,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): ゼカリア, エゼキエル"
+weapon,,ギスト・ブロー,Golpe Gist,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゼカリア
+weapon,,オプティカル・ライフル,Rifle Óptico,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ゼカリア
+weapon,,4連ミサイルランチャー,Lanzamis. Cuádruple,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ハバクク
+weapon,,ディバイダー・ミサイル,Misil Divisor,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ハバクク
+weapon,,メタリウム・キャノン,Cañón Metalium,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ハバクク
+weapon,,ガイスト・ブロー,Golpe Geist,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): エゼキエル
+weapon,,スパーク・トピードー,Torpedo Chispa,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): エゼキエル
+weapon,,オルガ・キャノン,Cañón Orga,,manual,,game:ROBOT.RAF,,,,0,"2 unidad(es): エゼキエル, アンティノラ"
+weapon,,フォトン・ソード,Espada Fotónica,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アンティノラ
+weapon,,タキス・ミサイル,Misil Takis,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アンティノラ
+weapon,,アサシン・バグス,Assassin Bugs,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アンティノラ
+weapon,,ドラウプニール・リング,Anillo Draupnir,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): アンティノラ
+weapon,,集束エネルギー機銃,Ametr. de Energía,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): YF-19ファイター, YF-19ガウォーク, YF-19バトロイド"
+weapon,,ガトリングガンポッド,Gun Pod Gatling,,manual,,game:ROBOT.RAF,,,,0,"6 unidad(es): YF-19ファイター, YF-19ガウォーク, YF-19バトロイド, YF-21ファイター …"
+weapon,,ピンポントバリアパンチ,Puño Barrera Punt.,,manual,,game:ROBOT.RAF,,,,0,"6 unidad(es): YF-19ガウォーク, YF-19バトロイド, YF-21ガウォーク, YF-21バトロイド …"
+weapon,,半固定ビーム砲,Cañón Rayos Semifi.,,manual,,game:ROBOT.RAF,,,,0,"3 unidad(es): YF-21ファイター, YF-21ガウォーク, YF-21バトロイド"
+weapon,,リミッター解除,Sin Limitador,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): YF-21ファイター
+weapon,,ゴッドブレイカー,God Breaker,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
+weapon,,ゴッドミサイル,Misil God,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
+weapon,,ゴッドブーメラン,Bumerán God,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
+weapon,,ゴッドアロー,Flecha God,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
+weapon,,ゴッドサンダー,Trueno God,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
+weapon,,ゴッドプレッシャー,Presión God,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
+weapon,,ゴッドゴーガン,God Gogan,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
+weapon,,ゴッドアルファ,Rayo God Alpha,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
+weapon,,ゴッドバード,God Bird,,manual,,game:ROBOT.RAF,,,,4,1 unidad(es): ライディーン
+weapon,,ゴーガンソード,Espada Gogan,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
+weapon,,エネルギーカッター,Cortador de Energía,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
+weapon,,ゴッドボイス,God Voice,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
+weapon,,ゴッドゴーガン把ね撃ち,Ráfaga God Gogan,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ライディーン
+weapon,,セラミックソード,Espada Cerámica,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 化石獣バストドン
+weapon,,ガンテミサイル,Misil Gante,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ガンテ
+weapon,,ヘアミサイル,Misil Capilar,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 巨大シャーキン
+weapon,,妖魔光線,Rayo Demoníaco,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 巨大シャーキン
+weapon,,妖魔サーベル,Sable Demoníaco,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 巨大シャーキン
+weapon,,小型ミサイル多連ランチャー,Andanada Minimisil,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャイアント・ロボ
+weapon,,スポンソン砲,Cañón Lateral,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャイアント・ロボ
+weapon,,ロケットバズーカ,Bazuca Cohete,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャイアント・ロボ
+weapon,,パンチ,Puñetazo,,manual,,game:ROBOT.RAF,,,,1,1 unidad(es): ジャイアント・ロボ
+weapon,,ロケットバズーカ射出,Bazuca Cohete: Tiro,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャイアント・ロボ
+weapon,,全力パンチ,Puñetazo Total,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャイアント・ロボ
+weapon,,一斉砲撃,Bombardeo Total,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ジャイアント・ロボ
+weapon,,ヘアーウィップ,Látigo Capilar,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 銀鈴ロボTYPE-1
+weapon,,銀鈴キック,Patada Ginrei,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 銀鈴ロボTYPE-2
+weapon,,銀鈴アタック,Ataque Ginrei,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 銀鈴ロボTYPE-2
+weapon,,スペシャルアタック,Ataque Especial,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 維新竜・暁
+weapon,,リングレーザー,Láser Anular,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ウラエヌス
+weapon,,衝撃波,Onda de Choque,,manual,,game:ROBOT.RAF,,,,16,1 unidad(es): 衝撃のアルベルト
+weapon,,大衝撃波,Gran Onda de Choque,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 衝撃のアルベルト
+weapon,,60ミリバルカン,Vulcan de 60 mm,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインEX
+weapon,,プラズマソード,Espada de Plasma,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインEX
+weapon,,リープ・スラッシャー,Cuchilla Leap,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインEX
+weapon,,ブラックホール・キャノン改,C. Agujero N. Kai,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): ヒュッケバインEX
+weapon,,オメガレーザー,Láser Omega,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト改
+weapon,,改式爆連打,Bakurenda Kai,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト改
+weapon,,ファイナルビーム,Rayo Final,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト改
+weapon,,計都羅喉剣,Espada Keito Ragou,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): グルンガスト改
+weapon,,液体推薬キャノン砲,Cañón de Propelente,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): デストロイド・モンスター
+weapon,,3連ビーム砲,Cañón Rayos Triple,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): 空戦ポッド
+weapon,,多弾頭ミサイル,Misil Multicabeza,,manual,,game:ROBOT.RAF,,,,0,1 unidad(es): リガード
 unit,,コアファイター(G-3),Core Fighter (G-3),,official,,game:ROBOT.RAF,,,,10,
 unit,,コアブースター,Core Booster,,official,,game:ROBOT.RAF,,,,0,
 unit,,ザンジバル,Zanzibar,,official,,game:ROBOT.RAF,,,,7,
@@ -1655,12 +1655,12 @@ unit,,νガンダムHWS装着型,Nu Gundam HWS,,official,,game:ROBOT.RAF,,,,0,
 unit,,リ・ガズィ(BWS),Re-GZ (BWS),,official,,game:ROBOT.RAF,,,,0,
 unit,,ヤクト・ドーガ,Jagd Doga,,official,,game:ROBOT.RAF,,,,0,
 unit,,アドラステア,Adrastea,,official,,game:ROBOT.RAF,,,,2,
-unit,,ウイングガンダム・バード形態,Wing Gundam (Bird Mode),Wing Gundam Bird Mode,official,,game:ROBOT.RAF,,,,0,
-unit,,ウイングゼロ・ネオバード形態,Wing Zero (Neo-Bird Mode),Wing Zero Neo-Bird,official,,game:ROBOT.RAF,,,,0,
-unit,,ガンダムエピオン・バード形態,Gundam Epyon (MA Mode),Epyon (MA Mode),manual,,game:ROBOT.RAF,,,,0,
-unit,,トーラス・飛行形態,Taurus (Flight Mode),,official,,game:ROBOT.RAF,,,,0,
+unit,,ウイングガンダム・バード形態,Wing Gundam (Ave),,manual,,game:ROBOT.RAF,,,,0,
+unit,,ウイングゼロ・ネオバード形態,Wing Zero (Neoave),,manual,,game:ROBOT.RAF,,,,0,
+unit,,ガンダムエピオン・バード形態,Gundam Epyon (MA),,manual,,game:ROBOT.RAF,,,,0,
+unit,,トーラス・飛行形態,Taurus (Vuelo),,manual,,game:ROBOT.RAF,,,,0,
 unit,,トーラス(MD),Taurus (MD),,official,,game:ROBOT.RAF,,,,0,
-unit,,トーラス(MD)・飛行形態,Taurus (MD) (Flight Mode),Taurus (MD) Flight,official,,game:ROBOT.RAF,,,,0,
+unit,,トーラス(MD)・飛行形態,Taurus (MD) (Vuelo),,manual,,game:ROBOT.RAF,,,,0,
 unit,,ウイングキャリバー,Wing Caliber,,source,,game:ROBOT.RAF,,,,4,
 unit,,ダイファイター,Daifighter,,source,,game:ROBOT.RAF,,,,0,
 unit,,ダイタンク,Daitank,,source,,game:ROBOT.RAF,,,,2,
@@ -1696,9 +1696,9 @@ unit,,ビッグモスH,Big Moth H,,source,,game:ROBOT.RAF,,,,0,
 unit,,ビッグモスA,Big Moth A,,source,,game:ROBOT.RAF,,,,0,
 unit,,ブラックウイングN,Black Wing N,,source,,game:ROBOT.RAF,,,,0,
 unit,,ブラックウイングH,Black Wing H,,source,,game:ROBOT.RAF,,,,0,
-unit,,EVA零号機・改,Evangelion Unit-00 Kai,EVA Unit-00 Kai,manual,,game:ROBOT.RAF,,,,0,
-unit,,第7使徒イスラフェル・甲,7th Angel Israfel A,,proposed,,game:ROBOT.RAF,,,,0,
-unit,,第7使徒イスラフェル・乙,7th Angel Israfel B,,proposed,,game:ROBOT.RAF,,,,0,
+unit,,EVA零号機・改,EVA Unidad 00 Kai,,manual,,game:ROBOT.RAF,,,,0,
+unit,,第7使徒イスラフェル・甲,Ángel 7: Israfel A,,manual,,game:ROBOT.RAF,,,,0,
+unit,,第7使徒イスラフェル・乙,Ángel 7: Israfel B,,manual,,game:ROBOT.RAF,,,,0,
 unit,,VF-1Aファイター,VF-1A Fighter,,official,,game:ROBOT.RAF,,,,0,
 unit,,VF-1Aガウォーク,VF-1A GERWALK,,official,,game:ROBOT.RAF,,,,0,
 unit,,VF-1Aバトロイド,VF-1A Battroid,,official,,game:ROBOT.RAF,,,,0,
@@ -1717,8 +1717,8 @@ unit,,VF-1S(S)バトロイド,VF-1S Strike Battroid,,official,,game:ROBOT.RAF,,,
 unit,,VF-1J(S)ファイター,VF-1J Super Fighter,,official,,game:ROBOT.RAF,,,,0,
 unit,,VF-1J(S)ガウォーク,VF-1J Super GERWALK,,official,,game:ROBOT.RAF,,,,0,
 unit,,VF-1J(S)バトロイド,VF-1J Super Battroid,,official,,game:ROBOT.RAF,,,,0,
-unit,,メルトランディ軍標準戦艦,Meltrandi Battleship,,manual,,game:ROBOT.RAF,,,,0,
-unit,,メルトランディ軍中型砲艦,Meltrandi Gunboat,,manual,,game:ROBOT.RAF,,,,0,
+unit,,メルトランディ軍標準戦艦,Acorazado Meltrandi,,manual,,game:ROBOT.RAF,,,,0,
+unit,,メルトランディ軍中型砲艦,Cañonera Meltrandi,,manual,,game:ROBOT.RAF,,,,0,
 unit,,Gホーク,G-Hawk,,official,,game:ROBOT.RAF,,,,16,
 unit,,SRX,SRX,,official,,game:ROBOT.RAF,,,,153,
 unit,,R-1,R-1,,official,,game:ROBOT.RAF,,,,27,
@@ -1733,7 +1733,7 @@ unit,,YF-19バトロイド,YF-19 Battroid,,official,,game:ROBOT.RAF,,,,0,
 unit,,YF-21ファイター,YF-21 Fighter,,official,,game:ROBOT.RAF,,,,0,
 unit,,YF-21ガウォーク,YF-21 GERWALK,,official,,game:ROBOT.RAF,,,,0,
 unit,,YF-21バトロイド,YF-21 Battroid,,official,,game:ROBOT.RAF,,,,0,
-unit,,化石獣バストドン,Fossil Beast Bastodon,,proposed,,game:ROBOT.RAF,,,,0,
+unit,,化石獣バストドン,Bestia Fósil Bastodon,,manual,,game:ROBOT.RAF,,,,0,
 unit,,GR2,GR2,,official,,game:ROBOT.RAF,,,,8,
 unit,,トップリム,Top Rim,,official,,game:ROBOT.RAF,,,,0,
 unit,,ボトムリム,Bottom Rim,,official,,game:ROBOT.RAF,,,,0,
