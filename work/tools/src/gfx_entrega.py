@@ -471,6 +471,18 @@ def import_(pngdir, outdir, base=None):
         files[rel], warn = lzpack.build(bytes(files[rel]), repl)
         for x in warn:
             print(f'AVISO {rel}: {x}')
+    logo = os.path.join(os.path.dirname(os.path.abspath(pngdir)), 'logo_es.bin')
+    if os.path.exists(logo):  # logo del título: paleta (512 bytes) + textura 256x240
+        rel, d = 'TITLE/TITLEDAT.BIN', open(logo, 'rb').read()
+        buf = files.setdefault(rel, bytearray(open(origen(rel), 'rb').read()))
+        t = tim.parse(bytes(buf), tim.scan(open(os.path.join(tim.ISO, rel), 'rb').read())[4]['off'])
+        if (t['w'], t['h'], t['bpp'], len(d), t['pix_off'] - t['off']) != (256, 240, 8, 61952, 544):
+            sys.exit('logo_es.bin: no encaja con la imagen 4 de TITLEDAT')
+        buf[t['off'] + 20:t['off'] + 532] = d[:512]
+        buf[t['pix_off']:t['pix_off'] + 61440] = d[512:]
+        print('logo del título en castellano')
+    else:
+        print('AVISO: sin logo_es.bin, se queda el logo japonés')
     for rel, buf in files.items():
         dst = os.path.join(outdir, rel)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
