@@ -861,7 +861,7 @@ HP情報 || Datos HP || HP ||
 他のﾒﾓﾘｰｶｰﾄﾞを使う || Usar otra tarjeta ||  ||
 ﾒﾓﾘｰｶｰﾄﾞを交換してください｡ || Cambia la Memory Card. ||  ||
 ﾛｰﾄﾞ中です､ﾒﾓﾘｰｶｰﾄﾞを抜かないでください｡ || Cargando. No saques la Memory Card. ||  ||
-ｼｽﾃﾑﾌｧｲﾙがないため､ｺﾝﾃｨﾆｭｰできません｡ || No puedes continuar: falta el sistema. ||  ||
+ｼｽﾃﾑﾌｧｲﾙがないため､ｺﾝﾃｨﾆｭｰできません｡ || No hay datos de sistema guardados. ||  ||
 ﾒﾓﾘｰｶｰﾄﾞをｽﾛｯﾄ1に差してください || Pon una Memory Card en la ranura 1 || Pon una Memory Card en ranura 1 ||
 # ── Strings de un carácter (inventario ampliado 2026-09-28; antes el volcado pedía ≥ 2 caracteres) ──
 空 || Air ||  ||

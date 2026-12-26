@@ -9,6 +9,7 @@ Uso:
 Las piezas y sus parámetros están en PIECES; ACEPTACION.md se genera desde acá (no editarlo a mano).
 """
 import csv
+import base64
 import json
 import os
 import sys
@@ -483,6 +484,16 @@ def import_(pngdir, outdir, base=None):
         print('logo del título en castellano')
     else:
         print('AVISO: sin logo_es.bin, se queda el logo japonés')
+    dib = os.path.join(os.path.dirname(os.path.abspath(pngdir)), 'dibujos_es.bin')
+    if os.path.exists(dib):  # imágenes enteras redibujadas: JSON con archivo, posición del TIM y píxeles en base64
+        for x in json.load(open(dib)):
+            rel, d = x['archivo'], base64.b64decode(x['pix'])
+            buf = files.setdefault(rel, bytearray(open(origen(rel), 'rb').read()))
+            t = tim.parse(bytes(buf), x['pos'])
+            if t['w'] * t['h'] * t['bpp'] // 8 != len(d):
+                sys.exit(f"dibujos_es.bin: no encaja en {rel} {x['pos']:#x}")
+            buf[t['pix_off']:t['pix_off'] + len(d)] = d
+            print('redibujado', rel, hex(x['pos']))
     for rel, buf in files.items():
         dst = os.path.join(outdir, rel)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
